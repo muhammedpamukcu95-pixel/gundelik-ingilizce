@@ -99,3 +99,24 @@ describe('SpeechRecognizer', () => {
     expect(rec.size).toBe('base');
   });
 });
+
+import { ortWasmPaths } from '../../src/speech/stt';
+
+describe('ortWasmPaths', () => {
+  const base = 'https://x.test/app/ort/';
+  it('uses the asyncify runtime on current Safari', () => {
+    const ua = 'Mozilla/5.0 (iPhone; CPU iPhone OS 26_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Mobile/15E148 Safari/604.1';
+    expect(ortWasmPaths(base, ua, false)).toEqual({
+      mjs: base + 'ort-wasm-simd-threaded.asyncify.mjs',
+      wasm: base + 'ort-wasm-simd-threaded.asyncify.wasm',
+    });
+  });
+  it('uses the plain runtime on older Safari without WebGPU', () => {
+    const ua = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.7 Mobile/15E148 Safari/604.1';
+    expect(ortWasmPaths(base, ua, false).wasm).toBe(base + 'ort-wasm-simd-threaded.wasm');
+  });
+  it('uses asyncify on Chrome', () => {
+    const ua = 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Mobile Safari/537.36';
+    expect(ortWasmPaths(base, ua, false).wasm).toBe(base + 'ort-wasm-simd-threaded.asyncify.wasm');
+  });
+});

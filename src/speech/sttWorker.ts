@@ -1,6 +1,6 @@
 /// <reference lib="webworker" />
 import { env, pipeline } from '@huggingface/transformers';
-import { modelId, type ModelSize } from './stt';
+import { modelId, ortWasmPaths, type ModelSize } from './stt';
 
 type Transcriber = (audio: Float32Array) => Promise<{ text: string } | { text: string }[]>;
 let transcriber: Transcriber | null = null;
@@ -14,7 +14,7 @@ self.onmessage = async (e: MessageEvent) => {
       env.allowLocalModels = false;
       // Use the runtime files shipped with the app, never a CDN.
       if (env.backends.onnx?.wasm) {
-        env.backends.onnx.wasm.wasmPaths = msg.ortBase;
+        env.backends.onnx.wasm.wasmPaths = ortWasmPaths(msg.ortBase, navigator.userAgent, 'gpu' in navigator);
         env.backends.onnx.wasm.numThreads = 1;
       }
       const files = new Map<string, { loaded: number; total: number }>();

@@ -1,7 +1,13 @@
+import { DeviceCheck } from '../screens/DeviceCheck';
+import { getRecognizer } from './recognizer';
+
 export function App() {
   return (
-    <main class="screen">
-      <h1>Gündelik İngilizce</h1>
-    </main>
+    <>
+      <header class="screen" style="padding-bottom:0">
+        <p class="muted" style="margin:0">Gündelik İngilizce</p>
+      </header>
+      <DeviceCheck recognizer={getRecognizer()} />
+    </>
   );
 }

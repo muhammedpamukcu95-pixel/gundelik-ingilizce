@@ -12,7 +12,8 @@ export default defineConfig({
     preact(),
     viteStaticCopy({
       targets: [
-        { src: 'node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded*.{wasm,mjs}', dest: 'ort', rename: { stripBase: true } },
+        { src: 'node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.{wasm,mjs}', dest: 'ort', rename: { stripBase: true } },
+        { src: 'node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.asyncify.{wasm,mjs}', dest: 'ort', rename: { stripBase: true } },
       ],
     }),
     VitePWA({
@@ -40,9 +41,11 @@ export default defineConfig({
         globIgnores: ['ort/**'],
         maximumFileSizeToCacheInBytes: 30 * 1024 * 1024,
         navigateFallback: 'index.html',
+        clientsClaim: true,
+        skipWaiting: true,
         runtimeCaching: [
           {
-            urlPattern: ({ url }) => url.pathname.includes('/ort/'),
+            urlPattern: ({ url }) => url.pathname.includes('/ort/') || url.pathname.endsWith('.wasm'),
             handler: 'CacheFirst',
             options: { cacheName: 'ort-runtime', expiration: { maxEntries: 16 } },
           },

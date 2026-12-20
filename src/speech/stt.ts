@@ -82,3 +82,17 @@ export class SpeechRecognizer {
 export function createSttWorker(): Worker {
   return new Worker(new URL('./sttWorker.ts', import.meta.url), { type: 'module' });
 }
+
+/**
+ * The onnxruntime files bundled with the app (mirrors transformers.js' own choice:
+ * the asyncify build, except the plain build on Safari < 26 without WebGPU).
+ */
+export function ortWasmPaths(base: string, userAgent: string, hasWebGpu: boolean): { mjs: string; wasm: string } {
+  const safari = /Version\/(\d+)[.\d]* .*Safari/.exec(userAgent);
+  const oldSafari = !!safari && !/Chrome|CriOS|Android/.test(userAgent) && Number(safari[1]) < 26;
+  const suffix = oldSafari && !hasWebGpu ? '' : '.asyncify';
+  return {
+    mjs: `${base}ort-wasm-simd-threaded${suffix}.mjs`,
+    wasm: `${base}ort-wasm-simd-threaded${suffix}.wasm`,
+  };
+}
