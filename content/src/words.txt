@@ -1,0 +1,248 @@
+# Okuma metinleri sözlüğü: @ kök | tür | çekimler | gündelik | resmî | teknik | örnek
+@ achieve | fiil | achieves, achieved, achieving | başarmak, elde etmek | (hedefe) ulaşmak, gerçekleştirmek | - | She achieved her goal in a year. = Hedefine bir yılda ulaştı.
+@ admire | fiil | admires, admired, admiring | hayran olmak, beğenmek | takdir etmek | - | -
+@ advantage | isim | advantages | avantaj, üstünlük | yarar, fayda | Spor: avantaj (tenis) | -
+@ advice | isim | - | tavsiye, öğüt | nasihat, görüş | - | Can I give you some advice? = Sana bir tavsiye verebilir miyim?
+@ american | sıfat | americans | Amerikalı, Amerikan | - | - | -
+@ argue | fiil | argues, argued, arguing | tartışmak, kavga etmek | iddia etmek, savunmak | Hukuk: (davayı) savunmak | Critics argue that it is too expensive. = Eleştirmenler bunun çok pahalı olduğunu savunuyor.
+@ argument | isim | arguments | tartışma, kavga | savunulan görüş, argüman | Bilişim/Matematik: argüman (fonksiyona verilen değer) | -
+@ ask | fiil | asks, asked, asking | sormak, istemek | rica etmek, talep etmek | - | -
+@ become | fiil | becomes, became, becoming | olmak, haline gelmek | - | - | -
+@ best | sıfat | - | en iyi | - | - | -
+@ better | sıfat | - | daha iyi | - | - | -
+@ birth | isim | births | doğum | soy, köken | Tıp: doğum | -
+@ book | isim | books | kitap | eser | - | -
+@ bullet | isim | bullets | kurşun; madde işareti (bullet point) | - | Yazım: madde işareti (•) | Use bullet points for long lists. = Uzun listeler için madde işareti kullan.
+@ burn | fiil | burns, burned, burnt, burning | yakmak, yanmak | - | - | -
+@ business | isim | businesses | iş, şirket, işletme | ticari faaliyet | Ekonomi: işletme | -
+@ call | isim | calls, called, calling | arama, telefon; (fiil) aramak, seslenmek | görüşme | - | -
+@ careful | sıfat | carefully | dikkatli | özenli, titiz | - | -
+@ careless | sıfat | carelessly | dikkatsiz, özensiz | savruk | - | -
+@ central | sıfat | - | merkezi, orta | temel, ana (fikir) | - | -
+@ century | isim | centuries | yüzyıl | asır | - | -
+@ change | fiil | changes, changed, changing | değiştirmek, değişmek; değişiklik | - | - | -
+@ character | isim | characters | karakter, kişilik | ahlak, mizaç | Edebiyat: (romandaki) karakter; Bilişim: karakter (harf/simge) | -
+@ clear | sıfat | clearer, clearly | açık, net, anlaşılır | belirgin | - | -
+@ coin | isim | coins | madeni para, bozuk para | - | Ekonomi: sikke | -
+@ come | fiil | comes, came, coming | gelmek | - | - | -
+@ company | isim | companies | şirket, firma | kuruluş; arkadaşlık, eşlik | Hukuk: şirket (tüzel kişi) | -
+@ convince | fiil | convinces, convinced, convincing | ikna etmek | - | - | I'm not convinced it will work. = İşe yarayacağına ikna olmadım.
+@ core | sıfat | cores | ana, temel; çekirdek | öz, esas | Bilişim: (işlemci) çekirdek | -
+@ country | isim | countries | ülke; kırsal | memleket | - | -
+@ critic | isim | critics | eleştirmen, eleştiren kişi | muhalif | Sanat: eleştirmen | -
+@ day | isim | days | gün | - | - | -
+@ debt | isim | debts | borç | yükümlülük | Ekonomi: borç | -
+@ different | sıfat | differently | farklı | başka türlü | - | -
+@ difficult | sıfat | - | zor | güç, çetin | - | -
+@ discover | fiil | discovers, discovered, discovering | keşfetmek, bulmak | ortaya çıkarmak | - | -
+@ dozen | isim | dozens | düzine; (dozens of) onlarca | - | - | -
+@ earn | fiil | earns, earned, earning | kazanmak (para) | hak etmek | - | -
+@ easy | sıfat | easier, easiest, easily | kolay | basit | - | -
+@ effort | isim | efforts | çaba, emek | gayret | - | -
+@ email | isim | emails | e-posta | elektronik posta | - | -
+@ employee | isim | employees | çalışan | personel, işçi | Hukuk: işçi (iş akdiyle çalışan) | -
+@ end | isim | ends, ended, ending | son; (fiil) bitmek, bitirmek | sonuç | - | In the end, it worked. = Sonunda işe yaradı.
+@ eventually | zarf | - | sonunda, en sonunda | nihayetinde | - | -
+@ exactly | zarf | - | tam olarak; aynen | kesinlikle | - | -
+@ example | isim | examples | örnek | misal | - | -
+@ experiment | fiil | experiments, experimented, experimenting | denemek, deney yapmak; deney | - | Bilim: deney | -
+@ extra | sıfat | - | fazladan, ekstra | ilave | - | -
+@ extraordinary | sıfat | - | olağanüstü | sıra dışı | - | -
+@ fail | fiil | fails, failed, failing | başarısız olmak, olmamak | - | Eğitim: (sınavdan) kalmak | -
+@ failure | isim | failures | başarısızlık | - | Teknik: arıza (power failure: elektrik kesintisi) | -
+@ famous | sıfat | famously | ünlü, meşhur | tanınmış | - | -
+@ far | zarf | farther, further | uzak; çok daha (far more) | - | - | -
+@ fashioned | sıfat | - | (old-fashioned) modası geçmiş, eski kafalı | - | - | -
+@ favourite | sıfat | favorite, favourites | en sevilen, favori | - | - | -
+@ fill | fiil | fills, filled, filling | doldurmak | - | - | -
+@ finally | zarf | - | son olarak; sonunda | nihayet | - | -
+@ find | fiil | finds, found, finding | bulmak; (bir şeyi) … bulmak, düşünmek | tespit etmek | Hukuk: hükmetmek, karar vermek | I find it boring. = Bence sıkıcı.
+@ first | sıfat | - | ilk; önce | birinci | - | -
+@ fit | fiil | fits, fitted, fitting | sığmak, sığdırmak; uymak | uygun olmak | Sağlık: zinde (sıfat) | -
+@ five | sayı | - | beş | - | - | -
+@ focus | fiil | focuses, focused, focusing | odaklanmak | dikkatini vermek | Fotoğraf/Optik: odak | -
+@ follow | fiil | follows, followed, following | takip etmek, izlemek; uymak | - | - | -
+@ four | sayı | - | dört | - | - | -
+@ friday | isim | fridays | cuma | - | - | -
+@ furnace | isim | furnaces | fırın (büyük, ocak) | - | Sanayi: yüksek fırın | -
+@ furniture | isim | - | mobilya | - | - | -
+@ game | isim | games | oyun; maç | - | - | -
+@ get | fiil | gets, got, gotten, getting | almak; olmak; varmak | edinmek | - | -
+@ gifted | sıfat | - | yetenekli | üstün yetenekli | Eğitim: üstün yetenekli (öğrenci) | -
+@ glazed | sıfat | glaze | sırlı (çanak çömlek), cilalı | - | Seramik: sırlı | -
+@ go | fiil | goes, went, gone, going | gitmek | - | - | -
+@ good | sıfat | - | iyi, güzel | - | - | -
+@ habit | isim | habits | alışkanlık | âdet | - | -
+@ half | isim | halves | yarım, yarı | - | - | -
+@ hammer | isim | hammers | çekiç | - | - | -
+@ happy | sıfat | happier, happiest, happily | mutlu; memnun | - | - | -
+@ hard | sıfat | harder, hardest | zor; sert; (zarf) sıkı, çok | - | - | Work hard. = Sıkı çalış.
+@ healthy | sıfat | healthier, healthiest | sağlıklı | - | - | -
+@ hear | fiil | hears, heard, hearing | duymak | (haber) almak | Hukuk: (hearing) duruşma | -
+@ help | fiil | helps, helped, helping | yardım etmek; yardım | destek | - | -
+@ honesty | isim | - | dürüstlük | - | - | -
+@ hospital | isim | hospitals | hastane | - | - | -
+@ hot | sıfat | - | sıcak; acı (yemek) | - | - | -
+@ however | zarf | - | ancak, fakat | bununla birlikte | - | -
+@ hundred | sayı | hundreds | yüz (100) | - | - | -
+@ idea | isim | ideas | fikir | düşünce | - | -
+@ ignore | fiil | ignores, ignored, ignoring | görmezden gelmek | - | - | -
+@ important | sıfat | - | önemli | - | - | -
+@ improve | fiil | improves, improved, improving | gelişmek, iyileştirmek | geliştirmek | - | -
+@ introduction | isim | introductions | giriş; tanıştırma | önsöz | - | -
+@ inventor | isim | inventors | mucit | - | - | -
+@ invisible | sıfat | - | görünmez | fark edilmeyen | - | -
+@ item | isim | items | madde, kalem, eşya | - | - | -
+@ keep | fiil | keeps, kept, keeping | tutmak; devam etmek (keep going) | korumak | - | Keep going! = Devam et!
+@ know | fiil | knows, knew, known, knowing | bilmek; tanımak | - | - | -
+@ large | sıfat | larger | büyük, geniş | - | - | -
+@ lend | fiil | lends, lent, lending | ödünç vermek, borç vermek | - | Ekonomi: kredi vermek | -
+@ lesson | isim | lessons | ders | ibret | - | -
+@ letter | isim | letters | mektup; harf | - | - | -
+@ line | isim | lines | satır; çizgi; sıra | - | Telekom: hat | -
+@ list | isim | lists, listed, listing | liste; (fiil) sıralamak | - | - | -
+@ long | sıfat | longer, longest | uzun | - | - | -
+@ lose | fiil | loses, lost, losing | kaybetmek | - | - | He lost his mind. = Aklını kaçırdı.
+@ luck | isim | - | şans | talih | - | -
+@ lunch | isim | lunches | öğle yemeği | - | - | -
+@ magic | sıfat | - | sihirli; sihir | mucizevi | - | -
+@ main | sıfat | mainly | ana, asıl | - | - | -
+@ make | fiil | makes, made, making | yapmak; yaptırmak | üretmek | - | -
+@ man | isim | men | adam | erkek; insan | - | -
+@ matter | fiil | matters, mattered | önemli olmak; (isim) mesele | - | Fizik: madde | It doesn't matter. = Önemli değil.
+@ meeting | isim | meetings | toplantı | görüşme | - | -
+@ message | isim | messages | mesaj | ileti | - | -
+@ mind | isim | minds | akıl, zihin | - | - | -
+@ misunderstand | fiil | misunderstands, misunderstood, misunderstanding | yanlış anlamak | - | - | -
+@ modern | sıfat | - | modern, günümüz | çağdaş | - | -
+@ money | isim | - | para | - | - | -
+@ morning | isim | mornings | sabah | - | - | -
+@ move | fiil | moves, moved, moving | taşımak; kaydırmak, ertelemek | - | - | Can we move the meeting? = Toplantıyı kaydırabilir miyiz?
+@ nearly | zarf | - | neredeyse | hemen hemen | - | -
+@ need | fiil | needs, needed, needing | ihtiyaç duymak, -mesi gerekmek | - | - | -
+@ neighbour | isim | neighbours, neighbor, neighbors | komşu | - | - | -
+@ news | isim | - | haber | - | - | -
+@ next | sıfat | - | sonraki, gelecek | - | - | -
+@ night | isim | nights | gece | - | - | -
+@ nine | sayı | - | dokuz | - | - | -
+@ normal | sıfat | normally | normal, olağan | - | - | -
+@ notice | fiil | notices, noticed, noticing | fark etmek; (isim) duyuru, ihbar | - | Hukuk/İş: ihbar (give notice: istifa bildirmek) | -
+@ number | isim | numbers | sayı, numara | - | - | -
+@ office | isim | offices | ofis | büro, makam | - | -
+@ old | sıfat | older, oldest | eski; yaşlı | - | - | -
+@ once | zarf | - | bir kez; bir zamanlar | - | - | -
+@ ordinary | sıfat | - | sıradan | olağan | - | -
+@ others | zamir | - | diğerleri, başkaları | - | - | -
+@ part | isim | parts | parça, kısım | bölüm | - | -
+@ patient | sıfat | patiently, patience | sabırlı | - | Tıp: hasta (isim) | -
+@ pay | fiil | pays, paid, paying | ödemek | - | - | -
+@ people | isim | - | insanlar | halk | - | -
+@ persistence | isim | - | azim, sebat | ısrar | - | -
+@ phone | isim | phones | telefon | - | - | -
+@ piece | isim | pieces | parça | - | - | a piece of advice = bir tavsiye
+@ play | fiil | plays, played, playing | oynamak; çalmak (müzik) | - | Tiyatro: oyun | -
+@ pm | kısaltma | p.m. | öğleden sonra / akşam (saat) | - | - | -
+@ point | isim | points | nokta; asıl mesele | - | Spor: sayı; Matematik: nokta | What's your point? = Ne demek istiyorsun?
+@ potter | isim | potters | çömlekçi | - | - | -
+@ pottery | isim | - | çömlekçilik, seramik | - | - | -
+@ press | fiil | presses, pressed, pressing | basmak (düğmeye) | - | Basın: (the press) basın | -
+@ productivity | isim | - | verimlilik | üretkenlik | Ekonomi: verimlilik | -
+@ progress | isim | - | ilerleme | gelişme | - | -
+@ publish | fiil | publishes, published, publishing | yayımlamak | - | - | -
+@ put | fiil | puts, putting | koymak | - | - | -
+@ question | isim | questions | soru | mesele | - | -
+@ quick | sıfat | quickly | hızlı, kısa | - | - | -
+@ run | fiil | runs, ran, running | koşmak; işletmek | yönetmek | Bilişim: (programı) çalıştırmak | run out of money = parası bitmek
+@ read | fiil | reads, reading | okumak | - | - | -
+@ reader | isim | readers | okur, okuyucu | - | - | -
+@ real | sıfat | really | gerçek | - | - | -
+@ receive | fiil | receives, received, receiving | almak (gelen şey) | teslim almak | - | -
+@ recently | zarf | recent | son zamanlarda | yakın zamanda | - | -
+@ remember | fiil | remembers, remembered, remembering | hatırlamak | - | - | -
+@ repeat | fiil | repeats, repeated, repeating | tekrarlamak | - | - | -
+@ reply | fiil | replies, replied, replying | cevap vermek; cevap | yanıtlamak | - | -
+@ report | fiil | reports, reported, reporting | bildirmek; (isim) rapor | - | - | -
+@ reputation | isim | reputations | itibar, ün | şöhret | - | -
+@ resonate | fiil | resonates, resonated, resonating | (fikir) karşılık bulmak, yankı uyandırmak | - | Fizik: rezonansa girmek | -
+@ result | isim | results | sonuç | - | - | -
+@ role | isim | roles | rol, görev | işlev | - | -
+@ rule | isim | rules | kural | - | Hukuk: hüküm | -
+@ said | fiil | - | (say) dedi, söyledi | - | - | -
+@ salary | isim | salaries | maaş | ücret | - | -
+@ say | fiil | says, saying | söylemek, demek | - | - | -
+@ school | isim | schools | okul | - | - | -
+@ scottish | sıfat | - | İskoç | - | - | -
+@ second | sıfat | seconds | ikinci; (isim) saniye | - | - | -
+@ secret | isim | secrets | sır; gizli | - | - | -
+@ see | fiil | sees, saw, seen, seeing | görmek | - | - | -
+@ self | isim | - | kendi, öz benlik | - | - | -
+@ sell | fiil | sells, sold, selling | satmak | - | - | best-selling = çok satan
+@ send | fiil | sends, sent, sending | göndermek | - | - | -
+@ sentence | isim | sentences | cümle | - | Hukuk: hüküm, ceza | -
+@ several | sıfat | - | birkaç | çeşitli | - | -
+@ shilling | isim | shillings | şilin (eski İngiliz parası) | - | - | -
+@ shop | isim | shops | dükkân, mağaza | - | - | -
+@ short | sıfat | shorter | kısa | - | - | -
+@ simple | sıfat | simply | basit | sade | - | -
+@ sit | fiil | sits, sat, sitting | oturmak; (sit around) boş boş oturmak | - | - | -
+@ six | sayı | - | altı | - | - | -
+@ sixteen | sayı | sixteenth | on altı; on altıncı | - | - | -
+@ sleep | isim | sleeps, slept, sleeping | uyku; uyumak | - | - | -
+@ slow | sıfat | slowly | yavaş | - | - | -
+@ small | sıfat | smaller | küçük | - | - | -
+@ social | sıfat | - | sosyal, toplumsal | - | - | social advantage = toplumsal avantaj
+@ solution | isim | solutions | çözüm | - | Kimya: çözelti | -
+@ sound | isim | sounds | ses | - | - | -
+@ specific | sıfat | specifically | belirli, özel, net | - | - | -
+@ spend | fiil | spends, spent, spending | harcamak; geçirmek (zaman) | - | - | -
+@ staff | isim | - | personel, çalışanlar | kadro | - | -
+@ start | fiil | starts, started, starting | başlamak; kurmak (iş) | - | - | -
+@ stay | fiil | stays, stayed, staying | kalmak | - | - | -
+@ step | isim | steps | adım | aşama | - | next step = sonraki adım
+@ story | isim | stories | hikâye | - | - | -
+@ stress | isim | - | stres | baskı | Fizik: gerilim | -
+@ subject | isim | subjects | konu; ders | - | Dilbilgisi: özne; E-posta: konu satırı | -
+@ succeed | fiil | succeeds, succeeded, succeeding | başarmak, başarılı olmak | - | - | -
+@ success | isim | - | başarı | - | - | -
+@ suggest | fiil | suggests, suggested, suggesting | önermek; göstermek, işaret etmek | ileri sürmek | - | The results suggest that … = Sonuçlar …'i gösteriyor
+@ sum | isim | sums | miktar, tutar | - | Matematik: toplam | -
+@ supporter | isim | supporters | destekçi, taraftar | - | - | -
+@ system | isim | systems | sistem, düzen | - | - | -
+@ talent | isim | talents | yetenek | - | - | -
+@ task | isim | tasks | görev, iş | - | - | -
+@ tavern | isim | taverns | meyhane, han | - | - | -
+@ tell | fiil | tells, told, telling | söylemek, anlatmak | - | - | -
+@ ten | sayı | - | on | - | - | -
+@ test | fiil | tests, tested, testing | denemek, test etmek | - | - | -
+@ thing | isim | things | şey | - | - | -
+@ think | fiil | thinks, thought, thinking | düşünmek; sanmak | - | - | -
+@ third | sıfat | thirdly | üçüncü | - | - | -
+@ time | isim | times | zaman; kez | - | - | -
+@ tiring | sıfat | tired | yorucu | - | - | -
+@ today | zarf | - | bugün; günümüzde | - | - | -
+@ tradesman | isim | tradesmen | esnaf, zanaatkâr | tüccar | - | -
+@ trial | isim | trials | deneme | - | Hukuk: dava, yargılama; Tıp: klinik deney | -
+@ try | fiil | tries, tried, trying | denemek, çalışmak (-meye) | - | - | -
+@ uncomfortable | sıfat | - | rahatsız, rahatsız edici | - | - | -
+@ understand | fiil | understands, understood, understanding | anlamak | - | - | -
+@ use | fiil | uses, used, using | kullanmak | - | - | -
+@ usually | zarf | usual | genellikle | - | - | -
+@ wait | fiil | waits, waited, waiting | beklemek | - | - | -
+@ walk | isim | walks, walked, walking | yürüyüş; yürümek | - | - | -
+@ warn | fiil | warns, warned, warning | uyarmak | - | - | -
+@ waste | fiil | wastes, wasted, wasting | boşa harcamak | israf etmek | - | -
+@ way | isim | ways | yol; yöntem, şekil | - | - | -
+@ weather | isim | - | hava (durumu) | - | - | -
+@ wednesday | isim | - | çarşamba | - | - | -
+@ week | isim | weeks | hafta | - | - | -
+@ weekend | isim | weekends | hafta sonu | - | - | -
+@ white | sıfat | - | beyaz | - | - | -
+@ work | fiil | works, worked, working | çalışmak; işe yaramak; (isim) iş, eser | - | - | It works! = İşe yarıyor!
+@ worker | isim | workers | işçi, çalışan | - | - | -
+@ world | isim | - | dünya | - | - | -
+@ worse | sıfat | worst | daha kötü | - | - | -
+@ write | fiil | writes, wrote, written, writing | yazmak | - | - | -
+@ writer | isim | writers | yazar | - | - | -
+@ year | isim | years | yıl | - | - | -
+@ young | sıfat | younger | genç | - | - | -
+@ let | fiil | lets, letting | izin vermek, bırakmak | müsaade etmek | Bilişim: let (değişken tanımlama) | Let me know. = Bana haber ver.

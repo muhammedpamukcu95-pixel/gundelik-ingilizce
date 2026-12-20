@@ -7,7 +7,7 @@ describe('shipped content', () => {
     expect(validateContent(loadContent())).toEqual([]);
   });
   it('has the ten places in order', () => {
-    expect(loadContent().places.map((p) => p.id)).toEqual(
+    expect(loadContent().places.filter((p) => p.group !== 'advanced').map((p) => p.id)).toEqual(
       ['cafe', 'directions', 'transit', 'work', 'airport', 'travel', 'shopping', 'phone', 'health', 'social'],
     );
   });

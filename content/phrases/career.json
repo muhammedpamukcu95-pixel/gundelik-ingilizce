@@ -1,0 +1,874 @@
+[
+  {
+    "id": "tell-me-about-yourself",
+    "kind": "pattern",
+    "text": "Tell me about yourself",
+    "meaningTr": "Bize kendinizden bahsedin",
+    "noteTr": "Mülakatların klasik açılış sorusu. Hayat hikâyesi değil; 1 dakikalık, işle ilgili bir özet beklenir.",
+    "example": {
+      "en": "So, tell me a little about yourself and your background.",
+      "tr": "Peki, bize biraz kendinizden ve geçmişinizden bahsedin."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "quick-learner",
+    "kind": "pattern",
+    "text": "I'm a quick learner",
+    "meaningTr": "Çabuk öğrenirim",
+    "noteTr": "Deneyiminizin eksik olduğu bir konuda kendinizi savunmanın yaygın yolu; mutlaka bir örnekle destekleyin.",
+    "example": {
+      "en": "I'd never used the software before, but I'm a quick learner.",
+      "tr": "O yazılımı daha önce hiç kullanmamıştım ama çabuk öğrenirim."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "bring-to-the-table",
+    "kind": "idiom",
+    "text": "bring (something) to the table",
+    "meaningTr": "(bir yere) katkı olarak getirmek",
+    "noteTr": "Bir ekibe ya da işe hangi beceri ve değeri kattığınızı anlatmak.",
+    "example": {
+      "en": "What do you think you can bring to the table?",
+      "tr": "Sence masaya ne getirebilirsin?"
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "hands-on",
+    "kind": "pattern",
+    "text": "hands-on experience",
+    "meaningTr": "uygulamalı / bizzat yapılmış deneyim",
+    "noteTr": "Teoride değil, işin içinde kazanılmış tecrübe.",
+    "example": {
+      "en": "The internship gave me a lot of hands-on experience.",
+      "tr": "Staj bana çok fazla uygulamalı deneyim kazandırdı."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "take-on",
+    "kind": "phrasal_verb",
+    "text": "take on",
+    "meaningTr": "üstlenmek",
+    "noteTr": "Yeni bir görev ya da sorumluluk almak.",
+    "example": {
+      "en": "I can't take on any more projects this month.",
+      "tr": "Bu ay daha fazla proje üstlenemem."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "in-charge-of",
+    "kind": "pattern",
+    "text": "be in charge of",
+    "meaningTr": "…'den sorumlu olmak",
+    "noteTr": "Bir işin ya da ekibin başında olmak.",
+    "example": {
+      "en": "Who's in charge of the budget this year?",
+      "tr": "Bu yıl bütçeden kim sorumlu?"
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "by-the-end-of-the-day",
+    "kind": "pattern",
+    "text": "by the end of the day",
+    "meaningTr": "gün sonuna kadar",
+    "noteTr": "İş dilinde çok sık; kısaltması \"EOD\".",
+    "example": {
+      "en": "Can you send me the numbers by the end of the day?",
+      "tr": "Rakamları gün sonuna kadar gönderebilir misin?"
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "touch-base",
+    "kind": "idiom",
+    "text": "touch base",
+    "meaningTr": "kısaca görüşmek / haberleşmek",
+    "noteTr": "Durumu güncellemek için kısa bir konuşma yapmak.",
+    "example": {
+      "en": "Let's touch base on Monday and see where we are.",
+      "tr": "Pazartesi kısaca görüşüp ne durumda olduğumuza bakalım."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "time-off",
+    "kind": "pattern",
+    "text": "time off",
+    "meaningTr": "izin",
+    "noteTr": "\"day off\" tek gün; \"time off\" genel izin. \"Can I take some time off next month?\"",
+    "example": {
+      "en": "I haven't had any time off since March.",
+      "tr": "Marttan beri hiç izin kullanmadım."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "run-it-by",
+    "kind": "phrasal_verb",
+    "text": "run (something) by (someone)",
+    "meaningTr": "(birine) danışmak / onay almak",
+    "noteTr": "Bir fikri ya da planı uygulamadan önce birine sormak.",
+    "example": {
+      "en": "Let me run it by my manager first.",
+      "tr": "Önce müdürüme bir danışayım."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "short-notice",
+    "kind": "pattern",
+    "text": "at short notice",
+    "meaningTr": "son dakika / kısa süre önce haber vererek",
+    "noteTr": "Yeterince önceden haber vermeden yapılan şey. ABD'de \"on short notice\".",
+    "example": {
+      "en": "Sorry to ask at such short notice.",
+      "tr": "Bu kadar son dakika sorduğum için kusura bakmayın."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "fair-enough",
+    "kind": "pattern",
+    "text": "Fair enough",
+    "meaningTr": "Haklısın / Makul",
+    "noteTr": "Karşı tarafın gerekçesini kabul etmek.",
+    "example": {
+      "en": "You need more time? Fair enough.",
+      "tr": "Daha fazla zamana mı ihtiyacın var? Makul."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "ballpark-figure",
+    "kind": "idiom",
+    "text": "a ballpark figure",
+    "meaningTr": "kabaca bir rakam",
+    "noteTr": "Kesin olmayan, yaklaşık bir sayı.",
+    "example": {
+      "en": "I don't need exact numbers, just a ballpark figure.",
+      "tr": "Kesin rakam gerekmiyor, kabaca bir sayı yeter."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "negotiable",
+    "kind": "pattern",
+    "text": "negotiable",
+    "meaningTr": "pazarlığa açık",
+    "noteTr": "Maaş, fiyat ya da şartların konuşulabilir olduğunu belirtir.",
+    "example": {
+      "en": "The start date is negotiable.",
+      "tr": "Başlangıç tarihi konuşulabilir."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "meet-halfway",
+    "kind": "idiom",
+    "text": "meet (someone) halfway",
+    "meaningTr": "orta yolu bulmak",
+    "noteTr": "İki tarafın da biraz geri adım atması.",
+    "example": {
+      "en": "I can't do eighty, but I can meet you halfway.",
+      "tr": "Seksen yapamam ama orta yolda buluşabiliriz."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "on-the-table",
+    "kind": "idiom",
+    "text": "on the table",
+    "meaningTr": "masada / teklif olarak ortada",
+    "noteTr": "Bir teklifin ya da seçeneğin hâlâ geçerli olduğunu söyler.",
+    "example": {
+      "en": "The offer is still on the table if you change your mind.",
+      "tr": "Fikrini değiştirirsen teklif hâlâ geçerli."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "escalate",
+    "kind": "pattern",
+    "text": "escalate (an issue)",
+    "meaningTr": "(sorunu) üst merciye taşımak",
+    "noteTr": "Bir sorunu çözebilecek daha yetkili birine iletmek.",
+    "example": {
+      "en": "If it's not fixed today, I'll have to escalate it.",
+      "tr": "Bugün düzelmezse konuyu üst seviyeye taşımak zorunda kalacağım."
+    },
+    "placeIds": [
+      "career",
+      "phone"
+    ]
+  },
+  {
+    "id": "wrong-foot",
+    "kind": "idiom",
+    "text": "get off on the wrong foot",
+    "meaningTr": "kötü bir başlangıç yapmak",
+    "noteTr": "İlişkiye ya da işe kötü başlamak.",
+    "example": {
+      "en": "I think we got off on the wrong foot yesterday.",
+      "tr": "Sanırım dün yanlış bir başlangıç yaptık."
+    },
+    "placeIds": [
+      "career",
+      "social"
+    ]
+  },
+  {
+    "id": "address-concerns",
+    "kind": "pattern",
+    "text": "address (someone's) concerns",
+    "meaningTr": "endişelerini gidermek / ele almak",
+    "noteTr": "Bir şikâyeti ya da kaygıyı ciddiye alıp çözmek.",
+    "example": {
+      "en": "We need to address the team's concerns before launch.",
+      "tr": "Lansmandan önce ekibin endişelerini ele almalıyız."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "go-the-extra-mile",
+    "kind": "idiom",
+    "text": "go the extra mile",
+    "meaningTr": "fazladan çaba göstermek",
+    "noteTr": "Beklenenden fazlasını yapmak.",
+    "example": {
+      "en": "She always goes the extra mile for her clients.",
+      "tr": "Müşterileri için her zaman fazladan çaba gösterir."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "constructive-feedback",
+    "kind": "pattern",
+    "text": "constructive feedback",
+    "meaningTr": "yapıcı geri bildirim",
+    "noteTr": "Kırıcı değil, gelişmeye yardım eden eleştiri.",
+    "example": {
+      "en": "I appreciate constructive feedback on my writing.",
+      "tr": "Yazılarım hakkında yapıcı geri bildirime değer veririm."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "room-for-improvement",
+    "kind": "idiom",
+    "text": "room for improvement",
+    "meaningTr": "geliştirilecek yanlar",
+    "noteTr": "Bir şeyin iyi ama daha da iyi olabileceğini kibarca söylemek.",
+    "example": {
+      "en": "The design is good, but there's still room for improvement.",
+      "tr": "Tasarım iyi ama hâlâ geliştirilecek yanları var."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "keep-up-the-good-work",
+    "kind": "pattern",
+    "text": "Keep up the good work!",
+    "meaningTr": "Böyle devam!",
+    "noteTr": "Takdir ederken çok kullanılır.",
+    "example": {
+      "en": "Great results this month. Keep up the good work!",
+      "tr": "Bu ay harika sonuçlar. Böyle devam!"
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "to-be-fair",
+    "kind": "pattern",
+    "text": "To be fair, …",
+    "meaningTr": "Hakkını vermek gerekirse …",
+    "noteTr": "Eleştiriyi dengelemek için.",
+    "example": {
+      "en": "To be fair, the deadline was very short.",
+      "tr": "Hakkını vermek gerekirse süre çok kısaydı."
+    },
+    "placeIds": [
+      "career",
+      "social"
+    ]
+  },
+  {
+    "id": "scope-creep",
+    "kind": "slang",
+    "text": "scope creep",
+    "meaningTr": "kapsam kayması",
+    "noteTr": "Projede kimse fark etmeden işin sürekli büyümesi.",
+    "example": {
+      "en": "We missed the deadline because of scope creep.",
+      "tr": "Kapsam kayması yüzünden teslim tarihini kaçırdık."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "bottleneck",
+    "kind": "pattern",
+    "text": "a bottleneck",
+    "meaningTr": "darboğaz",
+    "noteTr": "İşi yavaşlatan nokta ya da kişi.",
+    "example": {
+      "en": "The approval process is the real bottleneck.",
+      "tr": "Asıl darboğaz onay süreci."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "buy-some-time",
+    "kind": "idiom",
+    "text": "buy (some) time",
+    "meaningTr": "zaman kazanmak",
+    "noteTr": "Bir şeyi erteleyip kendine süre yaratmak.",
+    "example": {
+      "en": "Can you buy us some time with the client?",
+      "tr": "Müşteriyle bize biraz zaman kazandırabilir misin?"
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "realistic",
+    "kind": "pattern",
+    "text": "Let's be realistic",
+    "meaningTr": "Gerçekçi olalım",
+    "noteTr": "Fazla iyimser bir planı yumuşakça düzeltmek.",
+    "example": {
+      "en": "Let's be realistic about what we can finish this week.",
+      "tr": "Bu hafta neyi bitirebileceğimiz konusunda gerçekçi olalım."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "step-up",
+    "kind": "phrasal_verb",
+    "text": "step up",
+    "meaningTr": "sorumluluk almak / bir üst seviyeye çıkmak",
+    "noteTr": "Daha fazla sorumluluk üstlenmek.",
+    "example": {
+      "en": "When the manager left, Elif stepped up and led the team.",
+      "tr": "Müdür ayrılınca Elif sorumluluk alıp ekibi yönetti."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "track-record",
+    "kind": "idiom",
+    "text": "track record",
+    "meaningTr": "geçmiş başarılar / sicil",
+    "noteTr": "Birinin geçmişteki performansı.",
+    "example": {
+      "en": "She has a proven track record in sales.",
+      "tr": "Satışta kanıtlanmış başarıları var."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "make-a-case",
+    "kind": "idiom",
+    "text": "make a case for (something)",
+    "meaningTr": "(bir şeyi) savunmak / gerekçelendirmek",
+    "noteTr": "İkna etmek için gerekçeler sunmak.",
+    "example": {
+      "en": "He made a strong case for hiring two more people.",
+      "tr": "İki kişi daha almak için güçlü gerekçeler sundu."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "in-the-long-run",
+    "kind": "idiom",
+    "text": "in the long run",
+    "meaningTr": "uzun vadede",
+    "noteTr": "Zaman içinde ortaya çıkacak sonucu anlatmak.",
+    "example": {
+      "en": "Learning to code will pay off in the long run.",
+      "tr": "Kod yazmayı öğrenmek uzun vadede karşılığını verir."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "devils-advocate",
+    "kind": "idiom",
+    "text": "play devil's advocate",
+    "meaningTr": "şeytanın avukatlığını yapmak",
+    "noteTr": "Tartışmayı derinleştirmek için bilerek karşı görüşü savunmak.",
+    "example": {
+      "en": "Let me play devil's advocate for a second.",
+      "tr": "Bir saniyeliğine şeytanın avukatlığını yapayım."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "with-all-due-respect",
+    "kind": "pattern",
+    "text": "With all due respect, …",
+    "meaningTr": "Saygısızlık etmek istemem ama …",
+    "noteTr": "Resmî ortamda karşı çıkmadan önce söylenir; tonu dikkatli seçin, biraz sert gelebilir.",
+    "example": {
+      "en": "With all due respect, I think the numbers are wrong.",
+      "tr": "Saygısızlık etmek istemem ama bence rakamlar yanlış."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "take-your-point",
+    "kind": "pattern",
+    "text": "I take your point, but …",
+    "meaningTr": "Ne demek istediğini anlıyorum ama …",
+    "noteTr": "Karşı tarafı kabul edip kendi görüşünü eklemenin kibar yolu.",
+    "example": {
+      "en": "I take your point, but we can't afford it right now.",
+      "tr": "Ne demek istediğini anlıyorum ama şu an buna gücümüz yetmez."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "food-for-thought",
+    "kind": "idiom",
+    "text": "food for thought",
+    "meaningTr": "üzerinde düşünülecek bir şey",
+    "noteTr": "Düşündüren bir fikir ya da bilgi.",
+    "example": {
+      "en": "That article gave me a lot of food for thought.",
+      "tr": "O makale bana üzerinde düşünecek çok şey verdi."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "hand-in-notice",
+    "kind": "pattern",
+    "text": "hand in (one's) notice",
+    "meaningTr": "istifa dilekçesi vermek",
+    "noteTr": "İşten ayrılacağını resmî olarak bildirmek. \"give notice\" da denir.",
+    "example": {
+      "en": "He handed in his notice on Friday.",
+      "tr": "Cuma günü istifasını verdi."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "burn-bridges",
+    "kind": "idiom",
+    "text": "burn (one's) bridges",
+    "meaningTr": "köprüleri atmak",
+    "noteTr": "Geri dönüşü imkânsız kılacak şekilde ilişkiyi bozmak.",
+    "example": {
+      "en": "Leave politely. You don't want to burn your bridges.",
+      "tr": "Kibarca ayrıl. Köprüleri atmak istemezsin."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "counter-offer",
+    "kind": "pattern",
+    "text": "a counter-offer",
+    "meaningTr": "karşı teklif",
+    "noteTr": "Ayrılmak isteyen çalışanı tutmak ya da pazarlıkta yeni teklif sunmak için.",
+    "example": {
+      "en": "My boss made me a counter-offer, but I said no.",
+      "tr": "Patronum karşı teklif yaptı ama reddettim."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "part-ways",
+    "kind": "idiom",
+    "text": "part ways",
+    "meaningTr": "yollarını ayırmak",
+    "noteTr": "Bir iş ilişkisini ya da birlikteliği sonlandırmak.",
+    "example": {
+      "en": "After ten years, the two founders parted ways.",
+      "tr": "On yılın ardından iki kurucu yollarını ayırdı."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "clear-the-air",
+    "kind": "idiom",
+    "text": "clear the air",
+    "meaningTr": "havayı temizlemek / gerginliği gidermek",
+    "noteTr": "Bir sorunu açıkça konuşarak gerginliği bitirmek.",
+    "example": {
+      "en": "We need to talk and clear the air.",
+      "tr": "Konuşup aradaki havayı temizlememiz lazım."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "see-eye-to-eye",
+    "kind": "idiom",
+    "text": "see eye to eye",
+    "meaningTr": "aynı fikirde olmak",
+    "noteTr": "Genelde olumsuz kullanılır: \"We don't always see eye to eye.\"",
+    "example": {
+      "en": "My brother and I rarely see eye to eye on politics.",
+      "tr": "Kardeşimle siyasette nadiren aynı fikirdeyiz."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "common-ground",
+    "kind": "idiom",
+    "text": "common ground",
+    "meaningTr": "ortak nokta",
+    "noteTr": "Anlaşmazlıkta iki tarafın da kabul ettiği şey.",
+    "example": {
+      "en": "Let's start with the common ground we have.",
+      "tr": "Sahip olduğumuz ortak noktalardan başlayalım."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "move-forward",
+    "kind": "phrasal_verb",
+    "text": "move forward",
+    "meaningTr": "ilerlemek / yola devam etmek",
+    "noteTr": "Bir sorundan sonra işe devam etmek.",
+    "example": {
+      "en": "How do we move forward from here?",
+      "tr": "Buradan nasıl ilerleyeceğiz?"
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "leave-money-on-the-table",
+    "kind": "idiom",
+    "text": "leave money on the table",
+    "meaningTr": "masada para bırakmak",
+    "noteTr": "Daha fazlasını alabilecekken azına razı olmak.",
+    "example": {
+      "en": "If you don't negotiate, you're leaving money on the table.",
+      "tr": "Pazarlık yapmazsan masada para bırakırsın."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "know-your-worth",
+    "kind": "pattern",
+    "text": "know your worth",
+    "meaningTr": "değerini bilmek",
+    "noteTr": "Kendi becerilerinin piyasa değerinin farkında olmak.",
+    "example": {
+      "en": "Know your worth and don't accept the first offer.",
+      "tr": "Değerini bil ve ilk teklifi kabul etme."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "red-flag",
+    "kind": "idiom",
+    "text": "a red flag",
+    "meaningTr": "tehlike işareti",
+    "noteTr": "Bir şeyin ters gidebileceğini gösteren uyarı.",
+    "example": {
+      "en": "A company that never answers your emails is a red flag.",
+      "tr": "E-postalarına hiç cevap vermeyen bir şirket tehlike işaretidir."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "blur-the-lines",
+    "kind": "idiom",
+    "text": "blur the lines",
+    "meaningTr": "sınırları bulanıklaştırmak",
+    "noteTr": "İki şeyin arasındaki farkı belirsizleştirmek.",
+    "example": {
+      "en": "Working from home can blur the lines between work and life.",
+      "tr": "Evden çalışmak iş ile yaşam arasındaki sınırı bulanıklaştırabilir."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "set-boundaries",
+    "kind": "pattern",
+    "text": "set boundaries",
+    "meaningTr": "sınır koymak",
+    "noteTr": "Neyi kabul edip etmeyeceğini net belirlemek.",
+    "example": {
+      "en": "It's important to set boundaries with your boss.",
+      "tr": "Patronunla sınır koymak önemli."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "switch-off",
+    "kind": "phrasal_verb",
+    "text": "switch off",
+    "meaningTr": "kafayı boşaltmak / kapatmak",
+    "noteTr": "İşi düşünmeyi bırakıp dinlenmek; asıl anlamı \"kapatmak\".",
+    "example": {
+      "en": "I find it hard to switch off after work.",
+      "tr": "İşten sonra kafamı boşaltmakta zorlanıyorum."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "sweet-spot",
+    "kind": "idiom",
+    "text": "the sweet spot",
+    "meaningTr": "en ideal nokta",
+    "noteTr": "İki uç arasındaki en iyi denge.",
+    "example": {
+      "en": "Twenty minutes is the sweet spot for a power nap.",
+      "tr": "Kısa bir şekerleme için yirmi dakika en ideali."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "best-of-both-worlds",
+    "kind": "idiom",
+    "text": "the best of both worlds",
+    "meaningTr": "iki dünyanın en iyisi",
+    "noteTr": "İki seçeneğin avantajlarını birlikte elde etmek.",
+    "example": {
+      "en": "Living near the city and the sea gives you the best of both worlds.",
+      "tr": "Hem şehre hem denize yakın yaşamak iki dünyanın en iyisini verir."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "show-dont-tell",
+    "kind": "idiom",
+    "text": "Show, don't tell",
+    "meaningTr": "Anlatma, göster",
+    "noteTr": "Bir özelliği iddia etmek yerine örnekle kanıtlamak. Yazarlık tavsiyesi olarak da çok bilinir.",
+    "example": {
+      "en": "Good writers show, don't tell.",
+      "tr": "İyi yazarlar anlatmaz, gösterir."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "first-impression",
+    "kind": "pattern",
+    "text": "first impression",
+    "meaningTr": "ilk izlenim",
+    "noteTr": "\"You never get a second chance to make a first impression.\"",
+    "example": {
+      "en": "She made a great first impression on the team.",
+      "tr": "Ekip üzerinde harika bir ilk izlenim bıraktı."
+    },
+    "placeIds": [
+      "career",
+      "social"
+    ]
+  },
+  {
+    "id": "do-your-homework",
+    "kind": "idiom",
+    "text": "do your homework",
+    "meaningTr": "ön hazırlık yapmak / araştırmak",
+    "noteTr": "Bir görüşme ya da karar öncesi araştırma yapmak.",
+    "example": {
+      "en": "Do your homework before you buy a used car.",
+      "tr": "İkinci el araba almadan önce araştırmanı yap."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "sell-yourself",
+    "kind": "pattern",
+    "text": "sell yourself",
+    "meaningTr": "kendini iyi anlatmak / pazarlamak",
+    "noteTr": "Mülakatta güçlü yanlarını ikna edici şekilde sunmak.",
+    "example": {
+      "en": "You need to sell yourself a bit more in interviews.",
+      "tr": "Mülakatlarda kendini biraz daha iyi anlatmalısın."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "overthink",
+    "kind": "pattern",
+    "text": "overthink",
+    "meaningTr": "bir şeyi fazla kafaya takmak",
+    "noteTr": "Gereğinden fazla düşünüp kendini yormak.",
+    "example": {
+      "en": "Don't overthink it, just send the email.",
+      "tr": "Fazla kafana takma, e-postayı gönder gitsin."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "take-the-plunge",
+    "kind": "idiom",
+    "text": "take the plunge",
+    "meaningTr": "cesaret edip atlamak",
+    "noteTr": "Uzun süre düşündüğün riskli bir adımı sonunda atmak.",
+    "example": {
+      "en": "After years of planning, they finally took the plunge and opened a café.",
+      "tr": "Yıllarca plan yaptıktan sonra sonunda cesaret edip bir kafe açtılar."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "transferable-skills",
+    "kind": "pattern",
+    "text": "transferable skills",
+    "meaningTr": "aktarılabilir beceriler",
+    "noteTr": "Bir işten diğerine taşınabilen beceriler: iletişim, organizasyon vb.",
+    "example": {
+      "en": "Teaching gave me lots of transferable skills.",
+      "tr": "Öğretmenlik bana birçok aktarılabilir beceri kazandırdı."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "comfort-zone",
+    "kind": "idiom",
+    "text": "comfort zone",
+    "meaningTr": "konfor alanı",
+    "noteTr": "Alışık olduğun, risksiz durum. \"step out of your comfort zone\" = konfor alanından çıkmak.",
+    "example": {
+      "en": "Public speaking is way outside my comfort zone.",
+      "tr": "Topluluk önünde konuşmak konfor alanımın çok dışında."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "learning-curve",
+    "kind": "idiom",
+    "text": "a steep learning curve",
+    "meaningTr": "dik öğrenme eğrisi / öğrenmesi zor",
+    "noteTr": "Yeni bir işte başta çok şey öğrenmek gerekmesi.",
+    "example": {
+      "en": "The first month was a steep learning curve.",
+      "tr": "İlk ay çok şey öğrenmem gerekti."
+    },
+    "placeIds": [
+      "career"
+    ]
+  },
+  {
+    "id": "pay-off",
+    "kind": "phrasal_verb",
+    "text": "pay off",
+    "meaningTr": "karşılığını vermek / meyvesini vermek",
+    "noteTr": "Emek ya da riskin sonunda işe yaraması.",
+    "example": {
+      "en": "All that practice finally paid off.",
+      "tr": "Onca pratik sonunda meyvesini verdi."
+    },
+    "placeIds": [
+      "career"
+    ]
+  }
+]

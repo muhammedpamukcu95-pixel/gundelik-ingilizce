@@ -1,0 +1,1891 @@
+[
+  {
+    "id": "career-01",
+    "placeId": "career",
+    "titleTr": "İş mülakatı",
+    "level": "B1",
+    "speakers": {
+      "A": "Mülakatçı",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Thanks for coming in today. Let's start simple: [[tell-me-about-yourself|tell me about yourself]].",
+        "tr": "Bugün geldiğiniz için teşekkürler. Basitten başlayalım: bize kendinizden bahsedin."
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. I studied economics, and for the last two years I've worked in customer support at a travel company.",
+        "tr": "Tabii. Ekonomi okudum ve son iki yıldır bir seyahat şirketinde müşteri desteğinde çalışıyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "And why are you interested in this marketing role?",
+        "tr": "Peki neden bu pazarlama pozisyonuyla ilgileniyorsunuz?"
+      },
+      {
+        "speaker": "B",
+        "en": "Because I talk to customers every day, so I know what they actually care about.",
+        "tr": "Çünkü her gün müşterilerle konuşuyorum, bu yüzden gerçekte neyi önemsediklerini biliyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "That's interesting. But you haven't worked in marketing before, right?",
+        "tr": "İlginç. Ama daha önce pazarlamada çalışmadınız, değil mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not officially, no. But [[quick-learner|I'm a quick learner]]. Last year I taught myself basic design tools in a month.",
+        "tr": "Resmî olarak hayır. Ama çabuk öğrenirim. Geçen yıl temel tasarım araçlarını bir ayda kendi kendime öğrendim."
+      },
+      {
+        "speaker": "A",
+        "en": "Do you have any [[hands-on|hands-on experience]] with social media campaigns?",
+        "tr": "Sosyal medya kampanyalarında uygulamalı deneyiminiz var mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes. I helped run our company's Instagram page, and we doubled our followers in six months.",
+        "tr": "Evet. Şirketimizin Instagram sayfasını yönetmeye yardım ettim ve altı ayda takipçimizi ikiye katladık."
+      },
+      {
+        "speaker": "A",
+        "en": "Great. So, in one sentence, what would you [[bring-to-the-table|bring to the table]]?",
+        "tr": "Harika. Peki tek cümleyle, bize ne katardınız?"
+      },
+      {
+        "speaker": "B",
+        "en": "A real understanding of our customers, and a lot of energy to learn.",
+        "tr": "Müşterilerimizi gerçekten anlamamı ve öğrenmeye dair bolca enerji."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Adayın şu anki işi ne?",
+        "options": [
+          "Pazarlama",
+          "Müşteri desteği",
+          "Muhasebe"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Aday pazarlama deneyimi eksikliğini nasıl savunuyor?",
+        "options": [
+          "Hiç savunmuyor",
+          "Çabuk öğrendiğini örnekle anlatarak",
+          "Diploma göstererek"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Instagram sayfasında ne başarılmış?",
+        "options": [
+          "Satışlar arttı",
+          "Takipçi sayısı altı ayda ikiye katlandı",
+          "Reklam ödülü kazanıldı"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-02",
+    "placeId": "career",
+    "titleTr": "Yeni görev",
+    "level": "B1",
+    "speakers": {
+      "A": "Müdür Karen",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Have you got a minute? I'd like you to [[take-on|take on]] a new project.",
+        "tr": "Bir dakikan var mı? Yeni bir projeyi üstlenmeni istiyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. What is it?",
+        "tr": "Tabii. Nedir?"
+      },
+      {
+        "speaker": "A",
+        "en": "We're redesigning the customer newsletter, and I want you to [[in-charge-of|be in charge of]] it.",
+        "tr": "Müşteri bültenini yeniden tasarlıyoruz ve bundan senin sorumlu olmanı istiyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "That sounds exciting. Who else is on the team?",
+        "tr": "Heyecan verici görünüyor. Ekipte başka kim var?"
+      },
+      {
+        "speaker": "A",
+        "en": "Mert from design and Lisa from sales. You'll lead the weekly meetings.",
+        "tr": "Tasarımdan Mert ve satıştan Lisa. Haftalık toplantıları sen yöneteceksin."
+      },
+      {
+        "speaker": "B",
+        "en": "OK. What's the first step?",
+        "tr": "Tamam. İlk adım ne?"
+      },
+      {
+        "speaker": "A",
+        "en": "Could you send me a rough plan [[by-the-end-of-the-day|by the end of the day]]?",
+        "tr": "Gün sonuna kadar bana kabaca bir plan gönderebilir misin?"
+      },
+      {
+        "speaker": "B",
+        "en": "No problem. Should we meet after that?",
+        "tr": "Sorun değil. Ondan sonra görüşelim mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, let's [[touch-base|touch base]] tomorrow morning.",
+        "tr": "Evet, yarın sabah kısaca görüşelim."
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect. Thanks for trusting me with this.",
+        "tr": "Harika. Bu konuda bana güvendiğin için teşekkürler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Yeni proje ne?",
+        "options": [
+          "Web sitesi",
+          "Müşteri bülteninin yeniden tasarımı",
+          "Bir reklam filmi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ekipte kimler var?",
+        "options": [
+          "Sadece sen",
+          "Mert ve Lisa",
+          "Karen ve Mert"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Plan ne zamana kadar gönderilmeli?",
+        "options": [
+          "Yarın sabah",
+          "Gün sonuna kadar",
+          "Haftaya"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-03",
+    "placeId": "career",
+    "titleTr": "İzin istemek",
+    "level": "B1",
+    "speakers": {
+      "A": "Müdür Mark",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi Mark, do you have a second? I wanted to ask about [[time-off|time off]].",
+        "tr": "Merhaba Mark, bir saniyen var mı? İzin hakkında soracaktım."
+      },
+      {
+        "speaker": "A",
+        "en": "Sure, what do you need?",
+        "tr": "Tabii, neye ihtiyacın var?"
+      },
+      {
+        "speaker": "B",
+        "en": "My sister is getting married in Izmir, and I'd like to take next Thursday and Friday off.",
+        "tr": "Kız kardeşim İzmir'de evleniyor ve önümüzdeki perşembe ve cumayı izin almak istiyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Next week? That's [[short-notice|short notice]]. We have the client presentation on Friday.",
+        "tr": "Önümüzdeki hafta mı? Bu çok son dakika. Cuma günü müşteri sunumumuz var."
+      },
+      {
+        "speaker": "B",
+        "en": "I know, and I'm sorry. I only found out the date last night.",
+        "tr": "Biliyorum, kusura bakma. Tarihi daha dün gece öğrendim."
+      },
+      {
+        "speaker": "B",
+        "en": "I've already finished my slides, and Ayşe said she can present them.",
+        "tr": "Slaytlarımı çoktan bitirdim ve Ayşe onları sunabileceğini söyledi."
+      },
+      {
+        "speaker": "A",
+        "en": "Did you talk to the client about it?",
+        "tr": "Bunu müşteriyle konuştun mu?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not yet. I wanted to [[run-it-by|run it by]] you first.",
+        "tr": "Henüz değil. Önce sana danışmak istedim."
+      },
+      {
+        "speaker": "A",
+        "en": "[[fair-enough|Fair enough]]. If Ayşe is comfortable with it, you can go.",
+        "tr": "Makul. Ayşe rahatsa gidebilirsin."
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you so much, Mark. I really appreciate it.",
+        "tr": "Çok teşekkür ederim Mark. Gerçekten minnettarım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "İzin neden isteniyor?",
+        "options": [
+          "Tatil",
+          "Kız kardeşin düğünü",
+          "Hastalık"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Mark ilk başta neden tereddüt ediyor?",
+        "options": [
+          "Bütçe yok",
+          "Cuma günü müşteri sunumu var",
+          "Başka biri de izinde"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sunumu kim yapacak?",
+        "options": [
+          "Mark",
+          "Ayşe",
+          "Müşteri"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-04",
+    "placeId": "career",
+    "titleTr": "Maaş pazarlığı",
+    "level": "B2",
+    "speakers": {
+      "A": "İK müdürü Diana",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "We're very happy with how the interviews went. Before we make an offer, what salary are you looking for?",
+        "tr": "Mülakatların gidişatından çok memnunuz. Teklif yapmadan önce, nasıl bir maaş bekliyorsunuz?"
+      },
+      {
+        "speaker": "B",
+        "en": "Could you give me a [[ballpark-figure|ballpark figure]] for the role first?",
+        "tr": "Önce bu pozisyon için kabaca bir rakam verebilir misiniz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. The budget is around sixty to sixty-five thousand.",
+        "tr": "Tabii. Bütçe altmış ile altmış beş bin civarında."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. Based on my experience and the market, I was hoping for something closer to seventy-five.",
+        "tr": "Teşekkürler. Deneyimime ve piyasaya bakarak yetmiş beşe daha yakın bir şey umuyordum."
+      },
+      {
+        "speaker": "A",
+        "en": "Seventy-five is above our range, I'm afraid.",
+        "tr": "Yetmiş beş maalesef aralığımızın üstünde."
+      },
+      {
+        "speaker": "B",
+        "en": "I understand. Is the salary [[negotiable|negotiable]] at all, or are there other benefits we could discuss?",
+        "tr": "Anlıyorum. Maaş hiç konuşulabilir mi, yoksa konuşabileceğimiz başka yan haklar var mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "We could add an extra week of holiday and a training budget.",
+        "tr": "Fazladan bir hafta tatil ve bir eğitim bütçesi ekleyebiliriz."
+      },
+      {
+        "speaker": "B",
+        "en": "That helps. If you could go up to seventy, I think we could [[meet-halfway|meet halfway]].",
+        "tr": "Bu işe yarar. Yetmişe çıkabilirseniz sanırım orta yolu bulabiliriz."
+      },
+      {
+        "speaker": "A",
+        "en": "Let me talk to the director. Seventy with the extra holiday might be possible.",
+        "tr": "Direktörle konuşayım. Fazladan tatille birlikte yetmiş mümkün olabilir."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. And just so I know, how long will the offer be [[on-the-table|on the table]]?",
+        "tr": "Harika. Bir de bilgim olsun, teklif ne kadar süre geçerli olacak?"
+      },
+      {
+        "speaker": "A",
+        "en": "Until Friday. We'd love to have you on board.",
+        "tr": "Cumaya kadar. Sizi aramızda görmeyi çok isteriz."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Şirketin bütçesi ne kadar?",
+        "options": [
+          "50–55 bin",
+          "60–65 bin",
+          "70–75 bin"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Aday başta ne istiyor?",
+        "options": [
+          "60 bin",
+          "75 bine yakın",
+          "90 bin"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Şirket maaş dışında ne teklif ediyor?",
+        "options": [
+          "Şirket arabası",
+          "Fazladan bir hafta tatil ve eğitim bütçesi",
+          "Hisse"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Teklif ne zamana kadar geçerli?",
+        "options": [
+          "Pazartesi",
+          "Cuma",
+          "Ay sonu"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-05",
+    "placeId": "career",
+    "titleTr": "Zor müşteri",
+    "level": "B2",
+    "speakers": {
+      "A": "Müşteri Mr. Harris (telefonda)",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "This is the third time I've called this week. Your software keeps crashing!",
+        "tr": "Bu hafta üçüncü kez arıyorum. Yazılımınız sürekli çöküyor!"
+      },
+      {
+        "speaker": "B",
+        "en": "I'm really sorry, Mr. Harris. I can hear how frustrating this is.",
+        "tr": "Gerçekten çok üzgünüm Bay Harris. Bunun ne kadar sinir bozucu olduğunu anlıyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Frustrating? We lost a whole day of work yesterday.",
+        "tr": "Sinir bozucu mu? Dün koca bir günlük işi kaybettik."
+      },
+      {
+        "speaker": "B",
+        "en": "I understand. I know we [[wrong-foot|got off on the wrong foot]] with the first support call, and I'd like to fix that.",
+        "tr": "Anlıyorum. İlk destek görüşmesinde kötü bir başlangıç yaptığımızı biliyorum ve bunu düzeltmek istiyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "So what are you going to do about it?",
+        "tr": "Peki bununla ilgili ne yapacaksınız?"
+      },
+      {
+        "speaker": "B",
+        "en": "First, I'm going to [[escalate|escalate]] this to our senior engineers today.",
+        "tr": "Öncelikle bugün bunu kıdemli mühendislerimize ileteceğim."
+      },
+      {
+        "speaker": "B",
+        "en": "Second, I'll call you personally every afternoon until it's fixed.",
+        "tr": "İkincisi, düzelene kadar her öğleden sonra sizi bizzat arayacağım."
+      },
+      {
+        "speaker": "A",
+        "en": "Every afternoon? That's more than I expected.",
+        "tr": "Her öğleden sonra mı? Beklediğimden fazlası."
+      },
+      {
+        "speaker": "B",
+        "en": "We want to [[address-concerns|address your concerns]] properly. You're one of our oldest clients.",
+        "tr": "Endişelerinizi gereği gibi ele almak istiyoruz. En eski müşterilerimizden birisiniz."
+      },
+      {
+        "speaker": "A",
+        "en": "Well, I appreciate you [[go-the-extra-mile|going the extra mile]].",
+        "tr": "Peki, fazladan çaba gösterdiğiniz için teşekkür ederim."
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you for your patience. You'll hear from me by four o'clock.",
+        "tr": "Sabrınız için teşekkürler. Saat dörde kadar benden haber alacaksınız."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Müşteri neden kızgın?",
+        "options": [
+          "Fatura yanlış",
+          "Yazılım sürekli çöküyor",
+          "Teslimat gecikti"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen ilk olarak ne yapacaksın?",
+        "options": [
+          "İndirim teklif edeceksin",
+          "Sorunu kıdemli mühendislere ileteceksin",
+          "Yeni yazılım göndereceksin"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Müşteriyi ne sıklıkla arayacaksın?",
+        "options": [
+          "Haftada bir",
+          "Her öğleden sonra",
+          "Sorun bitince bir kez"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-06",
+    "placeId": "career",
+    "titleTr": "Geri bildirim vermek",
+    "level": "B2",
+    "speakers": {
+      "A": "Ekip arkadaşın Can",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "So, what did you think of my presentation? Be honest.",
+        "tr": "Eee, sunumum hakkında ne düşündün? Dürüst ol."
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, the content was really strong. Your research was excellent.",
+        "tr": "Açıkçası içerik çok güçlüydü. Araştırman mükemmeldi."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks. But I feel like there's a \"but\" coming.",
+        "tr": "Teşekkürler. Ama bir \"ama\" gelecekmiş gibi hissediyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, a small one. Can I give you some [[constructive-feedback|constructive feedback]]?",
+        "tr": "Ha, küçük bir tane. Sana biraz yapıcı geri bildirim verebilir miyim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Please. That's why I asked.",
+        "tr": "Lütfen. Zaten o yüzden sordum."
+      },
+      {
+        "speaker": "B",
+        "en": "The slides had a lot of text. People were reading instead of listening to you.",
+        "tr": "Slaytlarda çok fazla yazı vardı. İnsanlar seni dinlemek yerine okuyordu."
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, I noticed some people looking at their phones.",
+        "tr": "Evet, bazılarının telefonuna baktığını fark ettim."
+      },
+      {
+        "speaker": "B",
+        "en": "[[to-be-fair|To be fair]], it was the last meeting of the day. But there's definitely [[room-for-improvement|room for improvement]] with the design.",
+        "tr": "Hakkını vermek gerekirse günün son toplantısıydı. Ama tasarımda kesinlikle geliştirilecek yanlar var."
+      },
+      {
+        "speaker": "A",
+        "en": "Got it. Fewer words, more pictures.",
+        "tr": "Anladım. Daha az kelime, daha çok görsel."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. Seriously though, your numbers convinced the client. [[keep-up-the-good-work|Keep up the good work]].",
+        "tr": "Aynen. Ama cidden, rakamların müşteriyi ikna etti. Böyle devam."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sunumun en güçlü yanı ne?",
+        "options": [
+          "Tasarım",
+          "İçerik ve araştırma",
+          "Süre"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Asıl sorun ne?",
+        "options": [
+          "Çok kısa",
+          "Slaytlarda çok fazla yazı var",
+          "Rakamlar yanlış"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Can'ın kendine çıkardığı ders ne?",
+        "options": [
+          "Daha uzun konuşmak",
+          "Daha az kelime, daha çok görsel",
+          "Toplantıyı sabaha almak"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-07",
+    "placeId": "career",
+    "titleTr": "Projede gecikme",
+    "level": "B2",
+    "speakers": {
+      "A": "Proje yöneticisi Raj",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Where are we with the app? The launch is in three weeks.",
+        "tr": "Uygulamada ne durumdayız? Lansmana üç hafta var."
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, we're behind. The client keeps adding new features every week.",
+        "tr": "Açıkçası gerideyiz. Müşteri her hafta yeni özellik ekliyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Classic [[scope-creep|scope creep]]. How many new features this month?",
+        "tr": "Klasik kapsam kayması. Bu ay kaç yeni özellik geldi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Five. And the testing team is a [[bottleneck|bottleneck]] too. They only have two people.",
+        "tr": "Beş. Test ekibi de bir darboğaz. Sadece iki kişiler."
+      },
+      {
+        "speaker": "A",
+        "en": "OK. [[realistic|Let's be realistic]]. Can we launch on time with the original features?",
+        "tr": "Tamam. Gerçekçi olalım. Orijinal özelliklerle zamanında çıkabilir miyiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, if we move the new features to a second version.",
+        "tr": "Evet, yeni özellikleri ikinci sürüme bırakırsak."
+      },
+      {
+        "speaker": "A",
+        "en": "The client won't love that.",
+        "tr": "Müşteri buna pek sevinmez."
+      },
+      {
+        "speaker": "B",
+        "en": "I know. But we could [[buy-some-time|buy some time]] by showing them a demo of the new features next week.",
+        "tr": "Biliyorum. Ama gelecek hafta yeni özelliklerin bir demosunu göstererek zaman kazanabiliriz."
+      },
+      {
+        "speaker": "A",
+        "en": "Good idea. They'll see progress, and we'll keep the deadline.",
+        "tr": "İyi fikir. İlerlemeyi görürler, biz de teslim tarihini koruruz."
+      },
+      {
+        "speaker": "B",
+        "en": "And can we borrow one tester from the web team?",
+        "tr": "Bir de web ekibinden bir testçi ödünç alabilir miyiz?"
+      },
+      {
+        "speaker": "A",
+        "en": "I'll ask today. Send me the list of features for version two.",
+        "tr": "Bugün sorarım. İkinci sürüm için özellik listesini bana gönder."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Gecikmenin ana sebebi ne?",
+        "options": [
+          "Ekip hasta",
+          "Müşterinin sürekli yeni özellik eklemesi",
+          "Sunucu arızası"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Darboğaz nerede?",
+        "options": [
+          "Tasarım ekibi",
+          "Test ekibi",
+          "Müşteri"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Zaman kazanmak için ne öneriliyor?",
+        "options": [
+          "Lansmanı ertelemek",
+          "Yeni özelliklerin demosunu göstermek",
+          "Fazla mesai yapmak"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-08",
+    "placeId": "career",
+    "titleTr": "Terfi istemek",
+    "level": "C1",
+    "speakers": {
+      "A": "Direktör Helen",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Thanks for making time, Helen. I wanted to talk about my next step here.",
+        "tr": "Vakit ayırdığın için teşekkürler Helen. Buradaki bir sonraki adımım hakkında konuşmak istedim."
+      },
+      {
+        "speaker": "A",
+        "en": "Of course. What's on your mind?",
+        "tr": "Elbette. Aklında ne var?"
+      },
+      {
+        "speaker": "B",
+        "en": "Since Tom left in spring, I've been leading the analytics team unofficially. I'd like to [[step-up|step up]] into that role officially.",
+        "tr": "Tom baharda ayrıldığından beri analitik ekibini gayriresmî olarak yönetiyorum. O rolü resmî olarak üstlenmek istiyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "I've noticed. Your [[track-record|track record]] this year has been impressive.",
+        "tr": "Fark ettim. Bu yılki performansın etkileyiciydi."
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you. Let me [[make-a-case|make a case]] for it. We delivered every report on time, and the new dashboard cut the sales team's workload by about a third.",
+        "tr": "Teşekkürler. Gerekçelerimi sunayım. Her raporu zamanında teslim ettik ve yeni gösterge paneli satış ekibinin iş yükünü yaklaşık üçte bir azalttı."
+      },
+      {
+        "speaker": "A",
+        "en": "Those are strong results. My only concern is your people-management experience.",
+        "tr": "Bunlar güçlü sonuçlar. Tek endişem insan yönetimi deneyimin."
+      },
+      {
+        "speaker": "B",
+        "en": "That's fair. I'd be happy to do a leadership course, and I'd value regular feedback from you.",
+        "tr": "Haklısın. Bir liderlik kursuna katılmaktan memnun olurum ve senden düzenli geri bildirim almaya değer veririm."
+      },
+      {
+        "speaker": "A",
+        "en": "I like that you've thought it through. What about the timeline?",
+        "tr": "Üzerinde düşünmüş olman hoşuma gitti. Zamanlama ne olacak?"
+      },
+      {
+        "speaker": "B",
+        "en": "Ideally by the next review cycle. I'm committed to this company [[in-the-long-run|in the long run]], and I want my title to reflect what I'm already doing.",
+        "tr": "İdeal olarak bir sonraki değerlendirme dönemine kadar. Uzun vadede bu şirkete bağlıyım ve unvanımın zaten yaptığım işi yansıtmasını istiyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Leave it with me. I'll discuss it with HR and get back to you within two weeks.",
+        "tr": "Bana bırak. İK ile konuşup iki hafta içinde sana dönerim."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kişi hangi rolü istiyor?",
+        "options": [
+          "Satış müdürlüğü",
+          "Analitik ekibinin liderliği",
+          "İK uzmanlığı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Gösterge paneli ne sağlamış?",
+        "options": [
+          "Satışları ikiye katlamış",
+          "Satış ekibinin iş yükünü üçte bir azaltmış",
+          "Maliyeti düşürmüş"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Helen'in endişesi ne?",
+        "options": [
+          "Teknik bilgi",
+          "İnsan yönetimi deneyimi",
+          "Maaş bütçesi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kişi endişeye nasıl cevap veriyor?",
+        "options": [
+          "İtiraz ediyor",
+          "Liderlik kursu ve düzenli geri bildirim öneriyor",
+          "Başka iş aramaya başlıyor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-09",
+    "placeId": "career",
+    "titleTr": "Toplantıda karşı çıkmak",
+    "level": "C1",
+    "speakers": {
+      "A": "Pazarlama müdürü Greg",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "So the plan is simple: we cut prices by twenty percent and win back market share.",
+        "tr": "Plan basit: fiyatları yüzde yirmi düşürüp pazar payını geri kazanıyoruz."
+      },
+      {
+        "speaker": "B",
+        "en": "Can I [[devils-advocate|play devil's advocate]] for a moment?",
+        "tr": "Bir anlığına şeytanın avukatlığını yapabilir miyim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Go ahead.",
+        "tr": "Buyur."
+      },
+      {
+        "speaker": "B",
+        "en": "If we cut prices, our competitors will probably do the same. Then we're all earning less, and nobody gains customers.",
+        "tr": "Fiyat düşürürsek rakiplerimiz büyük ihtimalle aynısını yapar. O zaman hepimiz daha az kazanırız ve kimse müşteri kazanmaz."
+      },
+      {
+        "speaker": "A",
+        "en": "That's a risk, but we can't just do nothing while sales are falling.",
+        "tr": "Bu bir risk, ama satışlar düşerken öylece hiçbir şey yapmadan duramayız."
+      },
+      {
+        "speaker": "B",
+        "en": "[[take-your-point|I take your point, but]] maybe the problem isn't price. Our customer surveys mention slow delivery much more often.",
+        "tr": "Ne demek istediğini anlıyorum ama belki sorun fiyat değil. Müşteri anketlerimiz yavaş teslimattan çok daha sık bahsediyor."
+      },
+      {
+        "speaker": "A",
+        "en": "[[with-all-due-respect|With all due respect]], surveys don't always tell you what people actually do.",
+        "tr": "Saygısızlık etmek istemem ama anketler insanların gerçekte ne yaptığını her zaman söylemez."
+      },
+      {
+        "speaker": "B",
+        "en": "True. So why don't we test both? Lower prices in one region, faster delivery in another, for one month.",
+        "tr": "Doğru. O zaman neden ikisini de test etmiyoruz? Bir ay boyunca bir bölgede düşük fiyat, başka bir bölgede hızlı teslimat."
+      },
+      {
+        "speaker": "A",
+        "en": "Hmm. That would give us real data instead of guesses.",
+        "tr": "Hımm. Bu bize tahmin yerine gerçek veri sağlar."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. And it costs much less than cutting prices everywhere.",
+        "tr": "Aynen. Üstelik her yerde fiyat düşürmekten çok daha ucuz."
+      },
+      {
+        "speaker": "A",
+        "en": "OK, that's [[food-for-thought|food for thought]]. Can you put together a proposal by Thursday?",
+        "tr": "Tamam, bu üzerinde düşünmeye değer. Perşembeye kadar bir öneri hazırlayabilir misin?"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Greg'in planı ne?",
+        "options": [
+          "Reklam artırmak",
+          "Fiyatları yüzde yirmi düşürmek",
+          "Yeni ürün çıkarmak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Anketlere göre asıl sorun ne olabilir?",
+        "options": [
+          "Fiyat",
+          "Yavaş teslimat",
+          "Ürün kalitesi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Önerilen çözüm ne?",
+        "options": [
+          "Planı iptal etmek",
+          "İki yaklaşımı farklı bölgelerde bir ay test etmek",
+          "Anketi tekrarlamak"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-10",
+    "placeId": "career",
+    "titleTr": "İstifa etmek",
+    "level": "C1",
+    "speakers": {
+      "A": "Müdür Karen",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Karen, this isn't easy to say, but I'm [[hand-in-notice|handing in my notice]].",
+        "tr": "Karen, bunu söylemek kolay değil ama istifamı veriyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh. I didn't see that coming. Can I ask why?",
+        "tr": "Ah. Bunu beklemiyordum. Nedenini sorabilir miyim?"
+      },
+      {
+        "speaker": "B",
+        "en": "I've been offered a role at a start-up. It's a chance to build a product from scratch.",
+        "tr": "Bir girişimde pozisyon teklif edildi. Bir ürünü sıfırdan kurma fırsatı."
+      },
+      {
+        "speaker": "A",
+        "en": "That sounds exciting. Is it about money? Because we could look at a [[counter-offer|counter-offer]].",
+        "tr": "Heyecan verici görünüyor. Mesele para mı? Çünkü bir karşı teklife bakabiliriz."
+      },
+      {
+        "speaker": "B",
+        "en": "I appreciate that, really. But it's more about the kind of work. I've made up my mind.",
+        "tr": "Gerçekten teşekkür ederim. Ama mesele daha çok işin türü. Kararımı verdim."
+      },
+      {
+        "speaker": "A",
+        "en": "I understand. When would your last day be?",
+        "tr": "Anlıyorum. Son günün ne zaman olur?"
+      },
+      {
+        "speaker": "B",
+        "en": "My contract says four weeks, so the end of next month. I'll make sure the handover is smooth.",
+        "tr": "Sözleşmem dört hafta diyor, yani gelecek ayın sonu. Devrin sorunsuz olmasını sağlayacağım."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you. I've really enjoyed working with you.",
+        "tr": "Teşekkürler. Seninle çalışmaktan gerçekten keyif aldım."
+      },
+      {
+        "speaker": "B",
+        "en": "Me too. I've learned so much here, and I don't want to [[burn-bridges|burn any bridges]].",
+        "tr": "Ben de. Burada çok şey öğrendim ve köprüleri atmak istemem."
+      },
+      {
+        "speaker": "A",
+        "en": "You won't. Sometimes people just need to [[part-ways|part ways]] to grow. My door is always open.",
+        "tr": "Atmazsın. Bazen insanların gelişmek için yollarını ayırması gerekir. Kapım her zaman açık."
+      },
+      {
+        "speaker": "B",
+        "en": "That means a lot. I'll write a full handover document this week.",
+        "tr": "Bu benim için çok değerli. Bu hafta eksiksiz bir devir belgesi yazacağım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Neden ayrılıyor?",
+        "options": [
+          "Daha yüksek maaş",
+          "Bir ürünü sıfırdan kurma fırsatı",
+          "Taşınıyor"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Karen ne teklif ediyor?",
+        "options": [
+          "Terfi",
+          "Karşı teklif",
+          "Uzaktan çalışma"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Son çalışma günü ne zaman?",
+        "options": [
+          "Gelecek hafta",
+          "Gelecek ayın sonu",
+          "Bugün"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-11",
+    "placeId": "career",
+    "titleTr": "Ekipte gerginliği çözmek",
+    "level": "C1",
+    "speakers": {
+      "A": "Takım lideri Sofia",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Thanks for agreeing to talk. I know things have been tense between you and Daniel.",
+        "tr": "Konuşmayı kabul ettiğin için teşekkürler. Daniel'la aranda işlerin gergin olduğunu biliyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah. We just don't [[see-eye-to-eye|see eye to eye]] on how to run the project.",
+        "tr": "Evet. Projenin nasıl yürütüleceği konusunda bir türlü aynı fikirde değiliz."
+      },
+      {
+        "speaker": "A",
+        "en": "I'd like the three of us to sit down tomorrow and [[clear-the-air|clear the air]].",
+        "tr": "Yarın üçümüzün oturup aradaki havayı temizlemesini istiyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "OK. But honestly, he keeps changing my work without telling me.",
+        "tr": "Tamam. Ama açıkçası işimi bana söylemeden sürekli değiştiriyor."
+      },
+      {
+        "speaker": "A",
+        "en": "That's an important point, and you should say it to him directly, calmly.",
+        "tr": "Bu önemli bir nokta ve bunu ona doğrudan, sakin bir şekilde söylemelisin."
+      },
+      {
+        "speaker": "B",
+        "en": "And what if he gets defensive?",
+        "tr": "Peki ya savunmaya geçerse?"
+      },
+      {
+        "speaker": "A",
+        "en": "Then we'll start with the [[common-ground|common ground]]. You both want the project to succeed, right?",
+        "tr": "O zaman ortak noktadan başlarız. İkiniz de projenin başarılı olmasını istiyorsunuz, değil mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course. We just have very different styles.",
+        "tr": "Elbette. Sadece tarzlarımız çok farklı."
+      },
+      {
+        "speaker": "A",
+        "en": "Different styles can be a strength if the roles are clear. Maybe that's the real problem.",
+        "tr": "Roller net olursa farklı tarzlar bir güç olabilir. Belki asıl sorun budur."
+      },
+      {
+        "speaker": "B",
+        "en": "You might be right. Nobody ever told us who decides what.",
+        "tr": "Haklı olabilirsin. Kimin neye karar verdiğini kimse bize hiç söylemedi."
+      },
+      {
+        "speaker": "A",
+        "en": "Then that's how we [[move-forward|move forward]]: clear roles, and regular check-ins.",
+        "tr": "O zaman ilerleme yolumuz bu: net roller ve düzenli kısa görüşmeler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sorun kimin arasında?",
+        "options": [
+          "Sofia ve Daniel",
+          "Sen ve Daniel",
+          "Sen ve Sofia"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Senin Daniel hakkındaki şikâyetin ne?",
+        "options": [
+          "Toplantılara geç kalıyor",
+          "İşini sana söylemeden değiştiriyor",
+          "Hiç yardım etmiyor"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sofia'ya göre asıl sorun ne olabilir?",
+        "options": [
+          "Daniel'ın karakteri",
+          "Rollerin net olmaması",
+          "İş yükü"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-p1",
+    "kind": "podcast",
+    "placeId": "career",
+    "titleTr": "Maaşınızı nasıl konuşursunuz?",
+    "level": "C1",
+    "speakers": {
+      "A": "Sunucu Amy",
+      "B": "Sunucu Ben"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi everyone, welcome back to Work Talk. I'm Amy.",
+        "tr": "Herkese merhaba, Work Talk'a tekrar hoş geldiniz. Ben Amy."
+      },
+      {
+        "speaker": "B",
+        "en": "And I'm Ben. Today we're talking about something most people hate: negotiating your salary.",
+        "tr": "Ben de Ben. Bugün çoğu insanın nefret ettiği bir şeyden bahsediyoruz: maaş pazarlığı."
+      },
+      {
+        "speaker": "A",
+        "en": "It's so awkward, right? I remember my first job offer. I just said yes immediately.",
+        "tr": "Çok rahatsız edici, değil mi? İlk iş teklifimi hatırlıyorum. Hemen evet demiştim."
+      },
+      {
+        "speaker": "B",
+        "en": "Most people do. And that's how you [[leave-money-on-the-table|leave money on the table]].",
+        "tr": "Çoğu insan öyle yapar. İşte masada para böyle bırakılır."
+      },
+      {
+        "speaker": "A",
+        "en": "So where should people start?",
+        "tr": "Peki insanlar nereden başlamalı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Research. Before any interview, you need to [[know-your-worth|know your worth]]. Look at salary websites, ask people in the same field.",
+        "tr": "Araştırma. Her mülakattan önce değerini bilmen gerekir. Maaş sitelerine bak, aynı alandaki insanlara sor."
+      },
+      {
+        "speaker": "A",
+        "en": "And when the company asks, \"What are you expecting?\", what do you say?",
+        "tr": "Peki şirket \"Beklentiniz nedir?\" diye sorduğunda ne diyorsun?"
+      },
+      {
+        "speaker": "B",
+        "en": "Ideally, you get them to share a [[ballpark-figure|ballpark figure]] first. Whoever names a number first often loses.",
+        "tr": "İdeal olarak önce onların kabaca bir rakam söylemesini sağlarsın. Rakamı ilk söyleyen genelde kaybeder."
+      },
+      {
+        "speaker": "A",
+        "en": "But sometimes they really push you to say a number.",
+        "tr": "Ama bazen sana bir rakam söylemen için gerçekten baskı yaparlar."
+      },
+      {
+        "speaker": "B",
+        "en": "Then give a range, and make the bottom of your range a number you'd actually be happy with.",
+        "tr": "O zaman bir aralık ver ve aralığının en alt rakamı gerçekten memnun olacağın bir sayı olsun."
+      },
+      {
+        "speaker": "A",
+        "en": "That's clever. Because they'll usually go for the bottom.",
+        "tr": "Bu zekice. Çünkü genelde en alttakini seçerler."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. And always remember: almost everything is [[negotiable|negotiable]]. Not just salary.",
+        "tr": "Aynen. Ve her zaman hatırla: neredeyse her şey pazarlığa açıktır. Sadece maaş değil."
+      },
+      {
+        "speaker": "A",
+        "en": "Like what?",
+        "tr": "Mesela ne?"
+      },
+      {
+        "speaker": "B",
+        "en": "Holiday days, working from home, a training budget, even your job title.",
+        "tr": "Tatil günleri, evden çalışma, eğitim bütçesi, hatta unvanın bile."
+      },
+      {
+        "speaker": "A",
+        "en": "I once got an extra week of holiday instead of more money, and honestly, it was worth more to me.",
+        "tr": "Bir keresinde daha fazla para yerine fazladan bir hafta tatil almıştım ve açıkçası benim için daha değerliydi."
+      },
+      {
+        "speaker": "B",
+        "en": "That's a great example. Now, what about people who are scared they'll lose the offer?",
+        "tr": "Bu harika bir örnek. Peki teklifi kaybetmekten korkanlar ne yapmalı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, that's the big fear.",
+        "tr": "Evet, en büyük korku bu."
+      },
+      {
+        "speaker": "B",
+        "en": "In my experience, a polite negotiation almost never makes a company take back an offer.",
+        "tr": "Benim deneyimime göre kibar bir pazarlık neredeyse hiçbir zaman bir şirketin teklifini geri çekmesine yol açmaz."
+      },
+      {
+        "speaker": "B",
+        "en": "And if it does, honestly, that's a [[red-flag|red flag]] about the company.",
+        "tr": "Yol açarsa da açıkçası bu şirket hakkında bir tehlike işaretidir."
+      },
+      {
+        "speaker": "A",
+        "en": "Good point. What should the tone be?",
+        "tr": "İyi nokta. Ton nasıl olmalı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Positive and grateful. Something like, \"I'm really excited about this role. Is there any flexibility on the salary?\"",
+        "tr": "Olumlu ve minnettar. Şöyle bir şey: \"Bu pozisyon için gerçekten heyecanlıyım. Maaşta biraz esneklik var mı?\""
+      },
+      {
+        "speaker": "A",
+        "en": "I like that. It's not aggressive at all.",
+        "tr": "Bunu sevdim. Hiç saldırgan değil."
+      },
+      {
+        "speaker": "B",
+        "en": "And use your [[track-record|track record]]. Real numbers. \"In my last job, I increased sales by fifteen percent.\"",
+        "tr": "Bir de geçmiş başarılarını kullan. Gerçek rakamlar. \"Son işimde satışları yüzde on beş artırdım.\""
+      },
+      {
+        "speaker": "A",
+        "en": "Numbers are hard to argue with.",
+        "tr": "Rakamlarla tartışmak zordur."
+      },
+      {
+        "speaker": "B",
+        "en": "They are. And if they still can't reach your number, try to [[meet-halfway|meet halfway]].",
+        "tr": "Öyle. Hâlâ rakamına ulaşamıyorlarsa orta yolu bulmaya çalış."
+      },
+      {
+        "speaker": "A",
+        "en": "OK, quick summary for our listeners?",
+        "tr": "Tamam, dinleyicilerimiz için kısa bir özet?"
+      },
+      {
+        "speaker": "B",
+        "en": "Do your research, let them talk first, give a smart range, negotiate more than money, and stay friendly.",
+        "tr": "Araştırmanı yap, önce onları konuştur, akıllıca bir aralık ver, paradan fazlası için pazarlık et ve samimi kal."
+      },
+      {
+        "speaker": "A",
+        "en": "Perfect. And remember, the worst they can say is no.",
+        "tr": "Harika. Ve unutmayın, söyleyebilecekleri en kötü şey \"hayır\"."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. Thanks for listening, everyone.",
+        "tr": "Aynen. Dinlediğiniz için herkese teşekkürler."
+      },
+      {
+        "speaker": "A",
+        "en": "See you next week!",
+        "tr": "Gelecek hafta görüşürüz!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Ben'e göre rakamı önce kim söylemeli?",
+        "options": [
+          "Aday",
+          "Şirket",
+          "Fark etmez"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Aralık verirken en alt rakam nasıl olmalı?",
+        "options": [
+          "Olabildiğince düşük",
+          "Gerçekten memnun olacağın bir rakam",
+          "Piyasanın altında"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Amy bir keresinde para yerine ne almış?",
+        "options": [
+          "Şirket arabası",
+          "Fazladan bir hafta tatil",
+          "Daha iyi bir unvan"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kibar pazarlık yüzünden teklif geri çekilirse bu ne anlama gelir?",
+        "options": [
+          "Hata yaptığın",
+          "Şirketle ilgili bir tehlike işareti",
+          "Normal bir durum"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ben'in önerdiği ton nasıl?",
+        "options": [
+          "Sert ve kararlı",
+          "Olumlu ve minnettar",
+          "Mesafeli"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-p2",
+    "kind": "podcast",
+    "placeId": "career",
+    "titleTr": "Evden çalışmak: nimet mi, külfet mi?",
+    "level": "B2",
+    "speakers": {
+      "A": "Sunucu Amy",
+      "B": "Sunucu Ben"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Welcome to Work Talk. Today's topic is one we all have opinions about: working from home.",
+        "tr": "Work Talk'a hoş geldiniz. Bugünkü konu hepimizin fikri olan bir konu: evden çalışma."
+      },
+      {
+        "speaker": "B",
+        "en": "I've been doing it for three years now, and I have very mixed feelings.",
+        "tr": "Ben üç yıldır yapıyorum ve duygularım çok karışık."
+      },
+      {
+        "speaker": "A",
+        "en": "Let's start with the good stuff. What do you love about it?",
+        "tr": "İyi taraflarıyla başlayalım. Nesini seviyorsun?"
+      },
+      {
+        "speaker": "B",
+        "en": "No commute. I used to spend almost two hours a day on the train.",
+        "tr": "Yol yok. Eskiden günde neredeyse iki saatimi trende geçiriyordum."
+      },
+      {
+        "speaker": "A",
+        "en": "Two hours! That's ten hours a week.",
+        "tr": "İki saat! Bu haftada on saat eder."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. Now I use that time to cook, exercise, or just sleep a bit more.",
+        "tr": "Aynen. Şimdi o zamanı yemek yapmak, spor ya da biraz daha uyumak için kullanıyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "And productivity? Some managers think people don't work at home.",
+        "tr": "Peki verimlilik? Bazı yöneticiler insanların evde çalışmadığını düşünüyor."
+      },
+      {
+        "speaker": "B",
+        "en": "I actually get more done. Fewer interruptions, no one stopping by my desk to chat.",
+        "tr": "Aslında daha çok iş çıkarıyorum. Daha az bölünme var, masama sohbet için uğrayan yok."
+      },
+      {
+        "speaker": "A",
+        "en": "OK, so what's the downside?",
+        "tr": "Tamam, peki dezavantajı ne?"
+      },
+      {
+        "speaker": "B",
+        "en": "It can [[blur-the-lines|blur the lines]] between work and life. My office is also my kitchen.",
+        "tr": "İş ve yaşam arasındaki sınırları bulanıklaştırabiliyor. Ofisim aynı zamanda mutfağım."
+      },
+      {
+        "speaker": "A",
+        "en": "I know that feeling. You finish dinner and think, \"I'll just check one email.\"",
+        "tr": "O hissi bilirim. Yemeği bitirip \"Sadece bir e-postaya bakayım\" diye düşünüyorsun."
+      },
+      {
+        "speaker": "B",
+        "en": "And suddenly it's eleven at night. That's why you have to [[set-boundaries|set boundaries]].",
+        "tr": "Ve birden gece on bir oluyor. Bu yüzden sınır koymak zorundasın."
+      },
+      {
+        "speaker": "A",
+        "en": "What kind of boundaries?",
+        "tr": "Ne tür sınırlar?"
+      },
+      {
+        "speaker": "B",
+        "en": "Fixed working hours. A separate space, even if it's just a corner. And notifications off after six.",
+        "tr": "Sabit çalışma saatleri. Sadece bir köşe bile olsa ayrı bir alan. Ve altıdan sonra bildirimler kapalı."
+      },
+      {
+        "speaker": "A",
+        "en": "I find it really hard to [[switch-off|switch off]], though.",
+        "tr": "Ama ben kafamı boşaltmakta gerçekten zorlanıyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "Me too, at first. I started going for a short walk at the end of the day. It's like a fake commute.",
+        "tr": "İlk başta ben de. Gün sonunda kısa bir yürüyüşe çıkmaya başladım. Sahte bir işten eve dönüş yolu gibi."
+      },
+      {
+        "speaker": "A",
+        "en": "A fake commute! I love that.",
+        "tr": "Sahte işten eve dönüş! Buna bayıldım."
+      },
+      {
+        "speaker": "B",
+        "en": "It tells your brain that work is over.",
+        "tr": "Beynine işin bittiğini söylüyor."
+      },
+      {
+        "speaker": "A",
+        "en": "What about loneliness? A lot of listeners wrote to us about that.",
+        "tr": "Peki yalnızlık? Birçok dinleyicimiz bize bu konuda yazdı."
+      },
+      {
+        "speaker": "B",
+        "en": "That's real. I missed the small talk, the coffee breaks, the jokes.",
+        "tr": "Bu gerçek bir sorun. Sohbetleri, kahve molalarını, şakaları özledim."
+      },
+      {
+        "speaker": "A",
+        "en": "So what do you do about it?",
+        "tr": "Peki bununla ilgili ne yapıyorsun?"
+      },
+      {
+        "speaker": "B",
+        "en": "I go to the office twice a week now. Hybrid is [[sweet-spot|the sweet spot]] for me.",
+        "tr": "Artık haftada iki gün ofise gidiyorum. Benim için en ideali hibrit."
+      },
+      {
+        "speaker": "A",
+        "en": "The sweet spot. So [[best-of-both-worlds|the best of both worlds]].",
+        "tr": "En ideal nokta. Yani iki dünyanın en iyisi."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. Deep work at home, people at the office.",
+        "tr": "Aynen. Evde odaklanarak çalışma, ofiste insanlarla birlikte olma."
+      },
+      {
+        "speaker": "A",
+        "en": "Interesting. And what would you say to a manager who doesn't trust remote workers?",
+        "tr": "İlginç. Uzaktan çalışanlara güvenmeyen bir yöneticiye ne söylerdin?"
+      },
+      {
+        "speaker": "B",
+        "en": "Measure results, not hours. If the work is good and on time, where it happens doesn't matter.",
+        "tr": "Saati değil sonuçları ölç. İş iyi ve zamanındaysa nerede yapıldığının önemi yok."
+      },
+      {
+        "speaker": "A",
+        "en": "Great advice. Any final tips for our listeners?",
+        "tr": "Harika tavsiye. Dinleyicilerimiz için son tavsiyelerin?"
+      },
+      {
+        "speaker": "B",
+        "en": "Get dressed every morning, even if no one sees you. It really changes your mindset.",
+        "tr": "Kimse görmese bile her sabah giyin. Zihniyetini gerçekten değiştiriyor."
+      },
+      {
+        "speaker": "A",
+        "en": "No pajamas at your desk. Noted!",
+        "tr": "Masada pijama yok. Not edildi!"
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks for listening, everyone.",
+        "tr": "Dinlediğiniz için herkese teşekkürler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Ben eskiden günde ne kadar yol yapıyormuş?",
+        "options": [
+          "Yarım saat",
+          "Neredeyse iki saat",
+          "Dört saat"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ben evde neden daha verimli?",
+        "options": [
+          "Daha uzun çalışıyor",
+          "Daha az bölünme oluyor",
+          "Daha iyi bilgisayarı var"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "\"Sahte işten eve dönüş\" ne?",
+        "options": [
+          "Arabayla tur atmak",
+          "Gün sonunda kısa bir yürüyüş",
+          "Ofise uğramak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ben'in yalnızlık için çözümü ne?",
+        "options": [
+          "Kafede çalışmak",
+          "Haftada iki gün ofise gitmek",
+          "Online oyunlar"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ben yöneticilere ne öneriyor?",
+        "options": [
+          "Kamera açık çalışmayı",
+          "Saati değil sonuçları ölçmeyi",
+          "Her gün toplantı yapmayı"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-p3",
+    "kind": "podcast",
+    "placeId": "career",
+    "titleTr": "Mülakatta en sık yapılan hatalar",
+    "level": "B2",
+    "speakers": {
+      "A": "Sunucu Amy",
+      "B": "Sunucu Ben"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi everyone, it's Work Talk. Today, we're looking at the biggest mistakes people make in job interviews.",
+        "tr": "Herkese merhaba, burası Work Talk. Bugün insanların iş mülakatlarında yaptığı en büyük hatalara bakıyoruz."
+      },
+      {
+        "speaker": "B",
+        "en": "And Amy has interviewed hundreds of people, so she's seen them all.",
+        "tr": "Amy de yüzlerce kişiyle mülakat yaptı, yani hepsini gördü."
+      },
+      {
+        "speaker": "A",
+        "en": "Ha, I really have. Mistake number one: not doing your research.",
+        "tr": "Ha, gerçekten öyle. Bir numaralı hata: araştırma yapmamak."
+      },
+      {
+        "speaker": "B",
+        "en": "You mean about the company?",
+        "tr": "Şirket hakkında mı diyorsun?"
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. You'd be surprised how many people can't tell me what we actually do. You have to [[do-your-homework|do your homework]].",
+        "tr": "Aynen. Gerçekte ne yaptığımızı söyleyemeyen kaç kişi olduğuna şaşırırsın. Ön hazırlığını yapmak zorundasın."
+      },
+      {
+        "speaker": "B",
+        "en": "What's the minimum?",
+        "tr": "Asgari ne yapılmalı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Read their website, look at recent news, and know who their customers are.",
+        "tr": "Web sitelerini oku, son haberlere bak ve müşterilerinin kim olduğunu bil."
+      },
+      {
+        "speaker": "B",
+        "en": "OK. Mistake number two?",
+        "tr": "Tamam. İki numaralı hata?"
+      },
+      {
+        "speaker": "A",
+        "en": "Talking too much. When I say, \"Tell me about yourself,\" some people talk for ten minutes.",
+        "tr": "Çok konuşmak. \"Bize kendinden bahset\" dediğimde bazıları on dakika konuşuyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Their whole life story.",
+        "tr": "Bütün hayat hikâyeleri."
+      },
+      {
+        "speaker": "A",
+        "en": "From primary school! Keep it to about one minute, and keep it about the job.",
+        "tr": "İlkokuldan başlayarak! Yaklaşık bir dakikada tut ve işle ilgili tut."
+      },
+      {
+        "speaker": "B",
+        "en": "What about the opposite? People who are too shy?",
+        "tr": "Peki tersi? Çok çekingen olanlar?"
+      },
+      {
+        "speaker": "A",
+        "en": "That's mistake number three. You're there to [[sell-yourself|sell yourself]]. If you don't say what you're good at, nobody will.",
+        "tr": "Bu üç numaralı hata. Oraya kendini anlatmaya gidiyorsun. İyi olduğun şeyi sen söylemezsen kimse söylemez."
+      },
+      {
+        "speaker": "B",
+        "en": "But it can feel like bragging.",
+        "tr": "Ama böbürlenmek gibi gelebiliyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Not if you use examples. Don't say, \"I'm a great leader.\" Say what you did and what happened.",
+        "tr": "Örnek kullanırsan değil. \"Harika bir liderim\" deme. Ne yaptığını ve sonucunun ne olduğunu söyle."
+      },
+      {
+        "speaker": "B",
+        "en": "[[show-dont-tell|Show, don't tell]].",
+        "tr": "Anlatma, göster."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. Number four is about the [[first-impression|first impression]]. Being late, looking tired, a weak handshake.",
+        "tr": "Aynen. Dört numara ilk izlenimle ilgili. Geç kalmak, yorgun görünmek, zayıf bir el sıkışma."
+      },
+      {
+        "speaker": "B",
+        "en": "Is it really that important? It's only the first minute.",
+        "tr": "Gerçekten o kadar önemli mi? Sadece ilk dakika."
+      },
+      {
+        "speaker": "A",
+        "en": "Research says people decide a lot in the first few minutes. It's not fair, but it's true.",
+        "tr": "Araştırmalar insanların ilk birkaç dakikada çok şeye karar verdiğini söylüyor. Adil değil ama gerçek."
+      },
+      {
+        "speaker": "B",
+        "en": "And online interviews?",
+        "tr": "Peki online mülakatlar?"
+      },
+      {
+        "speaker": "A",
+        "en": "Same rules. Check your camera, your light, and what's behind you. I once saw a pile of laundry.",
+        "tr": "Aynı kurallar. Kamerana, ışığına ve arkanda ne olduğuna bak. Bir keresinde bir yığın çamaşır görmüştüm."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no!",
+        "tr": "Eyvah!"
+      },
+      {
+        "speaker": "A",
+        "en": "And the last mistake: no questions at the end. When I ask, \"Do you have any questions for us?\", please have one.",
+        "tr": "Ve son hata: sonunda hiç soru sormamak. \"Bize sormak istediğiniz bir şey var mı?\" dediğimde lütfen bir sorunuz olsun."
+      },
+      {
+        "speaker": "B",
+        "en": "What's a good one?",
+        "tr": "İyi bir soru ne olabilir?"
+      },
+      {
+        "speaker": "A",
+        "en": "\"What does success look like in this role after six months?\" It shows you're already thinking about the job.",
+        "tr": "\"Bu pozisyonda altı ay sonra başarı neye benziyor?\" Şimdiden işi düşündüğünü gösterir."
+      },
+      {
+        "speaker": "B",
+        "en": "And after the interview?",
+        "tr": "Peki mülakattan sonra?"
+      },
+      {
+        "speaker": "A",
+        "en": "Send a short thank-you email the same day. Two or three sentences. Very few people do it.",
+        "tr": "Aynı gün kısa bir teşekkür e-postası gönder. İki üç cümle. Çok az kişi yapıyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Any final advice for nervous listeners?",
+        "tr": "Gergin dinleyiciler için son bir tavsiye?"
+      },
+      {
+        "speaker": "A",
+        "en": "Prepare, then relax. Don't [[overthink|overthink]] it. They invited you because they're already interested.",
+        "tr": "Hazırlan, sonra rahatla. Fazla kafana takma. Seni zaten ilgilendikleri için davet ettiler."
+      },
+      {
+        "speaker": "B",
+        "en": "That's a nice way to think about it. Thanks, Amy.",
+        "tr": "Bunu düşünmenin güzel bir yolu. Teşekkürler Amy."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Bir numaralı hata ne?",
+        "options": [
+          "Geç kalmak",
+          "Şirket hakkında araştırma yapmamak",
+          "Soru sormamak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "\"Kendinden bahset\" sorusuna cevap ne kadar sürmeli?",
+        "options": [
+          "On dakika",
+          "Yaklaşık bir dakika",
+          "Beş dakika"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kendini anlatırken böbürlenmemek için ne yapılmalı?",
+        "options": [
+          "Hiç konuşmamak",
+          "Somut örnekler vermek",
+          "Referans mektubu okumak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Amy online mülakatta neyi görmüş?",
+        "options": [
+          "Bir kedi",
+          "Bir yığın çamaşır",
+          "Boş bir oda"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Mülakattan sonra ne yapılmalı?",
+        "options": [
+          "Ertesi hafta aramak",
+          "Aynı gün kısa bir teşekkür e-postası göndermek",
+          "Hiçbir şey"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "career-p4",
+    "kind": "podcast",
+    "placeId": "career",
+    "titleTr": "Otuzlarında kariyer değiştirmek",
+    "level": "C1",
+    "speakers": {
+      "A": "Sunucu Amy",
+      "B": "Sunucu Ben"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Welcome back to Work Talk. Ben, today's topic is personal for you, isn't it?",
+        "tr": "Work Talk'a tekrar hoş geldiniz. Ben, bugünkü konu senin için kişisel, değil mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Very. Five years ago, I was an accountant. Then, at thirty-four, I changed careers completely.",
+        "tr": "Çok. Beş yıl önce muhasebeciydim. Sonra otuz dört yaşında kariyerimi tamamen değiştirdim."
+      },
+      {
+        "speaker": "A",
+        "en": "And now you're a UX designer. What made you do it?",
+        "tr": "Şimdi de bir UX tasarımcısısın. Seni buna ne itti?"
+      },
+      {
+        "speaker": "B",
+        "en": "I was bored. Not unhappy exactly, just... I knew I'd be doing the same thing for thirty more years.",
+        "tr": "Sıkılmıştım. Tam olarak mutsuz değildim, sadece... otuz yıl daha aynı şeyi yapacağımı biliyordum."
+      },
+      {
+        "speaker": "A",
+        "en": "That's a scary thought.",
+        "tr": "Bu korkutucu bir düşünce."
+      },
+      {
+        "speaker": "B",
+        "en": "It was. But it took me almost two years to actually [[take-the-plunge|take the plunge]].",
+        "tr": "Öyleydi. Ama gerçekten cesaret edip atlamam neredeyse iki yıl sürdü."
+      },
+      {
+        "speaker": "A",
+        "en": "Why so long?",
+        "tr": "Neden bu kadar uzun?"
+      },
+      {
+        "speaker": "B",
+        "en": "Money, mostly. And fear. I had a mortgage, and I was good at my job. Leaving felt crazy.",
+        "tr": "Çoğunlukla para. Bir de korku. Ev kredim vardı ve işimde iyiydim. Ayrılmak delilik gibi geliyordu."
+      },
+      {
+        "speaker": "A",
+        "en": "So how did you do it practically?",
+        "tr": "Peki pratikte nasıl yaptın?"
+      },
+      {
+        "speaker": "B",
+        "en": "Slowly. I took an online course in the evenings, then did small design projects for friends for free.",
+        "tr": "Yavaş yavaş. Akşamları online bir kursa katıldım, sonra arkadaşlar için ücretsiz küçük tasarım projeleri yaptım."
+      },
+      {
+        "speaker": "A",
+        "en": "Building a portfolio while you still had a salary.",
+        "tr": "Hâlâ maaş alırken bir portfolyo oluşturmak."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. I didn't quit until I had five real projects to show.",
+        "tr": "Aynen. Gösterebileceğim beş gerçek projem olana kadar istifa etmedim."
+      },
+      {
+        "speaker": "A",
+        "en": "A lot of people think they'd have to start from zero. Did you?",
+        "tr": "Birçok insan sıfırdan başlamak zorunda kalacağını düşünüyor. Sen öyle mi yaptın?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not really. I had more [[transferable-skills|transferable skills]] than I thought.",
+        "tr": "Pek değil. Düşündüğümden daha fazla aktarılabilir becerim vardı."
+      },
+      {
+        "speaker": "A",
+        "en": "From accounting to design?",
+        "tr": "Muhasebeden tasarıma mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. Working with clients, explaining complex things simply, paying attention to detail. Designers need all of that.",
+        "tr": "Tabii. Müşterilerle çalışmak, karmaşık şeyleri basitçe anlatmak, detaylara dikkat etmek. Tasarımcıların bunların hepsine ihtiyacı var."
+      },
+      {
+        "speaker": "A",
+        "en": "That's a really good point. What was the hardest part?",
+        "tr": "Bu çok iyi bir nokta. En zor kısım neydi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Being a beginner again. Going from expert to junior was hard for my ego.",
+        "tr": "Yeniden acemi olmak. Uzmanlıktan çömezliğe geçmek egoma ağır geldi."
+      },
+      {
+        "speaker": "A",
+        "en": "I can imagine. You were completely out of your [[comfort-zone|comfort zone]].",
+        "tr": "Tahmin edebiliyorum. Konfor alanının tamamen dışındaydın."
+      },
+      {
+        "speaker": "B",
+        "en": "Totally. The first year was a steep [[learning-curve|learning curve]]. And I took a big pay cut.",
+        "tr": "Kesinlikle. İlk yıl çok şey öğrenmem gerekti. Bir de maaşımda büyük bir düşüş oldu."
+      },
+      {
+        "speaker": "A",
+        "en": "How big?",
+        "tr": "Ne kadar büyük?"
+      },
+      {
+        "speaker": "B",
+        "en": "About thirty percent. We had to cut back on holidays and eating out for a while.",
+        "tr": "Yüzde otuz kadar. Bir süre tatilleri ve dışarıda yemeyi kısmak zorunda kaldık."
+      },
+      {
+        "speaker": "A",
+        "en": "And was it worth it?",
+        "tr": "Peki değdi mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Absolutely. It [[pay-off|paid off]] in the end. My salary is higher now than it was in accounting, and I actually enjoy Monday mornings.",
+        "tr": "Kesinlikle. Sonunda meyvesini verdi. Maaşım şimdi muhasebedekinden yüksek ve pazartesi sabahlarından gerçekten keyif alıyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "That's the dream. What would you say to someone who's thinking about it?",
+        "tr": "Hayal bu işte. Bunu düşünen birine ne söylerdin?"
+      },
+      {
+        "speaker": "B",
+        "en": "Test it before you jump. Take a course, talk to people in the field, try a small project.",
+        "tr": "Atlamadan önce dene. Bir kursa katıl, o alandaki insanlarla konuş, küçük bir proje dene."
+      },
+      {
+        "speaker": "A",
+        "en": "And if they're scared?",
+        "tr": "Peki korkuyorlarsa?"
+      },
+      {
+        "speaker": "B",
+        "en": "Being scared is normal. It just means it matters to you.",
+        "tr": "Korkmak normal. Sadece bunun senin için önemli olduğu anlamına gelir."
+      },
+      {
+        "speaker": "A",
+        "en": "Beautiful. Thanks for sharing your story, Ben.",
+        "tr": "Çok güzel. Hikâyeni paylaştığın için teşekkürler Ben."
+      },
+      {
+        "speaker": "B",
+        "en": "My pleasure. See you next week, everyone.",
+        "tr": "Benim için zevkti. Gelecek hafta görüşürüz herkese."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Ben eskiden ne iş yapıyormuş?",
+        "options": [
+          "Öğretmen",
+          "Muhasebeci",
+          "Avukat"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ben neden iki yıl beklemiş?",
+        "options": [
+          "Kurs bulamamış",
+          "Para ve korku yüzünden",
+          "Şirketi izin vermemiş"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ben istifa etmeden önce ne yapmış?",
+        "options": [
+          "Kredi çekmiş",
+          "Beş gerçek proje içeren bir portfolyo oluşturmuş",
+          "Yurt dışına gitmiş"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "İlk yıl maaşı ne kadar düşmüş?",
+        "options": [
+          "Yüzde on",
+          "Yüzde otuz kadar",
+          "Yarı yarıya"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ben'in tavsiyesi ne?",
+        "options": [
+          "Hemen istifa etmek",
+          "Atlamadan önce küçük adımlarla denemek",
+          "Hiç değiştirmemek"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]

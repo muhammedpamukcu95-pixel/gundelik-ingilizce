@@ -1,0 +1,41 @@
+# İş ve kariyer — okuma metinleri
+== career-r1 | B1 | İş yerinde kısa e-posta yazmak | How to Write a Short Work Email | original | Gündelik İngilizce | 2026 | Özgün makale
+P: Most people at work receive dozens of emails every day. Because of this, a long email often gets ignored, or worse, misunderstood. The good news is that a clear email is not difficult to write if you follow a few simple rules.
+P: First, use a specific subject line. "Question" tells the reader nothing, but "Can we move Friday's meeting to 3 pm?" tells them exactly what you need. Second, put your main point in the first sentence. Don't start with a long introduction about the weather or your weekend.
+P: Third, keep it short. If your email needs more than five or six sentences, a quick call might be better. Use bullet points when you list several items, because they are easier to read on a phone.
+P: Finally, end with a clear next step. For example, "Could you reply by Wednesday?" is much better than "Let me know what you think." Before you press send, read your email once more and ask yourself one question: if I received this, would I understand it in ten seconds?
+? İyi bir konu satırı nasıl olmalı? | Kısa ve genel, örneğin "Soru" | *Ne istediğini açıkça söyleyen, belirli bir cümle | Hiç olmamalı
+? E-posta beş altı cümleden uzun olacaksa ne öneriliyor? | Daha küçük yazı tipi kullanmak | *Kısa bir telefon görüşmesi yapmak | İki e-postaya bölmek
+? Yazar sonunda kendimize hangi soruyu sormamızı öneriyor? | Bu e-posta yeterince kibar mı? | *Bunu ben alsaydım on saniyede anlar mıydım? | Herkesi bilgiye ekledim mi?
+
+== career-r2 | B2 | Genç bir esnafa tavsiyeler | Advice to a Young Tradesman | adapted | Benjamin Franklin | 1748 | Kamu malı eserden günümüz İngilizcesiyle uyarlama
+N: Franklin, Benjamin
+P: In 1748, the American writer and inventor Benjamin Franklin wrote a short letter to a young man who was starting his own business. The letter became famous, and some of its ideas are still repeated today.
+P: Franklin's first piece of advice was simple: remember that time is money. If a man can earn ten shillings a day by working, but he goes for a walk or sits around for half the day, he has not only spent the money he paid for his lunch. He has also lost the five shillings he could have earned.
+P: Next, Franklin wrote about reputation. A young tradesman, he said, should always pay his debts on time. People who lend money notice everything. If they hear the sound of your hammer at five in the morning or nine at night, they will happily wait for their money. But if they see you playing games in a tavern when you should be working, they will ask for it the next day.
+P: Finally, Franklin warned against small, careless spending. A few coins wasted every day can become a large sum by the end of a year. His message was clear: success does not usually come from luck, but from hard work, honesty and careful habits.
+? Mektup kime yazılmış? | Franklin'in oğluna | *Kendi işini kuran genç bir adama | Bir bankaya
+? "Time is money" ile Franklin ne demek istiyor? | Zaman satın alınabilir | *Boşa geçen zaman kazanılmayan para demektir | Çok çalışmak sağlıksızdır
+? Borç verenler genç esnafı meyhanede oyun oynarken görürse ne olur? | Daha fazla borç verirler | *Paralarını hemen ertesi gün isterler | Hiçbir şey fark etmezler
+? Franklin'e göre başarı genelde nereden gelir? | Şanstan | *Çalışkanlık, dürüstlük ve dikkatli alışkanlıklardan | Zengin bir aileden
+
+== career-r3 | B2 | Dört günlük çalışma haftası | The Four-Day Work Week | original | Gündelik İngilizce | 2026 | Özgün makale
+P: For more than a hundred years, the five-day work week has been normal in most countries. Recently, however, companies around the world have started testing a different idea: working four days a week for the same salary.
+P: Supporters say that the extra day off makes employees healthier and happier. In several trials, workers reported less stress and better sleep. Many companies also found that productivity stayed the same or even improved, because people wasted less time in long meetings and focused more on important tasks.
+P: Critics are not convinced. They point out that the system works well in offices, but it is much harder in hospitals, schools or shops, which need staff every day. Some workers also say that fitting five days of work into four makes each day longer and more tiring.
+P: The results so far suggest that the four-day week is not a magic solution, but it can work when a company changes the way it works, not just the number of days. In the end, the question may not be how many days we work, but how well we use the time we have.
+? Dört günlük haftada maaş ne oluyor? | Azalıyor | *Aynı kalıyor | Artıyor
+? Destekçilere göre denemelerde ne görülmüş? | Daha fazla toplantı | *Daha az stres ve daha iyi uyku | Daha düşük verimlilik
+? Eleştirmenlere göre sistem nerede zor işliyor? | Ofislerde | *Hastane, okul ve dükkânlarda | Fabrikalarda hiç sorun yok
+? Yazarın vardığı sonuç ne? | Dört günlük hafta her yerde uygulanmalı | *Önemli olan gün sayısı değil, zamanı ne kadar iyi kullandığımız | Beş günlük hafta en iyisi
+
+== career-r4 | C1 | Sabır ve azim üzerine | On Patience and Perseverance | adapted | Samuel Smiles | 1859 | Kamu malı eserden ("Self-Help") günümüz İngilizcesiyle uyarlama
+N: Smiles, Samuel, Self-Help, Palissy, Bernard, France
+P: In 1859, the Scottish writer Samuel Smiles published Self-Help, a book that became one of the best-selling works of its time. Its central argument was that character and effort matter far more than talent or birth.
+P: Smiles filled the book with stories of ordinary people who achieved extraordinary things through persistence. One of his favourite examples was Bernard Palissy, a potter in sixteenth-century France who spent years trying to discover the secret of making white glazed pottery. Palissy experimented again and again, failing each time. When he ran out of money, he famously burned his own furniture to keep his furnace hot. His neighbours thought he had lost his mind.
+P: Eventually, after nearly sixteen years, he succeeded, and his work became admired across the country. For Smiles, the lesson was not that everyone should burn their furniture, but that real progress is usually slow, uncomfortable and invisible to others.
+P: Modern readers may find parts of the book old-fashioned, and critics have argued that it ignores the role of luck and social advantage. Even so, its core message still resonates: people who keep going after repeated failure often achieve what more gifted but less patient people never do.
+? Smiles'ın kitabının ana fikri ne? | Yetenek her şeydir | *Karakter ve çaba, yetenek ya da doğuştan gelenden daha önemlidir | Şans başarıyı belirler
+? Palissy parası bitince ne yapmış? | Borç almış | *Fırını sıcak tutmak için kendi mobilyalarını yakmış | İşi bırakmış
+? Palissy başarıya ne kadar sürede ulaşmış? | Bir yılda | *Yaklaşık on altı yılda | Hiç ulaşamamış
+? Eleştirmenler kitabı neyle eleştiriyor? | Çok uzun olmasıyla | *Şansın ve sosyal avantajın rolünü görmezden gelmesiyle | Hikâyelerin uydurma olmasıyla

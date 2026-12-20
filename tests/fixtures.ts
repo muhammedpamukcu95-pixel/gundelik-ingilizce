@@ -5,7 +5,7 @@ import type { ContentBundle, Dialog, Reading, Word } from '../src/content/types'
 export function advancedContent(): ContentBundle {
   const base = loadContent();
   const podcast: Dialog = {
-    id: 'career-p1', kind: 'podcast', placeId: 'career', titleTr: 'Maaş pazarlığı', level: 'C1',
+    id: 'fixture-p1', kind: 'podcast', placeId: 'fixture', titleTr: 'Maaş pazarlığı', level: 'C1',
     speakers: { A: 'Amy', B: 'Ben' },
     lines: Array.from({ length: 30 }, (_, i) => ({
       speaker: i % 2 ? 'B' : 'A',
@@ -18,7 +18,7 @@ export function advancedContent(): ContentBundle {
     ],
   };
   const reading: Reading = {
-    id: 'career-r1', placeId: 'career', level: 'B2', titleTr: 'Dedektif', titleEn: 'The Detective',
+    id: 'fixture-r1', placeId: 'fixture', level: 'B2', titleTr: 'Dedektif', titleEn: 'The Detective',
     source: { kind: 'adapted', author: 'Arthur Conan Doyle', year: '1891', note: 'Kamu malı eserden uyarlama' },
     names: ['Holmes'],
     paragraphs: ['Holmes was a detective.', 'The detective runs.'],
@@ -33,7 +33,7 @@ export function advancedContent(): ContentBundle {
   ];
   return {
     ...base,
-    places: [...base.places, { id: 'career', titleTr: 'İş ve kariyer', icon: '📈', order: 11, group: 'advanced' }],
+    places: [...base.places, { id: 'fixture', titleTr: 'Deneme konusu', icon: '🧪', order: 99, group: 'advanced' }],
     dialogs: [...base.dialogs, podcast],
     readings: [reading],
     words,
