@@ -5,6 +5,8 @@ export type Route =
   | { name: 'home' }
   | { name: 'place'; placeId: string }
   | { name: 'dialog'; dialogId: string; step: StepName }
+  | { name: 'podcast'; dialogId: string }
+  | { name: 'reading'; readingId: string }
   | { name: 'review' }
   | { name: 'glossary' }
   | { name: 'settings' }
@@ -17,6 +19,8 @@ export function parseHash(h: string): Route {
   const parts = h.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
   const [head, a, b] = parts;
   if (head === 'place' && a) return { name: 'place', placeId: a };
+  if (head === 'podcast' && a) return { name: 'podcast', dialogId: a };
+  if (head === 'reading' && a) return { name: 'reading', readingId: a };
   if (head === 'dialog' && a) return { name: 'dialog', dialogId: a, step: STEPS.includes(b as StepName) ? (b as StepName) : 'read' };
   if ((SIMPLE as readonly string[]).includes(head)) return { name: head as (typeof SIMPLE)[number] };
   return { name: 'home' };
@@ -27,6 +31,8 @@ export function toHash(r: Route): string {
     case 'home': return '#/';
     case 'place': return `#/place/${encodeURIComponent(r.placeId)}`;
     case 'dialog': return `#/dialog/${encodeURIComponent(r.dialogId)}/${r.step}`;
+    case 'podcast': return `#/podcast/${encodeURIComponent(r.dialogId)}`;
+    case 'reading': return `#/reading/${encodeURIComponent(r.readingId)}`;
     default: return `#/${r.name}`;
   }
 }

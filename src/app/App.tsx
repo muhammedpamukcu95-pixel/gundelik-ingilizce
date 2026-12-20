@@ -13,12 +13,16 @@ import { Review } from '../screens/Review';
 import { Glossary } from '../screens/Glossary';
 import { Settings as SettingsScreen } from '../screens/Settings';
 import { About } from '../screens/About';
+import { PodcastScreen } from '../screens/PodcastScreen';
+import { ReadingScreen } from '../screens/ReadingScreen';
 
 function Screen({ route }: { route: Route }) {
   switch (route.name) {
     case 'home': return <Home />;
     case 'place': return <Place placeId={route.placeId} />;
     case 'dialog': return <DialogScreen dialogId={route.dialogId} step={route.step} />;
+    case 'podcast': return <PodcastScreen dialogId={route.dialogId} />;
+    case 'reading': return <ReadingScreen readingId={route.readingId} />;
     case 'review': return <Review />;
     case 'glossary': return <Glossary />;
     case 'settings': return <SettingsScreen />;

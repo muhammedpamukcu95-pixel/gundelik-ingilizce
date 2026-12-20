@@ -35,7 +35,10 @@ export function Review() {
   }
 
   const card = queue[i];
-  const phrase = content.phrases.find((p) => p.id === card.phraseId);
+  const word = card.phraseId.startsWith('w:') ? content.words.find((w) => `w:${w.lemma}` === card.phraseId) : undefined;
+  const phrase = word
+    ? { kind: null, kindLabel: word.pos, meaningTr: word.everyday, text: word.lemma, example: word.example ?? { en: '', tr: word.formal ?? '' } }
+    : (() => { const p = content.phrases.find((x) => x.id === card.phraseId); return p && { kind: p.kind, kindLabel: KIND_TR[p.kind], meaningTr: p.meaningTr, text: p.text, example: p.example }; })();
   const answer = async (correct: boolean) => {
     await store.putCard(review(card, correct, localDay(new Date())));
     if (correct) setKnown((k) => k + 1);
@@ -52,7 +55,7 @@ export function Review() {
         <button onClick={() => setI(i + 1)}>Geç</button>
       ) : (
         <section class="card flash">
-          <span class="badge">{KIND_TR[phrase.kind]}</span>
+          <span class="badge">{phrase.kindLabel}</span>
           <p class="meaning">{phrase.meaningTr}</p>
           <p class="muted">İngilizcesi neydi?</p>
           {revealed ? (
@@ -61,7 +64,7 @@ export function Review() {
                 <h2 lang="en">{phrase.text}</h2>
                 <button aria-label="Dinle" onClick={() => speak(phrase.text.replace('…', ''), { voice: voices.A, rate: settings.rate })}>▶</button>
               </div>
-              <p lang="en">{phrase.example.en}</p>
+              {phrase.example.en && <p lang="en">{phrase.example.en}</p>}
               <p class="muted">{phrase.example.tr}</p>
               <div class="row">
                 <button style="flex:1" onClick={() => answer(false)}>Bilemedim</button>
