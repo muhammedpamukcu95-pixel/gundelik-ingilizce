@@ -72,3 +72,8 @@ button.phrase { all: unset; background: var(--phrase); border-radius: 6px; paddi
 .spoken span { margin-right: 0.3em; font-size: 1.1rem; }
 .spoken .hit { color: var(--ok); }
 .spoken .missed { color: var(--warn); text-decoration: underline wavy; }
+.gloss-item { display: flex; flex-direction: column; align-items: stretch; gap: 2px; width: 100%; text-align: left; }
+.warn-badge { background: var(--warn); color: #fff; }
+.flash { text-align: left; }
+.settings label { margin: 6px 0; gap: 8px; }
+fieldset label { margin-right: 12px; }

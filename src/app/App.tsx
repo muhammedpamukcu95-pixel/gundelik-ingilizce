@@ -8,14 +8,21 @@ import { Home } from '../screens/Home';
 import { Place } from '../screens/Place';
 import { DeviceCheck } from '../screens/DeviceCheck';
 import { DialogScreen } from '../screens/dialog/DialogScreen';
+import { Review } from '../screens/Review';
+import { Glossary } from '../screens/Glossary';
+import { Settings } from '../screens/Settings';
+import { About } from '../screens/About';
 
 function Screen({ route }: { route: Route }) {
   switch (route.name) {
     case 'home': return <Home />;
     case 'place': return <Place placeId={route.placeId} />;
     case 'dialog': return <DialogScreen dialogId={route.dialogId} step={route.step} />;
+    case 'review': return <Review />;
+    case 'glossary': return <Glossary />;
+    case 'settings': return <Settings />;
+    case 'about': return <About />;
     case 'device-check': return <main><a class="back screen" href="#/settings">‹ Ayarlar</a><DeviceCheck recognizer={getRecognizer()} /></main>;
-    default: return <Home />;
   }
 }
 

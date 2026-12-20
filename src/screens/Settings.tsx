@@ -1,0 +1,103 @@
+import { useState } from 'preact/hooks';
+import { useApp } from '../app/AppContext';
+import { localDay } from '../progress/day';
+import { exportBackup, importBackup } from '../storage/backup';
+import { MODEL_MB, type ModelSize } from '../speech/stt';
+import type { Settings as S } from '../storage/db';
+
+const IMPORT_ERRORS = {
+  invalid: 'Dosya okunamadı.',
+  wrong_app: 'Bu dosya bu uygulamaya ait değil.',
+  newer_version: 'Bu yedek daha yeni bir sürümden. Önce uygulamayı güncelleyin.',
+};
+
+export function Settings() {
+  const { settings, setSettings, store, refresh } = useApp();
+  const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
+  const set = (patch: Partial<S>) => setSettings({ ...settings, ...patch });
+
+  const doExport = async () => {
+    const blob = new Blob([await exportBackup(store)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `gundelik-ingilizce-yedek-${localDay(new Date())}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
+  };
+
+  const doImport = async (e: Event) => {
+    const input = e.target as HTMLInputElement;
+    const file = input.files?.[0];
+    if (!file) return;
+    const r = await importBackup(store, await file.text());
+    input.value = '';
+    if (r.ok) {
+      await setSettings(await store.getSettings());
+      refresh();
+      setMessage({ ok: true, text: 'İlerlemeniz geri yüklendi.' });
+    } else {
+      setMessage({ ok: false, text: IMPORT_ERRORS[r.reason] });
+    }
+  };
+
+  const deleteModel = async () => {
+    try { await (globalThis as any).caches?.delete('transformers-cache'); } catch { /* nothing cached */ }
+    await set({ sttModelReady: null });
+  };
+
+  return (
+    <main class="screen settings">
+      <a class="back" href="#/">‹ Ana ekran</a>
+      <h1>Ayarlar</h1>
+
+      <section class="card">
+        <h2>Ses</h2>
+        <fieldset class="row" style="border:0;padding:0;margin:0">
+          <legend class="muted">Aksan</legend>
+          <label class="row"><input type="radio" name="accent" checked={settings.accent === 'en-US'} onChange={() => set({ accent: 'en-US' })} /> Amerikan (ABD)</label>
+          <label class="row"><input type="radio" name="accent" checked={settings.accent === 'en-GB'} onChange={() => set({ accent: 'en-GB' })} /> İngiliz</label>
+        </fieldset>
+        <label class="spread">Konuşma hızı
+          <select aria-label="Konuşma hızı" value={String(settings.rate)} onChange={(e) => set({ rate: Number((e.target as HTMLSelectElement).value) as S['rate'] })}>
+            <option value="0.75">Yavaş (0.75×)</option>
+            <option value="1">Normal (1×)</option>
+            <option value="1.25">Hızlı (1.25×)</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="card">
+        <h2>Okuma</h2>
+        <label class="row"><input type="checkbox" checked={settings.showTr} onChange={() => set({ showTr: !settings.showTr })} /> Türkçe çeviriyi her zaman göster</label>
+      </section>
+
+      <section class="card">
+        <h2>Konuşma modeli</h2>
+        <label class="spread">Model
+          <select aria-label="Model boyutu" value={settings.sttModel} onChange={(e) => set({ sttModel: (e.target as HTMLSelectElement).value as ModelSize })}>
+            <option value="tiny">{`Hızlı (tiny, ~${MODEL_MB.tiny} MB)`}</option>
+            <option value="base">{`Daha isabetli (base, ~${MODEL_MB.base} MB)`}</option>
+          </select>
+        </label>
+        <p class="muted">{settings.sttModelReady ? `İndirilmiş model: ${settings.sttModelReady}` : 'Model henüz indirilmedi. Rol yap adımında indirebilirsiniz.'}</p>
+        {settings.sttModelReady && <button onClick={deleteModel}>Modeli sil</button>}
+      </section>
+
+      <section class="card">
+        <h2>Yedek</h2>
+        <p class="muted">Telefon değiştirirken ilerlemenizi bir dosya olarak taşıyabilirsiniz. Dosya yalnızca sizde kalır.</p>
+        <button onClick={doExport}>İlerlemeyi dışa aktar</button>
+        <label class="button" style="margin-left:8px">
+          İçe aktar
+          <input type="file" accept="application/json,.json" aria-label="İçe aktar" onChange={doImport} style="display:none" />
+        </label>
+        {message && <p class={message.ok ? 'ok' : 'bad'}>{message.text}</p>}
+      </section>
+
+      <nav class="row bottom-nav">
+        <a class="button" href="#/device-check">Cihaz testi</a>
+        <a class="button" href="#/about">Hakkında ve lisanslar</a>
+      </nav>
+    </main>
+  );
+}
