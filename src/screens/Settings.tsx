@@ -1,4 +1,5 @@
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
+import { getVoices, isNovelty, pickVoices, speak } from '../speech/tts';
 import { useApp } from '../app/AppContext';
 import { localDay } from '../progress/day';
 import { exportBackup, importBackup } from '../storage/backup';
@@ -15,6 +16,26 @@ export function Settings() {
   const { settings, setSettings, store, refresh, recognizer } = useApp();
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
   const set = (patch: Partial<S>) => setSettings({ ...settings, ...patch });
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
+  useEffect(() => {
+    getVoices().then((all) => setVoices(all.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith('en') && !isNovelty(v))));
+  }, []);
+  const tryVoice = (who: 'A' | 'B') => {
+    const picked = pickVoices(voices, settings.accent, { A: settings.voiceA, B: settings.voiceB });
+    speak(who === 'A' ? 'Hi there! What can I get you?' : 'Could I get a medium latte to go, please?', { voice: picked[who], rate: settings.rate });
+  };
+  const voiceRow = (who: 'A' | 'B', label: string) => (
+    <label class="spread">{label}
+      <span class="row">
+        <select aria-label={`${label} sesi`} value={(who === 'A' ? settings.voiceA : settings.voiceB) ?? ''}
+          onChange={(e) => set(who === 'A' ? { voiceA: (e.target as HTMLSelectElement).value || null } : { voiceB: (e.target as HTMLSelectElement).value || null })}>
+          <option value="">Otomatik</option>
+          {voices.map((v) => <option value={v.voiceURI} key={v.voiceURI}>{`${v.name} (${v.lang})`}</option>)}
+        </select>
+        <button aria-label={`${label} sesini dene`} onClick={(e) => { e.preventDefault(); tryVoice(who); }}>▶</button>
+      </span>
+    </label>
+  );
 
   const doExport = async () => {
     const blob = new Blob([await exportBackup(store)], { type: 'application/json' });
@@ -65,6 +86,9 @@ export function Settings() {
             <option value="1.25">Hızlı (1.25×)</option>
           </select>
         </label>
+        {voiceRow('A', 'Karşı taraf (A)')}
+        {voiceRow('B', 'Sen (B)')}
+        <p class="muted">Daha doğal sesler için iPhone'da Ayarlar › Erişilebilirlik › Seslendirilen İçerik › Sesler › İngilizce bölümünden "Gelişmiş" ya da "Premium" bir ses indirebilirsiniz.</p>
       </section>
 
       <section class="card">

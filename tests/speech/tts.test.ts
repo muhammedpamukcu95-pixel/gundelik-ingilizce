@@ -33,6 +33,26 @@ describe('pickVoices', () => {
     expect(pickVoices([v('Yelda', 'tr-TR')], 'en-US')).toEqual({ A: null, B: null });
   });
 
+  it('never picks iOS novelty voices such as Whisper or Bubbles', () => {
+    const voices = [v('Whisper', 'en-US'), v('Bubbles', 'en-US'), v('Samantha', 'en-US'), v('Zarvox', 'en-US'), v('Fred', 'en-US')];
+    const { A, B } = pickVoices(voices, 'en-US');
+    expect(A?.name).toBe('Samantha');
+    expect(B?.name).toBe('Samantha');
+  });
+
+  it('prefers enhanced and premium voices', () => {
+    const voices = [v('Samantha', 'en-US'), v('Ava (Premium)', 'en-US'), v('Evan (Enhanced)', 'en-US')];
+    const { A, B } = pickVoices(voices, 'en-US');
+    expect([A?.name, B?.name].sort()).toEqual(['Ava (Premium)', 'Evan (Enhanced)']);
+  });
+
+  it('uses voices the user chose in settings', () => {
+    const voices = [v('Samantha', 'en-US'), v('Daniel', 'en-GB'), v('Alex', 'en-US')];
+    const { A, B } = pickVoices(voices, 'en-US', { A: 'Daniel', B: null });
+    expect(A?.name).toBe('Daniel');
+    expect(B?.name).not.toBe('Daniel');
+  });
+
   it('accepts underscore language tags used by some Android voices', () => {
     const { A } = pickVoices([v('x', 'en_US')], 'en-US');
     expect(A?.name).toBe('x');

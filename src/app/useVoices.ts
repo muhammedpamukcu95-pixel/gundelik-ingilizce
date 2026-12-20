@@ -12,10 +12,10 @@ export function useVoices(): Voices {
     let alive = true;
     getVoices().then((all) => {
       if (!alive) return;
-      const picked = pickVoices(all, settings.accent);
+      const picked = pickVoices(all, settings.accent, { A: settings.voiceA, B: settings.voiceB });
       setV({ ...picked, ready: true, available: isTtsAvailable() && !!picked.A });
     });
     return () => { alive = false; };
-  }, [settings.accent]);
+  }, [settings.accent, settings.voiceA, settings.voiceB]);
   return v;
 }

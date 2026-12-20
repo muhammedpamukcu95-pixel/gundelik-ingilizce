@@ -16,10 +16,13 @@ export interface Settings {
   sttModel: ModelSize;
   sttModelReady: ModelSize | null;
   installGuideDismissed: boolean;
+  /** Voice chosen by the user for each speaker (voiceURI), or null for automatic. */
+  voiceA: string | null;
+  voiceB: string | null;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-  accent: 'en-US', rate: 1, showTr: false, sttModel: 'base', sttModelReady: null, installGuideDismissed: false,
+  accent: 'en-US', rate: 1, showTr: false, sttModel: 'base', sttModelReady: null, installGuideDismissed: false, voiceA: null, voiceB: null,
 };
 
 export interface StoreData { progress: DialogProgress[]; cards: PhraseCard[]; streak: Streak; settings: Settings }

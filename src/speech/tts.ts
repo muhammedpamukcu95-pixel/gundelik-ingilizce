@@ -6,17 +6,38 @@ export function isTtsAvailable(): boolean {
   return typeof window !== 'undefined' && 'speechSynthesis' in window && !!window.speechSynthesis;
 }
 
-/** Picks one voice per speaker: exact accent first, on-device voices first, then any English voice. */
+// iOS/macOS novelty and robotic voices: they whisper, sing or sound like old computers.
+const NOVELTY = /^(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|kathy|ralph|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley)\b/i;
+const NATURAL = /^(samantha|alex|allison|ava|susan|tom|evan|nathan|joelle|noelle|zoe|nicky|aaron|daniel|kate|serena|arthur|martha|oliver|karen|lee|moira|tessa|rishi|google)/i;
+
+export const isNovelty = (v: SpeechSynthesisVoice) => NOVELTY.test(v.name);
+
+function quality(v: SpeechSynthesisVoice): number {
+  const id = `${v.name} ${v.voiceURI ?? ''}`.toLowerCase();
+  if (id.includes('premium')) return 0;
+  if (id.includes('enhanced')) return 1;
+  if (NATURAL.test(v.name)) return 2;
+  return 3;
+}
+
+/**
+ * Picks one voice per speaker: the user's own choice first, then the requested accent,
+ * then the best quality (premium > enhanced > natural > other), never a novelty voice.
+ */
 export function pickVoices(
   voices: SpeechSynthesisVoice[],
   accent: Accent,
+  chosen: { A: string | null; B: string | null } = { A: null, B: null },
 ): { A: SpeechSynthesisVoice | null; B: SpeechSynthesisVoice | null } {
   const english = voices.filter((v) => norm(v.lang).toLowerCase().startsWith('en'));
+  const usable = english.filter((v) => !isNovelty(v));
+  const pool = usable.length ? usable : english;
   const rank = (v: SpeechSynthesisVoice) =>
-    (norm(v.lang).toLowerCase() === accent.toLowerCase() ? 0 : 2) + (v.localService ? 0 : 1);
-  const sorted = [...english].sort((a, b) => rank(a) - rank(b));
-  const A = sorted[0] ?? null;
-  const B = sorted[1] ?? A;
+    (norm(v.lang).toLowerCase() === accent.toLowerCase() ? 0 : 10) + quality(v) + (v.localService ? 0 : 0.5);
+  const sorted = [...pool].sort((a, b) => rank(a) - rank(b));
+  const find = (id: string | null) => (id ? english.find((v) => v.voiceURI === id || v.name === id) ?? null : null);
+  const A = find(chosen.A) ?? sorted[0] ?? null;
+  const B = find(chosen.B) ?? sorted.find((v) => v !== A) ?? A;
   return { A, B };
 }
 
