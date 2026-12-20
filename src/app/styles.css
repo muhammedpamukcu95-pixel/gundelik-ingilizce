@@ -66,3 +66,6 @@ button.phrase { all: unset; background: var(--phrase); border-radius: 6px; paddi
 .option.right { border-color: var(--ok); color: var(--ok); font-weight: 600; }
 .option.wrong { border-color: var(--bad); color: var(--bad); text-decoration: line-through; }
 .score { text-align: center; font-weight: 700; font-size: 1.1rem; }
+.blank-slot { font-weight: 600; }
+.blank-slot.current { background: var(--phrase); border-radius: 6px; padding: 0 4px; }
+.answer-box { position: sticky; bottom: calc(env(safe-area-inset-bottom) + 8px); box-shadow: 0 -4px 16px rgba(0,0,0,0.08); }
