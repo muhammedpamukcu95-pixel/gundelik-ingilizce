@@ -1,0 +1,167 @@
+# İşyeri — ifadeler
+@ welcome-aboard | pattern | Welcome aboard! | Aramıza hoş geldin! | Ekibe yeni katılan birini karşılarken. Gemi deyiminden gelir ama iş hayatında çok yaygın. | Welcome aboard, we're happy to have you on the team. = Aramıza hoş geldin, ekipte olmana çok sevindik.
+@ show-you-the-ropes | idiom | show (someone) the ropes | (birine) işin inceliklerini göstermek | Yeni birine işin nasıl yapıldığını öğretmek. "learn the ropes" = işi öğrenmek. | It took me a month to learn the ropes. = İşin inceliklerini öğrenmem bir ay sürdü.
+@ let-me-know-if | pattern | Let me know if you need anything | Bir şeye ihtiyacın olursa haber ver | Yardım teklifinin en yaygın kapanış cümlesi; e-postada da çok kullanılır. | Let me know if you have any questions. = Sorun olursa haber ver. | travel, social
+@ how-was-your-weekend | pattern | How was your weekend? | Hafta sonun nasıldı? | Pazartesi sabahı ofiste klasik sohbet açılışı. | So, how was your weekend? Do anything fun? = Eee, hafta sonun nasıldı? Eğlenceli bir şey yaptın mı? | social
+@ cant-complain | idiom | Can't complain | Şikâyet edemem / Fena değil | "How are you?" ya da "How was …?" sorusuna samimi, olumlu cevap. | How's business? — Can't complain! = İşler nasıl? — Fena değil! | social
+@ chill | slang | chill / chill out | dinlenmek / kafa dinlemek | "relax" anlamında çok yaygın gündelik kelime. "It was a chill weekend." | We just chilled at home and watched movies. = Evde kafa dinleyip film izledik. | social
+@ push-back | phrasal | push back | ertelemek | Toplantı ya da teslim tarihini ileri almak. "move up" = öne çekmek. | Can we push back the deadline to Friday? = Teslim tarihini cumaya erteleyebilir miyiz?
+@ does-that-work | pattern | Does that work for you? | Size uyar mı? | Saat ya da plan önerirken karşı tarafın uygun olup olmadığını sormak. | How about Tuesday at ten? Does that work for you? = Salı saat ona ne dersiniz? Size uyar mı? | phone, social
+@ works-for-me | pattern | Works for me | Bana uyar | "Does that work for you?" sorusuna kısa olumlu cevap. | Lunch at one? — Works for me. = Öğle yemeği saat birde mi? — Bana uyar. | phone, social
+@ no-rush | pattern | No rush | Acelesi yok | Karşı tarafı rahatlatmak için. Benzeri: "Take your time." | No rush, just send it when you can. = Acelesi yok, ne zaman fırsat bulursan gönder. | social
+@ youre-on-mute | pattern | You're on mute | Sesiniz kapalı | Online toplantıların en meşhur cümlesi. | Sorry, I think I was on mute. = Pardon, sanırım sesim kapalıydı. | phone
+@ youre-breaking-up | pattern | You're breaking up | Sesiniz kesik kesik geliyor | Bağlantı kötü olduğunda telefonda ya da online toplantıda. | Sorry, you're breaking up, can you say that again? = Kusura bakma, sesin kesik geliyor, tekrar söyler misin? | phone
+@ share-my-screen | pattern | Let me share my screen | Ekranımı paylaşayım | Online toplantıda sunuma başlarken. | Can you share your screen so we can all see it? = Hepimiz görebilelim diye ekranını paylaşabilir misin?
+@ can-everyone-see | pattern | Can everyone see this? | Herkes görebiliyor mu? | Ekran paylaştıktan sonra kontrol sorusu. | Can everyone see my slides now? = Şimdi herkes slaytlarımı görebiliyor mu?
+@ swamped | slang | swamped | işe boğulmuş / çok yoğun | "very busy" demenin gündelik yolu: "I'm swamped this week." | Sorry for the late reply, I've been swamped. = Geç cevap için kusura bakma, işten başımı kaşıyamıyorum.
+@ give-a-hand | idiom | give (someone) a hand | (birine) yardım etmek | "help" anlamında samimi kalıp: "Can you give me a hand?" | Can you give me a hand with these boxes? = Şu kutular için bana yardım eder misin? | social
+@ im-on-it | slang | I'm on it | Hallediyorum / Üstündeyim | Bir işi hemen üstlendiğinizi söyler. Kısa ve enerjik. | The client needs the report today. — I'm on it! = Müşterinin raporu bugün lazım. — Hallediyorum!
+@ owe-you-one | idiom | I owe you one | Sana borçluyum | Bir iyiliğe karşılık samimi teşekkür. | Thanks for covering my shift, I owe you one. = Vardiyamı devraldığın için sağ ol, sana borçluyum. | social
+@ under-the-weather | idiom | feel under the weather | keyifsiz / hafif hasta hissetmek | Hafif hastalığı söylemenin kibar, yumuşak yolu. | I'm feeling a bit under the weather today. = Bugün biraz keyifsizim. | health, social
+@ take-the-day-off | pattern | take the day off | izin almak (o gün çalışmamak) | Bir günlüğüne işe gitmemek. "day off" = izin günü. | I'm taking Friday off to visit my parents. = Ailemi ziyaret etmek için cuma izin alıyorum.
+@ cover-for | phrasal | cover for (someone) | (birinin) yerine bakmak | Biri yokken onun işini üstlenmek. | Can you cover for me at the meeting tomorrow? = Yarınki toplantıda benim yerime bakabilir misin?
+@ feel-better | pattern | Feel better! / Get well soon! | Geçmiş olsun! | Hasta birine söylenir. "Get well soon" daha resmî/yazılı. | Sorry you're sick, feel better soon! = Hasta olmana üzüldüm, çabuk iyileş! | health, social
+@ heads-up | idiom | a heads-up | önceden haber / uyarı | Bir şeyi önceden bildirmek: "Just a heads-up, the meeting moved to three." | Thanks for the heads-up about the traffic. = Trafik için haber verdiğin için sağ ol.
+@ behind-schedule | pattern | behind schedule | planın gerisinde | Projenin gecikmeli olduğunu söyler. Tersi: "ahead of schedule". | The new building is two months behind schedule. = Yeni bina planın iki ay gerisinde.
+@ on-track | idiom | on track | yolunda / planlandığı gibi | Projenin plana uygun ilerlediğini söyler. | Are we still on track for the launch next week? = Gelecek haftaki lansman için hâlâ yolunda mıyız?
+@ loop-in | phrasal | loop (someone) in | (birini) haberdar etmek / sürece dahil etmek | Konuşmaya ya da e-postaya birini eklemek. | I'll loop in Sarah from marketing. = Pazarlamadan Sarah'yı da sürece dahil edeceğim.
+@ keep-me-posted | pattern | Keep me posted | Beni haberdar et | Gelişmelerden haber istemenin kısa yolu. | Keep me posted on how the interview goes. = Mülakatın nasıl geçtiğinden beni haberdar et. | social
+@ pick-your-brain | idiom | pick (someone's) brain | (birinin) fikrini/bilgisini almak | Bir konuda birine danışmak istediğinizi söylemenin samimi yolu. | Can I pick your brain about marketing sometime? = Bir ara pazarlama konusunda fikrini alabilir miyim?
+@ off-the-top-of-my-head | idiom | off the top of my head | aklıma ilk gelen / hemen şimdi | Düşünmeden, hazırlıksız söylediğinizi belirtir. | Off the top of my head, I'd say about fifty people. = Aklıma ilk gelen, elli kişi civarı derim.
+@ worth-a-shot | idiom | worth a shot | denemeye değer | Bir şeyin işe yarayıp yaramayacağından emin değilken. | I don't know if it'll work, but it's worth a shot. = İşe yarar mı bilmiyorum ama denemeye değer. | social
+@ sounds-good | pattern | Sounds good! | Kulağa iyi geliyor / Olur! | Bir öneriyi kabul etmenin en yaygın yolu. | Dinner at seven? — Sounds good! = Akşam yemeği yedide mi? — Olur! | social, phone
+@ my-bad | slang | My bad | Benim hatam / Pardon | Küçük bir hatayı samimi şekilde kabul etmek. Resmî ortamda "That's my mistake" deyin. | My bad, I sent you the wrong file. = Pardon, sana yanlış dosyayı göndermişim. | social
+@ it-happens | pattern | It happens | Olur öyle | Birinin hatasını hoş görmek için. | Don't worry, it happens to everyone. = Dert etme, herkesin başına gelir. | social
+@ sort-out | phrasal | sort out | halletmek / düzeltmek | Bir sorunu çözmek. ABD'de "figure out", "fix" de denir. | Don't worry, we'll sort it out tomorrow. = Merak etme, yarın hallederiz. | travel
+@ no-harm-done | idiom | No harm done | Bir şey olmadı / Zararı yok | Bir hata büyük sorun yaratmadığında karşı tarafı rahatlatmak. | You stepped on my foot? No harm done. = Ayağıma mı bastın? Bir şey olmadı. | social
+@ wrap-up | phrasal | wrap up | toparlamak / bitirmek | Toplantıyı ya da işi sonlandırmak: "Let's wrap up." | Let's wrap up and continue tomorrow. = Toparlayalım, yarın devam ederiz.
+@ circle-back | phrasal | circle back | (bir konuya) sonra dönmek | İş dilinde çok yaygın: "Let's circle back to this next week." | Can we circle back to the budget later? = Bütçe konusuna sonra dönebilir miyiz?
+@ follow-up | phrasal | follow up | takip etmek / ardından yazmak | Bir konuşmanın ardından tekrar iletişime geçmek: "I'll follow up by email." | I'm just following up on my last email. = Son e-postamla ilgili takip için yazıyorum. | phone
+@ same-page | idiom | on the same page | aynı fikirde / aynı noktada | Herkesin aynı şeyi anladığından emin olmak için. | Let's make sure we're all on the same page. = Hepimizin aynı şeyi anladığından emin olalım.
+@ take-it-offline | idiom | take this offline | bunu toplantı dışında konuşmak | Uzayan bir konuyu toplantıdan çıkarıp ayrıca konuşmak. | Good point. Let's take it offline after the call. = İyi bir nokta. Görüşmeden sonra ayrıca konuşalım.
+
+== work-01 | A2 | İlk iş günü | Ekip lideri Lisa | Sen
+A: Hi, you must be the new designer. [[welcome-aboard|Welcome aboard]]! = Merhaba, yeni tasarımcı sen olmalısın. Aramıza hoş geldin!
+B: Thanks! I'm really excited to be here. = Teşekkürler! Burada olduğum için çok heyecanlıyım.
+A: I'm Lisa. I'll [[show-you-the-ropes|show you the ropes]] this week. = Ben Lisa. Bu hafta sana işin inceliklerini göstereceğim.
+B: Great. Where should I start? = Harika. Nereden başlamalıyım?
+A: First, let's set up your laptop. Then we'll meet the team at ten. = Önce dizüstü bilgisayarını kuralım. Sonra saat onda ekiple tanışırız.
+B: Sounds good. Is there a kitchen? I'd love some coffee. = Olur. Mutfak var mı? Bir kahve iyi olurdu.
+A: Down the hall [[on-your-right|on your right]]. And [[let-me-know-if|let me know if you need anything]]. = Koridorun sonunda, sağda. Bir şeye ihtiyacın olursa haber ver.
+B: I will. Thanks, Lisa. = Veririm. Teşekkürler Lisa.
+? Yeni çalışanın işi ne? | Muhasebeci | *Tasarımcı | Yazılımcı
+? Ekiple saat kaçta tanışacaklar? | Dokuzda | *Onda | Öğlen
+? Mutfak nerede? | *Koridorun sonunda, sağda | Üst katta | Girişin yanında
+
+== work-02 | A2 | Pazartesi sabahı | İş arkadaşın Tom | Sen
+A: Morning! [[how-was-your-weekend|How was your weekend]]? = Günaydın! Hafta sonun nasıldı?
+B: [[cant-complain|Can't complain]]. I went hiking on Saturday. = Fena değildi. Cumartesi yürüyüşe gittim.
+A: Nice! Where did you go? = Güzel! Nereye gittin?
+B: Up to Bear Mountain. The view was amazing. What about you? = Bear Mountain'a. Manzara harikaydı. Ya sen?
+A: Nothing special. I just [[chill|chilled]] at home. = Özel bir şey yok. Evde kafa dinledim.
+B: Sometimes that's the best kind of weekend. = Bazen en iyi hafta sonu öyle olanıdır.
+A: True. OK, back to work, I guess! = Doğru. Neyse, işe dönelim artık!
+? Cumartesi ne yapıldı? | Sinemaya gidildi | *Doğa yürüyüşü yapıldı | Evde kalındı
+? Tom hafta sonu ne yaptı? | Seyahat etti | *Evde dinlendi | Çalıştı
+? Dağdan manzara nasılmış? | Sisli | *Harika | Sıradan
+
+== work-03 | B1 | Toplantı saatini değiştirmek | Müdür Karen | Sen
+B: Hi Karen, could we [[push-back|push back]] our meeting today? = Merhaba Karen, bugünkü toplantımızı biraz erteleyebilir miyiz?
+A: Sure. What's going on? = Tabii. Ne oldu?
+B: A client call came up at two. How about four o'clock? [[does-that-work|Does that work for you]]? = Saat ikide bir müşteri görüşmesi çıktı. Saat dört nasıl? Size uyar mı?
+A: Four [[works-for-me|works for me]]. = Dört bana uyar.
+B: Thanks. I'll send an updated invite. = Teşekkürler. Güncel bir davet gönderirim.
+A: And the report you mentioned, can you bring it? = Bahsettiğin raporu da getirebilir misin?
+B: It's almost done. Is it OK if I send it tomorrow morning? = Neredeyse bitti. Yarın sabah göndersem olur mu?
+A: [[no-rush|No rush]]. Tomorrow is fine. = Acelesi yok. Yarın olur.
+? Toplantı neden erteleniyor? | Karen hasta | *Bir müşteri görüşmesi çıktı | Rapor bitmedi
+? Toplantı saat kaça alındı? | İkiye | *Dörde | Yarın sabaha
+? Rapor ne zaman gönderilecek? | Bugün | *Yarın sabah | Gelecek hafta
+
+== work-04 | B1 | Online toplantı | Proje yöneticisi Raj | Sen
+A: Hi everyone. Can you hear me? = Herkese merhaba. Beni duyabiliyor musunuz?
+B: Yes, but I can't hear Anna. I think she's... Anna, [[youre-on-mute|you're on mute]]! = Evet, ama Anna'yı duyamıyorum. Sanırım... Anna, sesin kapalı!
+A: OK, she's back. Let's start. Can you show us the new design? = Tamam, geri geldi. Başlayalım. Bize yeni tasarımı gösterebilir misin?
+B: Sure. [[share-my-screen|Let me share my screen]]. = Tabii. Ekranımı paylaşayım.
+B: [[can-everyone-see|Can everyone see this]]? = Herkes görebiliyor mu?
+A: Yes, we can see it. Sorry, [[youre-breaking-up|you're breaking up]] a little. = Evet, görebiliyoruz. Kusura bakma, sesin biraz kesik geliyor.
+B: Is it better now? I'll turn off my camera. = Şimdi daha iyi mi? Kameramı kapatayım.
+A: Much better, thanks. Go ahead. = Çok daha iyi, teşekkürler. Devam et.
+? Anna'nın sorunu neydi? | Kamerası kapalıydı | *Sesi kapalıydı | Toplantıya geç kaldı
+? Sen ne göstermek için ekranını paylaşıyorsun? | Raporu | *Yeni tasarımı | Takvimi
+? Ses sorununu nasıl çözüyorsun? | Bilgisayarı kapatıyorsun | *Kamerayı kapatıyorsun | Telefondan bağlanıyorsun
+
+== work-05 | B1 | Çok yoğunum | İş arkadaşın Ben | Sen
+A: Hey, do you have a minute? = Selam, bir dakikan var mı?
+B: Honestly, I'm [[swamped|swamped]] today. What's up? = Açıkçası bugün işten başımı kaşıyamıyorum. Ne oldu?
+A: I need to finish these slides by three. Could you [[give-a-hand|give me a hand]]? = Bu slaytları üçe kadar bitirmem lazım. Bana yardım edebilir misin?
+B: How many slides are left? = Kaç slayt kaldı?
+A: Just five. You only need to add the charts. = Sadece beş. Grafikleri eklemen yeter.
+B: OK, send them over. [[im-on-it|I'm on it]]. = Tamam, gönder. Hallediyorum.
+A: Thank you so much. [[owe-you-one|I owe you one]]. = Çok sağ ol. Sana borçluyum.
+? Sen bugün nasılsın? | Çok boş | *Çok yoğun | Hasta
+? Ben'in işi saat kaçta bitmeli? | İkide | *Üçte | Beşte
+? Senden ne yapman isteniyor? | Slayt yazmak | *Grafikleri eklemek | Sunum yapmak
+
+== work-06 | B1 | Hasta olduğunu haber vermek | Müdür Mark (telefonda) | Sen
+B: Hi Mark, it's me. I'm sorry, but I'm [[under-the-weather|feeling under the weather]]. = Merhaba Mark, benim. Kusura bakma ama biraz rahatsızım.
+A: Oh no. Do you need to [[take-the-day-off|take the day off]]? = Eyvah. Bugün izin alman gerekiyor mu?
+B: I think so. I have a fever. = Sanırım evet. Ateşim var.
+A: Don't worry about it. What about the client meeting at eleven? = Hiç dert etme. Peki saat on birdeki müşteri toplantısı?
+B: Could Elif [[cover-for|cover for]] me? She knows the project. = Elif benim yerime bakabilir mi? Projeyi biliyor.
+A: Good idea, I'll ask her. Just rest. = İyi fikir, ona sorarım. Sen dinlen.
+B: Thanks, Mark. I'll check my email later. = Sağ ol Mark. Sonra e-postalarıma bakarım.
+A: No, don't. [[feel-better|Feel better]]! = Hayır, bakma. Geçmiş olsun!
+? Neden işe gidemiyorsun? | Arabası bozuldu | *Ateşin var | Çocuğun hasta
+? Toplantıya kim girecek? | Mark | *Elif | Kimse, iptal
+? Mark ne öneriyor? | Evden çalışmayı | *Dinlenmeyi | Doktora gitmeyi
+
+== work-07 | B2 | Proje güncellemesi | Müdür Karen | Sen
+B: Karen, just a [[heads-up|heads-up]]: the website launch is a bit [[behind-schedule|behind schedule]]. = Karen, önceden haber vereyim: web sitesi lansmanı planın biraz gerisinde.
+A: How far behind? = Ne kadar geride?
+B: About a week. The developers found some bugs during testing. = Yaklaşık bir hafta. Yazılımcılar test sırasında bazı hatalar buldu.
+A: Is everything else [[on-track|on track]]? = Geri kalan her şey yolunda mı?
+B: Yes, the design and content are ready. = Evet, tasarım ve içerik hazır.
+A: OK. Please [[loop-in|loop in]] the marketing team so they can change their plans. = Tamam. Planlarını değiştirebilmeleri için pazarlama ekibini de haberdar et.
+B: Will do. I'll email them today. = Olur. Bugün onlara e-posta atarım.
+A: Thanks. And [[keep-me-posted|keep me posted]]. = Teşekkürler. Gelişmelerden beni haberdar et.
+? Lansman ne kadar gecikmeli? | Bir gün | *Yaklaşık bir hafta | Bir ay
+? Gecikmenin sebebi ne? | Tasarım bitmedi | *Testte hatalar bulundu | Bütçe yetmedi
+? Kime haber verilecek? | Müşteriye | *Pazarlama ekibine | Yazılımcılara
+
+== work-08 | B2 | Fikir danışmak | Kıdemli iş arkadaşın Dana | Sen
+B: Dana, can I [[pick-your-brain|pick your brain]] for a minute? = Dana, bir dakika fikrini alabilir miyim?
+A: Of course. What's up? = Tabii. Ne oldu?
+B: Our newsletter isn't getting many clicks. Any ideas? = Bültenimiz pek tıklanmıyor. Fikrin var mı?
+A: [[off-the-top-of-my-head|Off the top of my head]], I'd try shorter subject lines. = Aklıma ilk gelen, daha kısa konu başlıkları denerdim.
+B: Interesting. We could test two versions next week. = İlginç. Gelecek hafta iki versiyonu test edebiliriz.
+A: It's [[worth-a-shot|worth a shot]]. And send it in the morning, not at night. = Denemeye değer. Bir de akşam değil, sabah gönder.
+B: [[sounds-good|Sounds good]]. Thanks, that's really helpful. = Olur. Teşekkürler, çok faydalı oldu.
+? Sorun ne? | Bülten geç gönderiliyor | *Bülten az tıklanıyor | Bülten çok uzun
+? Dana'nın ilk önerisi ne? | Daha çok görsel | *Daha kısa konu başlıkları | Daha uzun metin
+? Bülten ne zaman gönderilmeli? | Gece | *Sabah | Öğlen
+
+== work-09 | B1 | Küçük bir hata | İş arkadaşın Jake | Sen
+A: Hey, I think you sent me last month's report instead of this month's. = Selam, sanırım bana bu ayın raporu yerine geçen ayınkini göndermişsin.
+B: Oh, [[my-bad|my bad]]! Sorry about that. = Ah, benim hatam! Kusura bakma.
+A: [[it-happens|It happens]]. Can you send the new one? = Olur öyle. Yenisini gönderebilir misin?
+B: Sure, give me a second to [[sort-out|sort it out]]. = Tabii, halletmem için bir saniye ver.
+B: OK, sent. Did you get it? = Tamam, gönderdim. Geldi mi?
+A: Yep, got it. Thanks! = Evet, geldi. Sağ ol!
+B: Sorry again for the confusion. = Karışıklık için tekrar kusura bakma.
+A: [[no-harm-done|No harm done]]. I hadn't read it yet anyway. = Bir şey olmadı. Zaten henüz okumamıştım.
+? Hata neydi? | Rapor hiç gönderilmedi | *Yanlış ayın raporu gönderildi | Rapor eksikti
+? Jake nasıl tepki veriyor? | Çok kızıyor | *Anlayışla karşılıyor | Müdüre söylüyor
+? Jake raporu okumuş muydu? | Evet | *Hayır, henüz okumamıştı | Yarısını okumuştu
+
+== work-10 | B2 | Toplantıyı toparlamak | Proje yöneticisi Raj | Sen
+A: OK, we're almost out of time. Let's [[wrap-up|wrap up]]. = Tamam, süremiz neredeyse doldu. Toparlayalım.
+B: Before we finish, what about the budget question? = Bitirmeden önce, bütçe meselesi ne olacak?
+A: Good point, but it's a long discussion. Let's [[take-it-offline|take it offline]]. = Haklısın ama uzun bir konu. Toplantı dışında konuşalım.
+B: Sure. Can we [[circle-back|circle back]] to it on Thursday? = Tabii. Perşembe bu konuya dönebilir miyiz?
+A: Yes. I'll [[follow-up|follow up]] with an email and a time. = Evet. Ardından saatle birlikte bir e-posta atarım.
+B: Great. So the next steps are the new design and the client survey? = Harika. Yani sonraki adımlar yeni tasarım ve müşteri anketi, öyle mi?
+A: Exactly. Good, it sounds like we're all [[same-page|on the same page]]. = Aynen. Güzel, görünüşe göre hepimiz aynı noktadayız.
+? Bütçe konusu ne zaman konuşulacak? | Hemen şimdi | *Perşembe günü | Gelecek ay
+? Raj toplantıdan sonra ne yapacak? | Telefon edecek | *E-posta atacak | Rapor yazacak
+? Sonraki adımlar neler? | *Yeni tasarım ve müşteri anketi | Bütçe ve işe alım | Lansman ve parti

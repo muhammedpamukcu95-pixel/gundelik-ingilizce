@@ -1,0 +1,508 @@
+[
+  {
+    "id": "i-have-a-reservation",
+    "kind": "pattern",
+    "text": "I have a reservation",
+    "meaningTr": "Rezervasyonum var",
+    "noteTr": "Otel ya da restoranda kendinizi tanıtmanın ilk cümlesi. İngiltere'de \"booking\" daha yaygın.",
+    "example": {
+      "en": "Hi, I have a reservation for two nights.",
+      "tr": "Merhaba, iki gecelik rezervasyonum var."
+    },
+    "placeIds": [
+      "travel",
+      "cafe"
+    ]
+  },
+  {
+    "id": "under-the-name",
+    "kind": "pattern",
+    "text": "under the name …",
+    "meaningTr": "… adına",
+    "noteTr": "Rezervasyonun kimin adına olduğunu söyler.",
+    "example": {
+      "en": "The table is booked under the name Smith.",
+      "tr": "Masa Smith adına ayrılmış."
+    },
+    "placeIds": [
+      "travel",
+      "cafe",
+      "phone"
+    ]
+  },
+  {
+    "id": "check-out-time",
+    "kind": "pattern",
+    "text": "What time is check-out?",
+    "meaningTr": "Çıkış saati kaçta?",
+    "noteTr": "Otelde odayı boşaltma saatini sormak. \"check-in\" = giriş.",
+    "example": {
+      "en": "Check-out is at eleven, right?",
+      "tr": "Çıkış saat on birde, değil mi?"
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "breakfast-included",
+    "kind": "pattern",
+    "text": "Is breakfast included?",
+    "meaningTr": "Kahvaltı dahil mi?",
+    "noteTr": "Fiyata nelerin dahil olduğunu sormak: \"Is Wi-Fi included?\"",
+    "example": {
+      "en": "Is parking included in the price?",
+      "tr": "Otopark fiyata dahil mi?"
+    },
+    "placeIds": [
+      "travel",
+      "shopping"
+    ]
+  },
+  {
+    "id": "isnt-working",
+    "kind": "pattern",
+    "text": "The … isn't working",
+    "meaningTr": "… çalışmıyor",
+    "noteTr": "Arızayı bildirmenin en basit yolu.",
+    "example": {
+      "en": "The shower isn't working properly.",
+      "tr": "Duş düzgün çalışmıyor."
+    },
+    "placeIds": [
+      "travel",
+      "work",
+      "shopping"
+    ]
+  },
+  {
+    "id": "send-someone-up",
+    "kind": "pattern",
+    "text": "Could you send someone up?",
+    "meaningTr": "Birini yukarı gönderebilir misiniz?",
+    "noteTr": "Otelde odanıza görevli istemek.",
+    "example": {
+      "en": "Could you send someone up to fix the TV?",
+      "tr": "Televizyonu tamir etmek için birini gönderebilir misiniz?"
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "move-to-another-room",
+    "kind": "pattern",
+    "text": "Could I move to another room?",
+    "meaningTr": "Başka bir odaya geçebilir miyim?",
+    "noteTr": "Odada çözülemeyen bir sorun olduğunda kibar talep.",
+    "example": {
+      "en": "It's very noisy here. Could I move to another room?",
+      "tr": "Burası çok gürültülü. Başka bir odaya geçebilir miyim?"
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "late-checkout",
+    "kind": "pattern",
+    "text": "late check-out",
+    "meaningTr": "geç çıkış",
+    "noteTr": "Odadan normal saatten geç çıkma isteği; bazen ücretlidir.",
+    "example": {
+      "en": "Is it possible to get a late check-out tomorrow?",
+      "tr": "Yarın geç çıkış yapmak mümkün mü?"
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "leave-my-bags",
+    "kind": "pattern",
+    "text": "Can I leave my bags here?",
+    "meaningTr": "Çantalarımı burada bırakabilir miyim?",
+    "noteTr": "Çıkıştan sonra ya da girişten önce bavulu otelde bırakmak.",
+    "example": {
+      "en": "Can we leave our bags here until four?",
+      "tr": "Çantalarımızı saat dörde kadar burada bırakabilir miyiz?"
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "free-of-charge",
+    "kind": "pattern",
+    "text": "free of charge",
+    "meaningTr": "ücretsiz",
+    "noteTr": "\"free\" demenin daha resmî yolu; otel ve mağazalarda sık geçer.",
+    "example": {
+      "en": "Delivery is free of charge for orders over fifty dollars.",
+      "tr": "Elli doların üzerindeki siparişlerde teslimat ücretsiz."
+    },
+    "placeIds": [
+      "travel",
+      "shopping"
+    ]
+  },
+  {
+    "id": "must-see",
+    "kind": "pattern",
+    "text": "a must-see",
+    "meaningTr": "mutlaka görülmesi gereken",
+    "noteTr": "Gezilecek yer önerirken çok kullanılır.",
+    "example": {
+      "en": "The old city is a must-see if you're in town.",
+      "tr": "Şehre gelirsen eski şehir mutlaka görülmeli."
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "tourist-trap",
+    "kind": "idiom",
+    "text": "a tourist trap",
+    "meaningTr": "turist tuzağı",
+    "noteTr": "Pahalı ve kalitesiz, sadece turistlerin gittiği yer.",
+    "example": {
+      "en": "Avoid the restaurants on the main square, they're tourist traps.",
+      "tr": "Ana meydandaki restoranlardan uzak dur, turist tuzağı onlar."
+    },
+    "placeIds": [
+      "travel",
+      "cafe"
+    ]
+  },
+  {
+    "id": "off-the-beaten-path",
+    "kind": "idiom",
+    "text": "off the beaten path",
+    "meaningTr": "bilinen yolların dışında / keşfedilmemiş",
+    "noteTr": "Kalabalık turist rotası dışındaki yerler. İngiltere'de \"off the beaten track\".",
+    "example": {
+      "en": "We found a lovely village off the beaten path.",
+      "tr": "Bilinen yolların dışında çok güzel bir köy bulduk."
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "book-a-tour",
+    "kind": "pattern",
+    "text": "book a tour",
+    "meaningTr": "tur ayırtmak",
+    "noteTr": "\"book\" = rezervasyon yapmak: book a table, book a flight.",
+    "example": {
+      "en": "We booked a boat tour for Saturday.",
+      "tr": "Cumartesi için tekne turu ayırttık."
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "what-time-does-it-start",
+    "kind": "pattern",
+    "text": "What time does it start?",
+    "meaningTr": "Saat kaçta başlıyor?",
+    "noteTr": "Tur, film, toplantı için. Bitiş: \"What time does it finish?\"",
+    "example": {
+      "en": "What time does the show start tonight?",
+      "tr": "Gösteri bu akşam saat kaçta başlıyor?"
+    },
+    "placeIds": [
+      "travel",
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "meeting-point",
+    "kind": "pattern",
+    "text": "meeting point",
+    "meaningTr": "buluşma noktası",
+    "noteTr": "Turun başladığı yer.",
+    "example": {
+      "en": "The meeting point is in front of the fountain.",
+      "tr": "Buluşma noktası çeşmenin önü."
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "how-long-does-it-take",
+    "kind": "pattern",
+    "text": "How long does it take?",
+    "meaningTr": "Ne kadar sürüyor?",
+    "noteTr": "Süre sormanın temel kalıbı.",
+    "example": {
+      "en": "How long does it take to get there by train?",
+      "tr": "Oraya trenle gitmek ne kadar sürüyor?"
+    },
+    "placeIds": [
+      "travel",
+      "transit"
+    ]
+  },
+  {
+    "id": "exchange-rate",
+    "kind": "pattern",
+    "text": "exchange rate",
+    "meaningTr": "döviz kuru",
+    "noteTr": "Döviz bürosunda: \"What's the exchange rate today?\"",
+    "example": {
+      "en": "The exchange rate at the airport is terrible.",
+      "tr": "Havaalanındaki döviz kuru berbat."
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "commission",
+    "kind": "pattern",
+    "text": "Do you charge commission?",
+    "meaningTr": "Komisyon alıyor musunuz?",
+    "noteTr": "Döviz bozdururken gizli ücret olup olmadığını sormak.",
+    "example": {
+      "en": "There's no commission, but the rate is lower.",
+      "tr": "Komisyon yok ama kur daha düşük."
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "rip-off",
+    "kind": "slang",
+    "text": "a rip-off",
+    "meaningTr": "kazık",
+    "noteTr": "Bir şeyin fahiş fiyatlı olduğunu söylemek. \"We got ripped off.\" = Kazıklandık.",
+    "example": {
+      "en": "Ten dollars for a bottle of water? What a rip-off!",
+      "tr": "Bir şişe suya on dolar mı? Ne kazık!"
+    },
+    "placeIds": [
+      "travel",
+      "shopping"
+    ]
+  },
+  {
+    "id": "make-yourself-at-home",
+    "kind": "idiom",
+    "text": "Make yourself at home",
+    "meaningTr": "Kendi evin gibi rahat ol",
+    "noteTr": "Misafiri ağırlarken söylenen sıcak cümle.",
+    "example": {
+      "en": "Come in, come in, make yourself at home!",
+      "tr": "Gel gel, kendi evin gibi rahat ol!"
+    },
+    "placeIds": [
+      "travel",
+      "social"
+    ]
+  },
+  {
+    "id": "feel-free",
+    "kind": "pattern",
+    "text": "Feel free to …",
+    "meaningTr": "… çekinmeden …",
+    "noteTr": "Birine bir şeyi rahatça yapabileceğini söylemek: \"Feel free to use the kitchen.\"",
+    "example": {
+      "en": "Feel free to call me if you get lost.",
+      "tr": "Kaybolursan çekinmeden beni ara."
+    },
+    "placeIds": [
+      "travel",
+      "work",
+      "social"
+    ]
+  },
+  {
+    "id": "dont-hesitate",
+    "kind": "pattern",
+    "text": "Don't hesitate to …",
+    "meaningTr": "… çekinmeyin",
+    "noteTr": "\"Feel free\" ile benzer ama biraz daha resmî; e-postalarda yaygın.",
+    "example": {
+      "en": "Don't hesitate to contact us with any questions.",
+      "tr": "Sorularınız için bizimle iletişime geçmekten çekinmeyin."
+    },
+    "placeIds": [
+      "travel",
+      "work",
+      "phone"
+    ]
+  },
+  {
+    "id": "play-it-by-ear",
+    "kind": "idiom",
+    "text": "play it by ear",
+    "meaningTr": "duruma göre takılmak / plansız gitmek",
+    "noteTr": "Önceden plan yapmadan, ana göre karar vermek.",
+    "example": {
+      "en": "Let's not book anything and play it by ear.",
+      "tr": "Hiçbir şey ayırtmayalım, duruma göre takılırız."
+    },
+    "placeIds": [
+      "travel",
+      "social"
+    ]
+  },
+  {
+    "id": "on-a-budget",
+    "kind": "pattern",
+    "text": "on a budget",
+    "meaningTr": "kısıtlı bütçeyle",
+    "noteTr": "Az parayla seyahat etmek ya da yaşamak.",
+    "example": {
+      "en": "We're traveling on a budget, so we stay in hostels.",
+      "tr": "Kısıtlı bütçeyle geziyoruz, o yüzden hostellerde kalıyoruz."
+    },
+    "placeIds": [
+      "travel",
+      "shopping"
+    ]
+  },
+  {
+    "id": "splurge",
+    "kind": "slang",
+    "text": "splurge (on)",
+    "meaningTr": "(bir şeye) bol para harcamak",
+    "noteTr": "Kendini şımartmak için normalden fazla harcamak.",
+    "example": {
+      "en": "We decided to splurge on a nice dinner for our anniversary.",
+      "tr": "Yıldönümümüz için güzel bir yemeğe para dökmeye karar verdik."
+    },
+    "placeIds": [
+      "travel",
+      "shopping"
+    ]
+  },
+  {
+    "id": "sleep-in",
+    "kind": "phrasal_verb",
+    "text": "sleep in",
+    "meaningTr": "geç kalkmak / uyuyup kalmak",
+    "noteTr": "Bilerek sabah geç uyanmak.",
+    "example": {
+      "en": "It's Sunday, so I'm going to sleep in.",
+      "tr": "Bugün pazar, o yüzden geç kalkacağım."
+    },
+    "placeIds": [
+      "travel",
+      "social"
+    ]
+  },
+  {
+    "id": "would-you-mind",
+    "kind": "pattern",
+    "text": "Would you mind …ing?",
+    "meaningTr": "… rica etsem? / … sakıncası var mı?",
+    "noteTr": "Kibar rica: \"Would you mind taking a photo of us?\" Dikkat: \"Not at all\" = hiç sakıncası yok.",
+    "example": {
+      "en": "Would you mind closing the door, please?",
+      "tr": "Kapıyı kapatmanızı rica etsem?"
+    },
+    "placeIds": [
+      "travel",
+      "work",
+      "social"
+    ]
+  },
+  {
+    "id": "say-cheese",
+    "kind": "idiom",
+    "text": "Say cheese!",
+    "meaningTr": "Gülümse! / Çiz!",
+    "noteTr": "Fotoğraf çekerken söylenir; Türkçedeki \"Çiz!\" gibi.",
+    "example": {
+      "en": "OK everyone, squeeze together and say cheese!",
+      "tr": "Tamam millet, sıkışın ve gülümseyin!"
+    },
+    "placeIds": [
+      "travel",
+      "social"
+    ]
+  },
+  {
+    "id": "one-more",
+    "kind": "pattern",
+    "text": "Just one more",
+    "meaningTr": "Bir tane daha",
+    "noteTr": "Fotoğraf çekerken ya da yemekte.",
+    "example": {
+      "en": "Just one more photo, I blinked!",
+      "tr": "Bir tane daha, gözümü kırpmışım!"
+    },
+    "placeIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "speak-to-the-manager",
+    "kind": "pattern",
+    "text": "I'd like to speak to the manager",
+    "meaningTr": "Müdürle görüşmek istiyorum",
+    "noteTr": "Ciddi bir şikâyet için resmî ama kibar talep.",
+    "example": {
+      "en": "Could I speak to the manager, please?",
+      "tr": "Müdürle görüşebilir miyim lütfen?"
+    },
+    "placeIds": [
+      "travel",
+      "shopping",
+      "cafe"
+    ]
+  },
+  {
+    "id": "not-as-advertised",
+    "kind": "pattern",
+    "text": "not as advertised",
+    "meaningTr": "ilanda göründüğü gibi değil",
+    "noteTr": "Ürün ya da hizmet anlatıldığı gibi çıkmadığında.",
+    "example": {
+      "en": "The room was not as advertised. There's no sea view.",
+      "tr": "Oda ilanda göründüğü gibi değildi. Deniz manzarası yok."
+    },
+    "placeIds": [
+      "travel",
+      "shopping"
+    ]
+  },
+  {
+    "id": "make-it-up-to-you",
+    "kind": "phrasal_verb",
+    "text": "make it up to you",
+    "meaningTr": "telafi etmek",
+    "noteTr": "Bir hatayı ya da kötü durumu telafi etmeyi teklif etmek.",
+    "example": {
+      "en": "Sorry I missed your party. Let me make it up to you.",
+      "tr": "Partini kaçırdığım için üzgünüm. Telafi etmeme izin ver."
+    },
+    "placeIds": [
+      "travel",
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "complimentary",
+    "kind": "pattern",
+    "text": "complimentary",
+    "meaningTr": "ücretsiz / ikram",
+    "noteTr": "Otel ve restoranlarda \"bizden\" anlamında resmî kelime.",
+    "example": {
+      "en": "All guests get a complimentary welcome drink.",
+      "tr": "Tüm misafirlere ücretsiz bir hoş geldin içeceği veriliyor."
+    },
+    "placeIds": [
+      "travel",
+      "cafe"
+    ]
+  }
+]

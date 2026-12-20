@@ -1,0 +1,164 @@
+# Havaalanı — ifadeler
+@ check-a-bag | pattern | check a bag | bagaj vermek | Uçağın altına gidecek bavulu teslim etmek. "Are you checking any bags?" | I'm not checking a bag, just my backpack. = Bagaj vermiyorum, sadece sırt çantam var.
+@ window-or-aisle | pattern | Window or aisle? | Cam kenarı mı, koridor mu? | Check-in'de koltuk tercihini sorarlar. | I'd prefer an aisle seat, please. = Koridor tarafı tercih ederim lütfen.
+@ boarding-pass | pattern | boarding pass | biniş kartı | Uçağa binmek için gereken kart; telefonda da olabilir. | Please have your boarding pass ready. = Lütfen biniş kartınızı hazır bulundurun.
+@ carry-on | pattern | carry-on | kabin bagajı | Uçağa yanınızda aldığınız çanta. "hand luggage" da denir. | Is this bag small enough to be a carry-on? = Bu çanta kabin bagajı olacak kadar küçük mü?
+@ take-out | phrasal | take out | çıkarmak | Güvenlikte: "Take out your laptop and liquids." | Please take out any coins from your pockets. = Lütfen ceplerinizdeki bozuk paraları çıkarın.
+@ empty-your-pockets | pattern | empty your pockets | ceplerinizi boşaltın | Güvenlik kontrolünde sık duyulan talimat. | Could you empty your pockets into the tray? = Ceplerinizi tepsiye boşaltabilir misiniz?
+@ step-this-way | pattern | Step this way, please | Bu taraftan lütfen | Görevlilerin sizi bir yere yönlendirirken kullandığı kibar kalıp. | Step this way and wait for your name to be called. = Bu taraftan gelin ve isminizin okunmasını bekleyin. | travel
+@ purpose-of-your-visit | pattern | What's the purpose of your visit? | Ziyaretinizin amacı nedir? | Pasaport kontrolünün klasik sorusu. Cevap: "Vacation", "Business", "Visiting family". | Is the purpose of your visit business or pleasure? = Ziyaretinizin amacı iş mi, tatil mi?
+@ here-on-vacation | pattern | I'm here on vacation / on business | Tatil için / İş için buradayım | Pasaport kontrolünde kısa ve net cevap. İngiltere'de "on holiday". | We're here on business for a conference. = Bir konferans için iş amacıyla buradayız.
+@ how-long-staying | pattern | How long are you staying? | Ne kadar kalacaksınız? | Pasaport kontrolünde ve otelde sık sorulur. Cevap: "For two weeks." | How long are you staying in London? = Londra'da ne kadar kalacaksınız? | travel
+@ where-are-you-staying | pattern | Where are you staying? | Nerede kalıyorsunuz? | Konaklama yerini sorar. Cevap: "At a hotel downtown." | Where are you staying while you're in town? = Şehirdeyken nerede kalıyorsun? | travel, social
+@ baggage-claim | pattern | baggage claim | bagaj teslim alanı | Uçuştan sonra bavulları aldığınız yer. | Let's meet at baggage claim after we land. = İnince bagaj alanında buluşalım.
+@ didnt-show-up | phrasal | didn't show up | gelmedi / ortaya çıkmadı | Bavul, kişi ya da paket beklenen yerde olmadığında. | Our guide didn't show up this morning. = Rehberimiz bu sabah gelmedi. | social, work
+@ fill-out | phrasal | fill out | (form) doldurmak | İngiltere'de "fill in" da denir. | Please fill out this form and sign at the bottom. = Lütfen bu formu doldurup altını imzalayın. | health, travel
+@ as-soon-as | pattern | as soon as possible | en kısa sürede | Resmî ve gündelik; yazıda "ASAP" diye kısaltılır. | Please call me back as soon as possible. = Lütfen en kısa sürede beni geri arayın. | work, phone
+@ overweight | pattern | overweight | fazla kilolu (bagaj) | Bavul ağırlık sınırını aşınca: "Your bag is overweight." | My suitcase was two kilos overweight. = Bavulum iki kilo fazlaydı.
+@ move-some-things | pattern | move some things to … | bazı eşyaları …'e aktarmak | Fazla kiloyu çözmek için eşyaları kabin çantasına taşımak. | Let me move some things to my backpack. = Bazı eşyaları sırt çantama aktarayım.
+@ it-is-what-it-is | idiom | It is what it is | Ne yapalım, durum bu | Değiştirilemeyen bir durumu kabullenmek. | The flight's late, but it is what it is. = Uçuş gecikti ama ne yapalım, durum bu. | social, work
+@ layover | pattern | layover | aktarma beklemesi | Aktarmalı uçuşta iki uçuş arasındaki bekleme. | I have a three-hour layover in Istanbul. = İstanbul'da üç saatlik aktarma beklemem var. | travel
+@ miss-my-connection | pattern | miss my connection | aktarmayı kaçırmak | Bağlantılı uçuşu kaçırmak. "connecting flight" = aktarma uçuşu. | If this flight is late, I'll miss my connection. = Bu uçuş gecikirse aktarmamı kaçıracağım.
+@ rebook | pattern | rebook | yeniden rezervasyon yapmak | Kaçırılan ya da iptal olan uçuş için yeni bilet ayarlamak. | Can you rebook me on the next flight? = Beni bir sonraki uçuşa aktarabilir misiniz?
+@ cutting-it-close | idiom | cutting it close | son dakikaya bırakmak / kıl payı | Zamanın çok dar olduğunu söyler. | Forty minutes to change planes? That's cutting it close. = Uçak değiştirmek için kırk dakika mı? Bu çok kıl payı. | transit, work
+@ gate-has-changed | pattern | The gate has changed | Kapı değişti | Uçuş ekranında ve anonslarda sık geçer. | Did you hear? Our gate has changed to B12. = Duydun mu? Kapımız B12 olarak değişti.
+@ now-boarding | pattern | now boarding | şu an biniş yapılıyor | Anons: "Flight 204 is now boarding at gate 7." | Rows 20 to 30 are now boarding. = 20 ile 30 arası sıralar şu an biniş yapıyor.
+@ final-call | pattern | final call | son çağrı | Uçağa binmek için son anons. | This is the final call for passengers to Madrid. = Madrid yolcuları için son çağrıdır.
+@ mind-if | pattern | Do you mind if I …? | … sakıncası var mı? | İzin istemenin kibar yolu. Dikkat: "No, go ahead" = Sakıncası yok. | Do you mind if I open the window? = Pencereyi açmamın sakıncası var mı? | social, work
+@ switch-seats | pattern | switch seats | yer değiştirmek | Uçakta, otobüste ya da sinemada koltuk değiştirmek. | Would you like to switch seats with me? = Benimle yer değiştirmek ister misin? | transit
+@ overhead-bin | pattern | overhead bin | üst bagaj dolabı | Uçakta koltukların üstündeki dolap. İngiltere'de "overhead locker". | There's no more room in the overhead bin. = Üst dolapta hiç yer kalmadı.
+@ cancelled | pattern | … has been cancelled | … iptal edildi | Anonslarda çok geçer. ABD'de "canceled" diye de yazılır. | Sorry, tonight's show has been cancelled. = Üzgünüz, bu akşamki gösteri iptal edildi. | transit, travel
+@ voucher | pattern | voucher | kupon / fiş | Havayolunun yemek ya da otel için verdiği ücretsiz kullanım belgesi. | They gave us a meal voucher for the delay. = Gecikme için bize yemek kuponu verdiler. | shopping
+@ put-up | phrasal | put (someone) up | (birini) konaklatmak | Havayolu ya da arkadaşınız size kalacak yer sağladığında. | My cousin can put us up for the night. = Kuzenim bizi bu gece misafir edebilir. | travel, social
+@ best-we-can-do | pattern | That's the best we can do | Yapabileceğimiz en iyisi bu | Görevlinin daha fazla seçenek olmadığını kibarca söylemesi. | I'm sorry, but that's the best I can do. = Kusura bakmayın ama yapabileceğimin en iyisi bu. | shopping, phone
+@ jet-lagged | pattern | jet-lagged | jet lag olmuş / saat farkı yorgunu | Saat farkından dolayı yorgun ve uykusuz olmak. | I'm still jet-lagged, I woke up at four. = Hâlâ saat farkı yorgunuyum, dörtte uyandım. | travel
+@ red-eye | slang | red-eye | gece uçuşu | Gece kalkıp sabah inen uçuş; yolcular uykusuz, "kırmızı gözlü" iner. | I took the red-eye, so I'm exhausted. = Gece uçuşuyla geldim, bu yüzden bitkinim.
+@ crash | slang | crash | sızmak / hemen uyumak | Çok yorgunken bir yere yığılıp uyumak. "Can I crash on your couch?" = Kanepende yatabilir miyim? | After the party, I crashed at a friend's place. = Partiden sonra bir arkadaşımda sızdım kaldım. | social
+@ how-was-your-flight | pattern | How was your flight? | Uçuşun nasıldı? | Havaalanında karşılarken ilk sorulan soru. | Welcome back! How was your flight? = Tekrar hoş geldin! Uçuşun nasıldı?
+
+== airport-01 | A2 | Check-in | Check-in görevlisi | Sen
+A: Hello. Passport, please. Are you [[check-a-bag|checking any bags]] today? = Merhaba. Pasaportunuz lütfen. Bugün bagaj verecek misiniz?
+B: Yes, just this suitcase. = Evet, sadece bu bavul.
+A: OK. [[window-or-aisle|Window or aisle]]? = Tamam. Cam kenarı mı, koridor mu?
+B: Window, please. = Cam kenarı lütfen.
+A: Is this backpack your [[carry-on|carry-on]]? = Bu sırt çantası kabin bagajınız mı?
+B: Yes, that's right. = Evet, doğru.
+A: Here's your [[boarding-pass|boarding pass]]. Boarding starts at 9:40 at gate 15. = Buyrun biniş kartınız. Biniş 9:40'ta 15 numaralı kapıda başlıyor.
+B: Thank you! = Teşekkürler!
+? Kaç bavul veriliyor? | *Bir | İki | Hiç
+? Hangi koltuk istendi? | Koridor | *Cam kenarı | Orta
+? Biniş hangi kapıda? | 5 | *15 | 50
+
+== airport-02 | A2 | Güvenlik kontrolü | Güvenlik görevlisi | Sen
+A: Next, please. Put your bag in the tray. = Sıradaki lütfen. Çantanızı tepsiye koyun.
+A: Please [[take-out|take out]] your laptop and any liquids. = Lütfen dizüstü bilgisayarınızı ve sıvıları çıkarın.
+B: Do I need to take off my shoes? = Ayakkabılarımı çıkarmam gerekiyor mu?
+A: No, but please [[empty-your-pockets|empty your pockets]]. = Hayır, ama lütfen ceplerinizi boşaltın.
+B: OK. Just my phone and some coins. = Tamam. Sadece telefonum ve biraz bozuk para.
+A: The machine beeped. [[step-this-way|Step this way, please]]. = Makine öttü. Bu taraftan lütfen.
+B: Sorry, I think it's my belt. = Pardon, sanırım kemerim.
+A: No problem. Arms up, please... OK, you're all set. = Sorun değil. Kollar yukarı lütfen... Tamam, işiniz bitti.
+? Neleri çıkarmak gerekiyor? | Ayakkabıları | *Dizüstü bilgisayarı ve sıvıları | Ceketi
+? Makine neden öttü? | Telefon yüzünden | *Muhtemelen kemer yüzünden | Bozuk paralar yüzünden
+? Ayakkabılar çıkarılacak mı? | Evet | *Hayır | Sadece botlar
+
+== airport-03 | A2 | Pasaport kontrolü | Pasaport memuru | Sen
+A: Good morning. [[purpose-of-your-visit|What's the purpose of your visit]]? = Günaydın. Ziyaretinizin amacı nedir?
+B: [[here-on-vacation|I'm here on vacation]]. = Tatil için buradayım.
+A: [[how-long-staying|How long are you staying]]? = Ne kadar kalacaksınız?
+B: Ten days. = On gün.
+A: And [[where-are-you-staying|where are you staying]]? = Peki nerede kalıyorsunuz?
+B: At the Park Hotel, downtown. = Şehir merkezindeki Park Otel'de.
+A: Do you have a return ticket? = Dönüş biletiniz var mı?
+B: Yes, here it is. = Evet, buyrun.
+A: Thank you. Enjoy your stay. = Teşekkürler. İyi konaklamalar.
+? Ziyaretin amacı ne? | İş | *Tatil | Okul
+? Ne kadar kalınacak? | Bir hafta | *On gün | Bir ay
+? Nerede kalınacak? | Bir arkadaşta | *Park Otel'de | Pansiyonda
+
+== airport-04 | B1 | Bavul gelmedi | Bagaj görevlisi | Sen
+B: Hi, I've been waiting at [[baggage-claim|baggage claim]] for an hour, but my suitcase [[didnt-show-up|didn't show up]]. = Merhaba, bir saattir bagaj alanında bekliyorum ama bavulum gelmedi.
+A: I'm sorry. Can I see your baggage tag? = Üzgünüm. Bagaj etiketinizi görebilir miyim?
+B: Here. It's a large blue suitcase. = Buyrun. Büyük, mavi bir bavul.
+A: It looks like it's still in Frankfurt. It will come on the next flight. = Görünüşe göre hâlâ Frankfurt'ta. Bir sonraki uçuşla gelecek.
+B: What should I do now? = Şimdi ne yapmalıyım?
+A: Please [[fill-out|fill out]] this form with your hotel address. = Lütfen bu formu otel adresinizle doldurun.
+B: Will you deliver it to the hotel? = Otele mi getireceksiniz?
+A: Yes, [[as-soon-as|as soon as]] it arrives, probably tonight. = Evet, gelir gelmez, büyük ihtimalle bu gece.
+? Bavul şu an nerede? | Kayıp | *Frankfurt'ta | Otelde
+? Bavul nasıl bir şey? | Küçük, siyah | *Büyük, mavi | Orta boy, kırmızı
+? Bavul nereye getirilecek? | Havaalanına | *Otele | Eve
+
+== airport-05 | B1 | Fazla kilolu bavul | Check-in görevlisi | Sen
+A: I'm sorry, your bag is three kilos [[overweight|overweight]]. = Üzgünüm, çantanız üç kilo fazla.
+B: Oh no. How much extra is that? = Eyvah. Ne kadar fazladan tutuyor?
+A: It's sixty dollars. = Altmış dolar.
+B: That's a lot. Can I [[move-some-things|move some things to]] my carry-on? = Çok fazla. Bazı eşyaları kabin çantama aktarabilir miyim?
+A: Sure, you can do it over there and come back to me. = Tabii, şurada yapıp bana geri gelebilirsiniz.
+B: OK... Now it's twenty-two kilos. Is that OK? = Tamam... Şimdi yirmi iki kilo. Olur mu?
+A: Still one kilo over, but I'll let it go this time. = Hâlâ bir kilo fazla, ama bu seferlik göz yumacağım.
+B: Thank you so much! I guess I packed too much. [[it-is-what-it-is|It is what it is]]. = Çok teşekkür ederim! Sanırım çok fazla eşya almışım. Ne yapalım.
+? Bavul kaç kilo fazla? | Bir | *Üç | Beş
+? Fazla kilo ücreti ne kadar? | Otuz dolar | *Altmış dolar | Yüz dolar
+? Görevli sonunda ne yapıyor? | Ücret alıyor | *Bir kiloya göz yumuyor | Bavulu kabul etmiyor
+
+== airport-06 | B1 | Aktarmayı kaçırmak | Havayolu görevlisi | Sen
+B: Hi, my first flight was late and I think I'll [[miss-my-connection|miss my connection]] to Rome. = Merhaba, ilk uçuşum gecikti ve sanırım Roma aktarmamı kaçıracağım.
+A: Let me see. Your [[layover|layover]] was only forty minutes. = Bir bakayım. Aktarma süreniz sadece kırk dakikaymış.
+B: Yes, it was [[cutting-it-close|cutting it close]] from the start. = Evet, baştan kıl payıydı.
+A: The Rome flight has already left. I can [[rebook|rebook]] you on the 6 p.m. flight. = Roma uçuşu çoktan kalktı. Sizi akşam 6 uçuşuna aktarabilirim.
+B: Is there anything earlier? = Daha erken bir şey var mı?
+A: There's a 2 p.m. flight, but it's full. I can put you on the waiting list. = Öğleden sonra 2'de bir uçuş var ama dolu. Sizi bekleme listesine yazabilirim.
+B: Yes, please do both. Thank you. = Evet, lütfen ikisini de yapın. Teşekkürler.
+? Aktarma süresi ne kadardı? | Yirmi dakika | *Kırk dakika | İki saat
+? Yolcu hangi uçuşa kesin aktarılıyor? | 2'deki | *Akşam 6'daki | Ertesi sabahki
+? Öğleden sonra 2 uçuşu için ne yapılacak? | Bilet satılacak | *Bekleme listesine yazılacak | Hiçbir şey
+
+== airport-07 | A2 | Kapı değişikliği | Anons ve yolcu | Sen
+A: Attention, please. Flight 318 to Dublin: [[gate-has-changed|the gate has changed]] to C22. = Dikkat lütfen. Dublin'e 318 sefer sayılı uçuş: kapı C22 olarak değişti.
+B: Excuse me, did they say C22? = Affedersiniz, C22 mi dediler?
+A: Yes, and it's [[now-boarding|now boarding]]. = Evet, ve şu an biniş yapılıyor.
+B: Oh no! Where is C22? = Eyvah! C22 nerede?
+A: It's at the other end of the terminal. You need to hurry. = Terminalin öbür ucunda. Acele etmeniz lazım.
+A: This is the [[final-call|final call]] for flight 318 to Dublin. = Dublin'e 318 sefer sayılı uçuş için son çağrıdır.
+B: Thanks! I'm running! = Teşekkürler! Koşuyorum!
+? Uçak nereye gidiyor? | Londra | *Dublin | Roma
+? Yeni kapı hangisi? | B12 | *C22 | A2
+? Yeni kapı nerede? | Hemen yanda | *Terminalin öbür ucunda | Üst katta
+
+== airport-08 | B1 | Uçakta | Yan koltuktaki yolcu | Sen
+A: Excuse me, I think you're in my seat. I'm 14A. = Affedersiniz, sanırım benim yerimdesiniz. Ben 14A'yım.
+B: Oh, sorry! I'm 14B. [[mind-if|Do you mind if I]] stay here, though? I'm with my friend in 14C. = Ah, pardon! Ben 14B'yim. Yine de burada kalmamın sakıncası var mı? Arkadaşım 14C'de.
+A: Hmm, I really wanted the window. = Hımm, ben gerçekten cam kenarını istiyordum.
+B: No problem, let's [[switch-seats|switch seats]] back. = Sorun değil, yerlerimizi geri değiştirelim.
+A: Thanks. Could you help me with my bag? It doesn't fit in the [[overhead-bin|overhead bin]]. = Teşekkürler. Çantama yardım edebilir misiniz? Üst dolaba sığmıyor.
+B: Sure. Let's try turning it sideways. = Tabii. Yan çevirmeyi deneyelim.
+A: Perfect, it fits now. Thank you! = Harika, şimdi sığdı. Teşekkürler!
+? Yolcunun koltuğu hangisi? | *14A | 14B | 14C
+? Sen neden onun yerine oturmuştun? | Yanlışlıkla | *Arkadaşının yanında olmak için | Cam kenarını sevdiğin için
+? Çanta nasıl sığdırılıyor? | Boşaltarak | *Yan çevirerek | Koltuğun altına koyarak
+
+== airport-09 | B2 | Uçuş iptal | Havayolu görevlisi | Sen
+A: I'm very sorry. Your flight has been [[cancelled|cancelled]] because of the storm. = Çok üzgünüm. Uçuşunuz fırtına nedeniyle iptal edildi.
+B: Cancelled? So when can I fly? = İptal mi? Peki ne zaman uçabilirim?
+A: The first available flight is tomorrow at 7 a.m. I can [[rebook|rebook]] you on that. = İlk uygun uçuş yarın sabah 7'de. Sizi ona aktarabilirim.
+B: OK. But where do I sleep tonight? = Tamam. Peki bu gece nerede yatacağım?
+A: We'll [[put-up|put you up]] at the airport hotel, and here's a [[voucher|voucher]] for dinner. = Sizi havaalanı otelinde konaklatacağız, buyrun bu da akşam yemeği için bir kupon.
+B: Can I get a refund instead? = Bunun yerine para iadesi alabilir miyim?
+A: Since it's the weather, not the airline, a refund isn't possible. [[best-we-can-do|That's the best we can do]]. = Havayolundan değil hava durumundan kaynaklandığı için iade mümkün değil. Yapabileceğimiz en iyisi bu.
+B: I understand. Thanks for your help. = Anlıyorum. Yardımınız için teşekkürler.
+? Uçuş neden iptal edildi? | Teknik arıza | *Fırtına | Grev
+? Havayolu ne sağlıyor? | Para iadesi | *Otel ve yemek kuponu | Taksi
+? Neden para iadesi yok? | Bilet indirimliydi | *İptalin sebebi hava durumu | Süre geçti
+
+== airport-10 | B1 | Havaalanında karşılama | Arkadaşın Aylin | Sen
+A: There you are! Welcome! [[how-was-your-flight|How was your flight]]? = İşte buradasın! Hoş geldin! Uçuşun nasıldı?
+B: Long. I took the [[red-eye|red-eye]], so I didn't sleep much. = Uzun. Gece uçuşuyla geldim, pek uyuyamadım.
+A: You must be so [[jet-lagged|jet-lagged]]. = Saat farkından bitmiş olmalısın.
+B: Totally. What time is it here? = Kesinlikle. Burada saat kaç?
+A: Seven in the morning. Do you want breakfast first? = Sabahın yedisi. Önce kahvaltı ister misin?
+B: Honestly, I just want to [[crash|crash]] for a few hours. = Açıkçası sadece birkaç saat sızmak istiyorum.
+A: No problem. My car is in the parking lot. Let's go. = Sorun değil. Arabam otoparkta. Hadi gidelim.
+? Sen nasıl bir uçuşla geldin? | Öğle uçuşu | *Gece uçuşu | Aktarmalı sabah uçuşu
+? Varıştaki saat kaç? | Gece yarısı | *Sabah yedi | Öğlen
+? Önce ne yapmak istiyorsun? | Kahvaltı | *Uyumak | Şehri gezmek

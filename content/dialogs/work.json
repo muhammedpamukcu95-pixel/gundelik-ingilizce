@@ -1,0 +1,792 @@
+[
+  {
+    "id": "work-01",
+    "placeId": "work",
+    "titleTr": "İlk iş günü",
+    "level": "A2",
+    "speakers": {
+      "A": "Ekip lideri Lisa",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi, you must be the new designer. [[welcome-aboard|Welcome aboard]]!",
+        "tr": "Merhaba, yeni tasarımcı sen olmalısın. Aramıza hoş geldin!"
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks! I'm really excited to be here.",
+        "tr": "Teşekkürler! Burada olduğum için çok heyecanlıyım."
+      },
+      {
+        "speaker": "A",
+        "en": "I'm Lisa. I'll [[show-you-the-ropes|show you the ropes]] this week.",
+        "tr": "Ben Lisa. Bu hafta sana işin inceliklerini göstereceğim."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. Where should I start?",
+        "tr": "Harika. Nereden başlamalıyım?"
+      },
+      {
+        "speaker": "A",
+        "en": "First, let's set up your laptop. Then we'll meet the team at ten.",
+        "tr": "Önce dizüstü bilgisayarını kuralım. Sonra saat onda ekiple tanışırız."
+      },
+      {
+        "speaker": "B",
+        "en": "Sounds good. Is there a kitchen? I'd love some coffee.",
+        "tr": "Olur. Mutfak var mı? Bir kahve iyi olurdu."
+      },
+      {
+        "speaker": "A",
+        "en": "Down the hall [[on-your-right|on your right]]. And [[let-me-know-if|let me know if you need anything]].",
+        "tr": "Koridorun sonunda, sağda. Bir şeye ihtiyacın olursa haber ver."
+      },
+      {
+        "speaker": "B",
+        "en": "I will. Thanks, Lisa.",
+        "tr": "Veririm. Teşekkürler Lisa."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Yeni çalışanın işi ne?",
+        "options": [
+          "Muhasebeci",
+          "Tasarımcı",
+          "Yazılımcı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ekiple saat kaçta tanışacaklar?",
+        "options": [
+          "Dokuzda",
+          "Onda",
+          "Öğlen"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Mutfak nerede?",
+        "options": [
+          "Koridorun sonunda, sağda",
+          "Üst katta",
+          "Girişin yanında"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "work-02",
+    "placeId": "work",
+    "titleTr": "Pazartesi sabahı",
+    "level": "A2",
+    "speakers": {
+      "A": "İş arkadaşın Tom",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Morning! [[how-was-your-weekend|How was your weekend]]?",
+        "tr": "Günaydın! Hafta sonun nasıldı?"
+      },
+      {
+        "speaker": "B",
+        "en": "[[cant-complain|Can't complain]]. I went hiking on Saturday.",
+        "tr": "Fena değildi. Cumartesi yürüyüşe gittim."
+      },
+      {
+        "speaker": "A",
+        "en": "Nice! Where did you go?",
+        "tr": "Güzel! Nereye gittin?"
+      },
+      {
+        "speaker": "B",
+        "en": "Up to Bear Mountain. The view was amazing. What about you?",
+        "tr": "Bear Mountain'a. Manzara harikaydı. Ya sen?"
+      },
+      {
+        "speaker": "A",
+        "en": "Nothing special. I just [[chill|chilled]] at home.",
+        "tr": "Özel bir şey yok. Evde kafa dinledim."
+      },
+      {
+        "speaker": "B",
+        "en": "Sometimes that's the best kind of weekend.",
+        "tr": "Bazen en iyi hafta sonu öyle olanıdır."
+      },
+      {
+        "speaker": "A",
+        "en": "True. OK, back to work, I guess!",
+        "tr": "Doğru. Neyse, işe dönelim artık!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Cumartesi ne yapıldı?",
+        "options": [
+          "Sinemaya gidildi",
+          "Doğa yürüyüşü yapıldı",
+          "Evde kalındı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Tom hafta sonu ne yaptı?",
+        "options": [
+          "Seyahat etti",
+          "Evde dinlendi",
+          "Çalıştı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Dağdan manzara nasılmış?",
+        "options": [
+          "Sisli",
+          "Harika",
+          "Sıradan"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "work-03",
+    "placeId": "work",
+    "titleTr": "Toplantı saatini değiştirmek",
+    "level": "B1",
+    "speakers": {
+      "A": "Müdür Karen",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi Karen, could we [[push-back|push back]] our meeting today?",
+        "tr": "Merhaba Karen, bugünkü toplantımızı biraz erteleyebilir miyiz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. What's going on?",
+        "tr": "Tabii. Ne oldu?"
+      },
+      {
+        "speaker": "B",
+        "en": "A client call came up at two. How about four o'clock? [[does-that-work|Does that work for you]]?",
+        "tr": "Saat ikide bir müşteri görüşmesi çıktı. Saat dört nasıl? Size uyar mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Four [[works-for-me|works for me]].",
+        "tr": "Dört bana uyar."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. I'll send an updated invite.",
+        "tr": "Teşekkürler. Güncel bir davet gönderirim."
+      },
+      {
+        "speaker": "A",
+        "en": "And the report you mentioned, can you bring it?",
+        "tr": "Bahsettiğin raporu da getirebilir misin?"
+      },
+      {
+        "speaker": "B",
+        "en": "It's almost done. Is it OK if I send it tomorrow morning?",
+        "tr": "Neredeyse bitti. Yarın sabah göndersem olur mu?"
+      },
+      {
+        "speaker": "A",
+        "en": "[[no-rush|No rush]]. Tomorrow is fine.",
+        "tr": "Acelesi yok. Yarın olur."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Toplantı neden erteleniyor?",
+        "options": [
+          "Karen hasta",
+          "Bir müşteri görüşmesi çıktı",
+          "Rapor bitmedi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Toplantı saat kaça alındı?",
+        "options": [
+          "İkiye",
+          "Dörde",
+          "Yarın sabaha"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Rapor ne zaman gönderilecek?",
+        "options": [
+          "Bugün",
+          "Yarın sabah",
+          "Gelecek hafta"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "work-04",
+    "placeId": "work",
+    "titleTr": "Online toplantı",
+    "level": "B1",
+    "speakers": {
+      "A": "Proje yöneticisi Raj",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi everyone. Can you hear me?",
+        "tr": "Herkese merhaba. Beni duyabiliyor musunuz?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, but I can't hear Anna. I think she's... Anna, [[youre-on-mute|you're on mute]]!",
+        "tr": "Evet, ama Anna'yı duyamıyorum. Sanırım... Anna, sesin kapalı!"
+      },
+      {
+        "speaker": "A",
+        "en": "OK, she's back. Let's start. Can you show us the new design?",
+        "tr": "Tamam, geri geldi. Başlayalım. Bize yeni tasarımı gösterebilir misin?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. [[share-my-screen|Let me share my screen]].",
+        "tr": "Tabii. Ekranımı paylaşayım."
+      },
+      {
+        "speaker": "B",
+        "en": "[[can-everyone-see|Can everyone see this]]?",
+        "tr": "Herkes görebiliyor mu?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, we can see it. Sorry, [[youre-breaking-up|you're breaking up]] a little.",
+        "tr": "Evet, görebiliyoruz. Kusura bakma, sesin biraz kesik geliyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Is it better now? I'll turn off my camera.",
+        "tr": "Şimdi daha iyi mi? Kameramı kapatayım."
+      },
+      {
+        "speaker": "A",
+        "en": "Much better, thanks. Go ahead.",
+        "tr": "Çok daha iyi, teşekkürler. Devam et."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Anna'nın sorunu neydi?",
+        "options": [
+          "Kamerası kapalıydı",
+          "Sesi kapalıydı",
+          "Toplantıya geç kaldı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen ne göstermek için ekranını paylaşıyorsun?",
+        "options": [
+          "Raporu",
+          "Yeni tasarımı",
+          "Takvimi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ses sorununu nasıl çözüyorsun?",
+        "options": [
+          "Bilgisayarı kapatıyorsun",
+          "Kamerayı kapatıyorsun",
+          "Telefondan bağlanıyorsun"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "work-05",
+    "placeId": "work",
+    "titleTr": "Çok yoğunum",
+    "level": "B1",
+    "speakers": {
+      "A": "İş arkadaşın Ben",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, do you have a minute?",
+        "tr": "Selam, bir dakikan var mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, I'm [[swamped|swamped]] today. What's up?",
+        "tr": "Açıkçası bugün işten başımı kaşıyamıyorum. Ne oldu?"
+      },
+      {
+        "speaker": "A",
+        "en": "I need to finish these slides by three. Could you [[give-a-hand|give me a hand]]?",
+        "tr": "Bu slaytları üçe kadar bitirmem lazım. Bana yardım edebilir misin?"
+      },
+      {
+        "speaker": "B",
+        "en": "How many slides are left?",
+        "tr": "Kaç slayt kaldı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Just five. You only need to add the charts.",
+        "tr": "Sadece beş. Grafikleri eklemen yeter."
+      },
+      {
+        "speaker": "B",
+        "en": "OK, send them over. [[im-on-it|I'm on it]].",
+        "tr": "Tamam, gönder. Hallediyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you so much. [[owe-you-one|I owe you one]].",
+        "tr": "Çok sağ ol. Sana borçluyum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sen bugün nasılsın?",
+        "options": [
+          "Çok boş",
+          "Çok yoğun",
+          "Hasta"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ben'in işi saat kaçta bitmeli?",
+        "options": [
+          "İkide",
+          "Üçte",
+          "Beşte"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Senden ne yapman isteniyor?",
+        "options": [
+          "Slayt yazmak",
+          "Grafikleri eklemek",
+          "Sunum yapmak"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "work-06",
+    "placeId": "work",
+    "titleTr": "Hasta olduğunu haber vermek",
+    "level": "B1",
+    "speakers": {
+      "A": "Müdür Mark (telefonda)",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi Mark, it's me. I'm sorry, but I'm [[under-the-weather|feeling under the weather]].",
+        "tr": "Merhaba Mark, benim. Kusura bakma ama biraz rahatsızım."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh no. Do you need to [[take-the-day-off|take the day off]]?",
+        "tr": "Eyvah. Bugün izin alman gerekiyor mu?"
+      },
+      {
+        "speaker": "B",
+        "en": "I think so. I have a fever.",
+        "tr": "Sanırım evet. Ateşim var."
+      },
+      {
+        "speaker": "A",
+        "en": "Don't worry about it. What about the client meeting at eleven?",
+        "tr": "Hiç dert etme. Peki saat on birdeki müşteri toplantısı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Could Elif [[cover-for|cover for]] me? She knows the project.",
+        "tr": "Elif benim yerime bakabilir mi? Projeyi biliyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Good idea, I'll ask her. Just rest.",
+        "tr": "İyi fikir, ona sorarım. Sen dinlen."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks, Mark. I'll check my email later.",
+        "tr": "Sağ ol Mark. Sonra e-postalarıma bakarım."
+      },
+      {
+        "speaker": "A",
+        "en": "No, don't. [[feel-better|Feel better]]!",
+        "tr": "Hayır, bakma. Geçmiş olsun!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Neden işe gidemiyorsun?",
+        "options": [
+          "Arabası bozuldu",
+          "Ateşin var",
+          "Çocuğun hasta"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Toplantıya kim girecek?",
+        "options": [
+          "Mark",
+          "Elif",
+          "Kimse, iptal"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Mark ne öneriyor?",
+        "options": [
+          "Evden çalışmayı",
+          "Dinlenmeyi",
+          "Doktora gitmeyi"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "work-07",
+    "placeId": "work",
+    "titleTr": "Proje güncellemesi",
+    "level": "B2",
+    "speakers": {
+      "A": "Müdür Karen",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Karen, just a [[heads-up|heads-up]]: the website launch is a bit [[behind-schedule|behind schedule]].",
+        "tr": "Karen, önceden haber vereyim: web sitesi lansmanı planın biraz gerisinde."
+      },
+      {
+        "speaker": "A",
+        "en": "How far behind?",
+        "tr": "Ne kadar geride?"
+      },
+      {
+        "speaker": "B",
+        "en": "About a week. The developers found some bugs during testing.",
+        "tr": "Yaklaşık bir hafta. Yazılımcılar test sırasında bazı hatalar buldu."
+      },
+      {
+        "speaker": "A",
+        "en": "Is everything else [[on-track|on track]]?",
+        "tr": "Geri kalan her şey yolunda mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, the design and content are ready.",
+        "tr": "Evet, tasarım ve içerik hazır."
+      },
+      {
+        "speaker": "A",
+        "en": "OK. Please [[loop-in|loop in]] the marketing team so they can change their plans.",
+        "tr": "Tamam. Planlarını değiştirebilmeleri için pazarlama ekibini de haberdar et."
+      },
+      {
+        "speaker": "B",
+        "en": "Will do. I'll email them today.",
+        "tr": "Olur. Bugün onlara e-posta atarım."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks. And [[keep-me-posted|keep me posted]].",
+        "tr": "Teşekkürler. Gelişmelerden beni haberdar et."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Lansman ne kadar gecikmeli?",
+        "options": [
+          "Bir gün",
+          "Yaklaşık bir hafta",
+          "Bir ay"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Gecikmenin sebebi ne?",
+        "options": [
+          "Tasarım bitmedi",
+          "Testte hatalar bulundu",
+          "Bütçe yetmedi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kime haber verilecek?",
+        "options": [
+          "Müşteriye",
+          "Pazarlama ekibine",
+          "Yazılımcılara"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "work-08",
+    "placeId": "work",
+    "titleTr": "Fikir danışmak",
+    "level": "B2",
+    "speakers": {
+      "A": "Kıdemli iş arkadaşın Dana",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Dana, can I [[pick-your-brain|pick your brain]] for a minute?",
+        "tr": "Dana, bir dakika fikrini alabilir miyim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Of course. What's up?",
+        "tr": "Tabii. Ne oldu?"
+      },
+      {
+        "speaker": "B",
+        "en": "Our newsletter isn't getting many clicks. Any ideas?",
+        "tr": "Bültenimiz pek tıklanmıyor. Fikrin var mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "[[off-the-top-of-my-head|Off the top of my head]], I'd try shorter subject lines.",
+        "tr": "Aklıma ilk gelen, daha kısa konu başlıkları denerdim."
+      },
+      {
+        "speaker": "B",
+        "en": "Interesting. We could test two versions next week.",
+        "tr": "İlginç. Gelecek hafta iki versiyonu test edebiliriz."
+      },
+      {
+        "speaker": "A",
+        "en": "It's [[worth-a-shot|worth a shot]]. And send it in the morning, not at night.",
+        "tr": "Denemeye değer. Bir de akşam değil, sabah gönder."
+      },
+      {
+        "speaker": "B",
+        "en": "[[sounds-good|Sounds good]]. Thanks, that's really helpful.",
+        "tr": "Olur. Teşekkürler, çok faydalı oldu."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sorun ne?",
+        "options": [
+          "Bülten geç gönderiliyor",
+          "Bülten az tıklanıyor",
+          "Bülten çok uzun"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Dana'nın ilk önerisi ne?",
+        "options": [
+          "Daha çok görsel",
+          "Daha kısa konu başlıkları",
+          "Daha uzun metin"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Bülten ne zaman gönderilmeli?",
+        "options": [
+          "Gece",
+          "Sabah",
+          "Öğlen"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "work-09",
+    "placeId": "work",
+    "titleTr": "Küçük bir hata",
+    "level": "B1",
+    "speakers": {
+      "A": "İş arkadaşın Jake",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, I think you sent me last month's report instead of this month's.",
+        "tr": "Selam, sanırım bana bu ayın raporu yerine geçen ayınkini göndermişsin."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, [[my-bad|my bad]]! Sorry about that.",
+        "tr": "Ah, benim hatam! Kusura bakma."
+      },
+      {
+        "speaker": "A",
+        "en": "[[it-happens|It happens]]. Can you send the new one?",
+        "tr": "Olur öyle. Yenisini gönderebilir misin?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure, give me a second to [[sort-out|sort it out]].",
+        "tr": "Tabii, halletmem için bir saniye ver."
+      },
+      {
+        "speaker": "B",
+        "en": "OK, sent. Did you get it?",
+        "tr": "Tamam, gönderdim. Geldi mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yep, got it. Thanks!",
+        "tr": "Evet, geldi. Sağ ol!"
+      },
+      {
+        "speaker": "B",
+        "en": "Sorry again for the confusion.",
+        "tr": "Karışıklık için tekrar kusura bakma."
+      },
+      {
+        "speaker": "A",
+        "en": "[[no-harm-done|No harm done]]. I hadn't read it yet anyway.",
+        "tr": "Bir şey olmadı. Zaten henüz okumamıştım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Hata neydi?",
+        "options": [
+          "Rapor hiç gönderilmedi",
+          "Yanlış ayın raporu gönderildi",
+          "Rapor eksikti"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Jake nasıl tepki veriyor?",
+        "options": [
+          "Çok kızıyor",
+          "Anlayışla karşılıyor",
+          "Müdüre söylüyor"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Jake raporu okumuş muydu?",
+        "options": [
+          "Evet",
+          "Hayır, henüz okumamıştı",
+          "Yarısını okumuştu"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "work-10",
+    "placeId": "work",
+    "titleTr": "Toplantıyı toparlamak",
+    "level": "B2",
+    "speakers": {
+      "A": "Proje yöneticisi Raj",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "OK, we're almost out of time. Let's [[wrap-up|wrap up]].",
+        "tr": "Tamam, süremiz neredeyse doldu. Toparlayalım."
+      },
+      {
+        "speaker": "B",
+        "en": "Before we finish, what about the budget question?",
+        "tr": "Bitirmeden önce, bütçe meselesi ne olacak?"
+      },
+      {
+        "speaker": "A",
+        "en": "Good point, but it's a long discussion. Let's [[take-it-offline|take it offline]].",
+        "tr": "Haklısın ama uzun bir konu. Toplantı dışında konuşalım."
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. Can we [[circle-back|circle back]] to it on Thursday?",
+        "tr": "Tabii. Perşembe bu konuya dönebilir miyiz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes. I'll [[follow-up|follow up]] with an email and a time.",
+        "tr": "Evet. Ardından saatle birlikte bir e-posta atarım."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. So the next steps are the new design and the client survey?",
+        "tr": "Harika. Yani sonraki adımlar yeni tasarım ve müşteri anketi, öyle mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. Good, it sounds like we're all [[same-page|on the same page]].",
+        "tr": "Aynen. Güzel, görünüşe göre hepimiz aynı noktadayız."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Bütçe konusu ne zaman konuşulacak?",
+        "options": [
+          "Hemen şimdi",
+          "Perşembe günü",
+          "Gelecek ay"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Raj toplantıdan sonra ne yapacak?",
+        "options": [
+          "Telefon edecek",
+          "E-posta atacak",
+          "Rapor yazacak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sonraki adımlar neler?",
+        "options": [
+          "Yeni tasarım ve müşteri anketi",
+          "Bütçe ve işe alım",
+          "Lansman ve parti"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  }
+]
