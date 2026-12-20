@@ -1,0 +1,1863 @@
+[
+  {
+    "id": "culture-01",
+    "placeId": "culture",
+    "titleTr": "Dizi önerisi",
+    "level": "B1",
+    "speakers": {
+      "A": "Arkadaşın Mert",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Are you watching anything good at the moment?",
+        "tr": "Şu sıralar iyi bir şey izliyor musun?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes! A Spanish crime series. I [[binge-watch|binge-watched]] six episodes last night.",
+        "tr": "Evet! İspanyol bir polisiye dizi. Dün gece altı bölüm art arda izledim."
+      },
+      {
+        "speaker": "A",
+        "en": "Six? Didn't you go to sleep?",
+        "tr": "Altı mı? Uyumadın mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Very late. I'm completely [[hooked|hooked]].",
+        "tr": "Çok geç. Tamamen bağımlı oldum."
+      },
+      {
+        "speaker": "A",
+        "en": "What's it about?",
+        "tr": "Ne hakkında?"
+      },
+      {
+        "speaker": "B",
+        "en": "A detective in Madrid tries to find a missing painting, and then...",
+        "tr": "Madrid'de bir dedektif kayıp bir tabloyu bulmaya çalışıyor ve sonra..."
+      },
+      {
+        "speaker": "A",
+        "en": "Stop! [[no-spoilers|No spoilers]]! I might watch it.",
+        "tr": "Dur! Sürpriz bozma yok! Belki izlerim."
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, OK. Just watch the first episode. It's slow at the beginning, but then it gets amazing.",
+        "tr": "Ha, tamam. Sadece ilk bölümü izle. Başı yavaş ama sonra harika oluyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Is it in Spanish with subtitles?",
+        "tr": "İspanyolca altyazılı mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, but you forget about the subtitles after ten minutes.",
+        "tr": "Evet ama on dakika sonra altyazıyı unutuyorsun."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Dizi hangi ülkeden?",
+        "options": [
+          "İtalya",
+          "İspanya",
+          "Fransa"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Dün gece kaç bölüm izlenmiş?",
+        "options": [
+          "İki",
+          "Altı",
+          "On"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Mert neden \"No spoilers!\" diyor?",
+        "options": [
+          "Diziyi sevmiyor",
+          "Kendisi de izleyebilir",
+          "Zaten izledi"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-02",
+    "placeId": "culture",
+    "titleTr": "Film hakkında",
+    "level": "B1",
+    "speakers": {
+      "A": "İş arkadaşın Lisa",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Did you see the film everyone's talking about?",
+        "tr": "Herkesin konuştuğu filmi izledin mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "I did, on Saturday. Honestly, I think it's a bit [[overrated|overrated]].",
+        "tr": "İzledim, cumartesi. Açıkçası bence biraz abartılıyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Really? I loved it!",
+        "tr": "Gerçekten mi? Ben bayıldım!"
+      },
+      {
+        "speaker": "B",
+        "en": "The story was too long. And romantic comedies are [[not-my-cup-of-tea|not my cup of tea]].",
+        "tr": "Hikâye çok uzundu. Romantik komediler de benim tarzım değil."
+      },
+      {
+        "speaker": "A",
+        "en": "But what about the grandmother? She was hilarious.",
+        "tr": "Peki ya büyükanne? Çok komikti."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, I agree. She completely [[steal-the-show|stole the show]].",
+        "tr": "Ah, katılıyorum. Şovu tamamen o çaldı."
+      },
+      {
+        "speaker": "A",
+        "en": "See? You liked something!",
+        "tr": "Gördün mü? Bir şeyi sevmişsin!"
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, OK, the grandmother and the music were great.",
+        "tr": "Ha, tamam, büyükanne ve müzik harikaydı."
+      },
+      {
+        "speaker": "A",
+        "en": "Next time you choose the film, then.",
+        "tr": "O zaman bir dahaki sefere filmi sen seç."
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. Something with a car chase.",
+        "tr": "Anlaştık. Araba kovalamacası olan bir şey."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sen film hakkında genel olarak ne düşünüyorsun?",
+        "options": [
+          "Mükemmel",
+          "Biraz abartılıyor",
+          "Hiç izlemedin"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Filmde kim şovu çalmış?",
+        "options": [
+          "Başrol oyuncusu",
+          "Büyükanne",
+          "Köpek"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen ne tür film seviyorsun?",
+        "options": [
+          "Romantik komedi",
+          "Araba kovalamacası olan",
+          "Belgesel"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-03",
+    "placeId": "culture",
+    "titleTr": "Yemek maceraları",
+    "level": "B1",
+    "speakers": {
+      "A": "Arkadaşın Nora",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "You're such a [[foodie|foodie]]. Where should we eat on Saturday?",
+        "tr": "Sen tam bir yemek meraklısısın. Cumartesi nerede yiyelim?"
+      },
+      {
+        "speaker": "B",
+        "en": "There's a new Korean place near the station. The photos look [[mouth-watering|mouth-watering]].",
+        "tr": "İstasyonun yakınında yeni bir Kore restoranı var. Fotoğraflar ağız sulandırıyor."
+      },
+      {
+        "speaker": "A",
+        "en": "I've never tried Korean food. Is it spicy?",
+        "tr": "Hiç Kore yemeği denemedim. Acı mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Some dishes are, but you can choose mild ones. Have you tried kimchi?",
+        "tr": "Bazı yemekler acı ama hafif olanları seçebilirsin. Kimçi denedin mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "What's that?",
+        "tr": "O ne?"
+      },
+      {
+        "speaker": "B",
+        "en": "Fermented cabbage. It's a bit of an [[acquired-taste|acquired taste]].",
+        "tr": "Fermente lahana. Biraz zamanla sevilen bir tat."
+      },
+      {
+        "speaker": "A",
+        "en": "Fermented? That sounds brave.",
+        "tr": "Fermente mi? Kulağa cesaret isteyen bir şey gibi geliyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, just try a little. If you don't like it, I'll eat yours.",
+        "tr": "Ha, sadece biraz dene. Sevmezsen seninkini ben yerim."
+      },
+      {
+        "speaker": "A",
+        "en": "Deal. What time?",
+        "tr": "Anlaştık. Saat kaçta?"
+      },
+      {
+        "speaker": "B",
+        "en": "Let's say seven. I'll book a table.",
+        "tr": "Yedi diyelim. Masa ayırtırım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Hangi mutfaktan bir restorana gidiyorlar?",
+        "options": [
+          "Japon",
+          "Kore",
+          "Tayland"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kimçi nedir?",
+        "options": [
+          "Pirinç tatlısı",
+          "Fermente lahana",
+          "Acı sos"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Nora sevmezse ne olacak?",
+        "options": [
+          "Başka yemek sipariş edecek",
+          "Sen onunkini yiyeceksin",
+          "Restorandan çıkacaklar"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-04",
+    "placeId": "culture",
+    "titleTr": "Seyahat anısı",
+    "level": "B2",
+    "speakers": {
+      "A": "Yeni tanıştığın Ben",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "So, have you travelled much?",
+        "tr": "Peki, çok seyahat ettin mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "A bit. The best trip was Japan last spring. It was a [[once-in-a-lifetime|once-in-a-lifetime]] experience.",
+        "tr": "Biraz. En iyisi geçen bahar Japonya'ydı. Hayatta bir kez yaşanacak bir deneyimdi."
+      },
+      {
+        "speaker": "A",
+        "en": "Wow. Was it a big [[culture-shock|culture shock]]?",
+        "tr": "Vay. Büyük bir kültür şoku oldu mu?"
+      },
+      {
+        "speaker": "B",
+        "en": "Totally. Everything is so quiet and organised. Nobody talks on the train.",
+        "tr": "Kesinlikle. Her şey çok sessiz ve düzenli. Trende kimse konuşmuyor."
+      },
+      {
+        "speaker": "A",
+        "en": "I've heard that. And the food?",
+        "tr": "Bunu duymuştum. Peki yemekler?"
+      },
+      {
+        "speaker": "B",
+        "en": "Incredible. But my favourite place wasn't Tokyo. It was a tiny mountain village.",
+        "tr": "İnanılmaz. Ama en sevdiğim yer Tokyo değildi. Küçücük bir dağ köyüydü."
+      },
+      {
+        "speaker": "A",
+        "en": "How did you find it?",
+        "tr": "Onu nasıl buldun?"
+      },
+      {
+        "speaker": "B",
+        "en": "A local recommended it. It's a real [[hidden-gem|hidden gem]], no tourists, just hot springs and forests.",
+        "tr": "Bir yerli önerdi. Gerçek bir saklı cennet, turist yok, sadece kaplıcalar ve ormanlar."
+      },
+      {
+        "speaker": "A",
+        "en": "That sounds like the kind of place I'd love.",
+        "tr": "Tam seveceğim türden bir yer gibi görünüyor."
+      },
+      {
+        "speaker": "B",
+        "en": "I'll send you the name. Just don't tell too many people!",
+        "tr": "Sana adını gönderirim. Sadece çok kişiye söyleme!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "En iyi gezi nereye yapılmış?",
+        "options": [
+          "Kore",
+          "Japonya",
+          "Tayland"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kültür şoku olarak ne anlatılıyor?",
+        "options": [
+          "Yemekler",
+          "Her şeyin çok sessiz ve düzenli olması",
+          "Fiyatlar"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "En sevilen yer neresi?",
+        "options": [
+          "Tokyo",
+          "Küçük bir dağ köyü",
+          "Bir sahil kasabası"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-05",
+    "placeId": "culture",
+    "titleTr": "Maç gecesi",
+    "level": "B2",
+    "speakers": {
+      "A": "Arkadaşın Kerem",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Are you watching the final tonight?",
+        "tr": "Bu akşam finali izliyor musun?"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course! I've been waiting all week. Which team are you [[root-for|rooting for]]?",
+        "tr": "Elbette! Bütün hafta bekledim. Sen hangi takımı tutuyorsun?"
+      },
+      {
+        "speaker": "A",
+        "en": "The underdogs, obviously. Nobody thinks they can win.",
+        "tr": "Elbette favori olmayanları. Kimse kazanabileceklerini düşünmüyor."
+      },
+      {
+        "speaker": "B",
+        "en": "That's what makes it exciting.",
+        "tr": "İşi heyecanlı yapan da bu."
+      },
+      {
+        "speaker": "A",
+        "en": "Last year's final was a real [[nail-biter|nail-biter]]. It went to penalties.",
+        "tr": "Geçen yılın finali gerçekten nefes kesiciydi. Penaltılara kalmıştı."
+      },
+      {
+        "speaker": "B",
+        "en": "I remember! I was [[edge-of-my-seat|on the edge of my seat]] for the last thirty minutes.",
+        "tr": "Hatırlıyorum! Son otuz dakika heyecandan yerimde duramamıştım."
+      },
+      {
+        "speaker": "A",
+        "en": "Do you want to watch it at my place? I'll order pizza.",
+        "tr": "Bende izlemek ister misin? Pizza söylerim."
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect. I'll bring drinks. What time does it start?",
+        "tr": "Harika. İçecekleri ben getiririm. Saat kaçta başlıyor?"
+      },
+      {
+        "speaker": "A",
+        "en": "Nine. Come at half eight so we don't miss the start.",
+        "tr": "Dokuzda. Başlangıcı kaçırmayalım diye sekiz buçukta gel."
+      },
+      {
+        "speaker": "B",
+        "en": "See you then. And if your team loses, no crying!",
+        "tr": "Görüşürüz. Takımın kaybederse ağlamak yok!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kerem hangi takımı tutuyor?",
+        "options": [
+          "Favori takımı",
+          "Kimsenin kazanmasını beklemediği takımı",
+          "Hiçbirini"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Geçen yılın finali nasıl bitmişti?",
+        "options": [
+          "Uzatmalarda",
+          "Penaltılarda",
+          "Normal sürede"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Maç saat kaçta başlıyor?",
+        "options": [
+          "Sekiz buçukta",
+          "Dokuzda",
+          "Onda"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-06",
+    "placeId": "culture",
+    "titleTr": "Konser sonrası",
+    "level": "B2",
+    "speakers": {
+      "A": "Arkadaşın Defne",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "How was the concert? I can't believe you got tickets. It [[sold-out|sold out]] in five minutes!",
+        "tr": "Konser nasıldı? Bilet bulduğuna inanamıyorum. Biletler beş dakikada tükenmişti!"
+      },
+      {
+        "speaker": "B",
+        "en": "I was so lucky. And it was amazing.",
+        "tr": "Çok şanslıydım. Ve harikaydı."
+      },
+      {
+        "speaker": "A",
+        "en": "Was it really [[worth-the-hype|worth the hype]]? Everyone's been talking about it for months.",
+        "tr": "Gerçekten konuşulduğu kadar var mıydı? Herkes aylardır bundan bahsediyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Absolutely. Her voice is even better live.",
+        "tr": "Kesinlikle. Sesi canlıda daha da iyi."
+      },
+      {
+        "speaker": "A",
+        "en": "What was the best part?",
+        "tr": "En güzel kısmı neydi?"
+      },
+      {
+        "speaker": "B",
+        "en": "She sang our song, the one from our road trip. I nearly cried.",
+        "tr": "Bizim şarkımızı söyledi, yolculuğumuzdakini. Neredeyse ağlıyordum."
+      },
+      {
+        "speaker": "A",
+        "en": "No way! I'm so jealous.",
+        "tr": "Hadi ya! Çok kıskandım."
+      },
+      {
+        "speaker": "B",
+        "en": "And [[icing-on-the-cake|the icing on the cake]]: she came out and signed autographs after the show.",
+        "tr": "Bir de üstüne tadı tuzu: gösteriden sonra çıkıp imza dağıttı."
+      },
+      {
+        "speaker": "A",
+        "en": "Did you get one?",
+        "tr": "Sen alabildin mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "I did. I got one for you too.",
+        "tr": "Aldım. Sana da bir tane aldım."
+      },
+      {
+        "speaker": "A",
+        "en": "You're the best friend ever!",
+        "tr": "Sen dünyanın en iyi arkadaşısın!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Biletler ne kadar sürede tükenmiş?",
+        "options": [
+          "Bir saatte",
+          "Beş dakikada",
+          "Bir günde"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Konserin en güzel anı ne olmuş?",
+        "options": [
+          "Havai fişekler",
+          "Sizin yolculuk şarkınızın söylenmesi",
+          "Sahne tasarımı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "\"Tadı tuzu\" olan şey ne?",
+        "options": [
+          "Ücretsiz içecek",
+          "Şarkıcının konserden sonra imza dağıtması",
+          "Ön sıra"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-07",
+    "placeId": "culture",
+    "titleTr": "Yeni hobi",
+    "level": "B2",
+    "speakers": {
+      "A": "İş arkadaşın Sophie",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "I've started a pottery class on Thursday evenings.",
+        "tr": "Perşembe akşamları bir seramik kursuna başladım."
+      },
+      {
+        "speaker": "B",
+        "en": "Pottery? That sounds fun. Is it difficult?",
+        "tr": "Seramik mi? Eğlenceli görünüyor. Zor mu?"
+      },
+      {
+        "speaker": "A",
+        "en": "Very, at the beginning. My first bowl looked like a pancake.",
+        "tr": "İlk başta çok. İlk kâsem krep gibi görünüyordu."
+      },
+      {
+        "speaker": "B",
+        "en": "Ha! But you're enjoying it?",
+        "tr": "Ha! Ama keyif alıyor musun?"
+      },
+      {
+        "speaker": "A",
+        "en": "I love it. After three weeks, I'm starting to [[get-the-hang-of|get the hang of it]].",
+        "tr": "Bayılıyorum. Üç hafta sonra elim alışmaya başladı."
+      },
+      {
+        "speaker": "B",
+        "en": "I've always wanted to try something creative, but it's so far out of my [[comfort-zone|comfort zone]].",
+        "tr": "Hep yaratıcı bir şey denemek istemişimdir ama konfor alanımın çok dışında."
+      },
+      {
+        "speaker": "A",
+        "en": "You'd be great at it. You're so patient. It's [[right-up-my-alley|right up your alley]].",
+        "tr": "Bu işte harika olurdun. Çok sabırlısın. Tam sana göre."
+      },
+      {
+        "speaker": "B",
+        "en": "Really? Maybe I could come once, just to see.",
+        "tr": "Gerçekten mi? Belki bir kez sadece görmek için gelebilirim."
+      },
+      {
+        "speaker": "A",
+        "en": "There's a free trial class next week. I'll sign you up.",
+        "tr": "Gelecek hafta ücretsiz bir deneme dersi var. Seni kaydederim."
+      },
+      {
+        "speaker": "B",
+        "en": "OK, but if my bowl looks like a pancake, you can't laugh.",
+        "tr": "Tamam, ama kâsem krep gibi olursa gülemezsin."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sophie hangi kursa başlamış?",
+        "options": [
+          "Resim",
+          "Seramik",
+          "Yemek"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sophie'nin ilk kâsesi neye benziyormuş?",
+        "options": [
+          "Bir bardağa",
+          "Bir krepe",
+          "Bir vazoya"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sophie ne öneriyor?",
+        "options": [
+          "Kursa yazılıp ücret ödemeni",
+          "Ücretsiz deneme dersine katılmanı",
+          "İnternetten izlemeni"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-08",
+    "placeId": "culture",
+    "titleTr": "Viral haber",
+    "level": "C1",
+    "speakers": {
+      "A": "Ev arkadaşın Leo",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Have you seen this video? A cat that plays the piano. It's [[go-viral|gone viral]], fifty million views.",
+        "tr": "Bu videoyu gördün mü? Piyano çalan bir kedi. Viral oldu, elli milyon izlenme."
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, I saw it. But apparently, it's fake. Someone added the music afterwards.",
+        "tr": "Ha, gördüm. Ama görünüşe göre sahte. Biri müziği sonradan eklemiş."
+      },
+      {
+        "speaker": "A",
+        "en": "No way! It looked so real.",
+        "tr": "Hadi ya! Çok gerçek görünüyordu."
+      },
+      {
+        "speaker": "B",
+        "en": "That's the thing these days. You have to [[pinch-of-salt|take everything with a pinch of salt]].",
+        "tr": "Günümüzde işler böyle. Her şeye ihtiyatla yaklaşmak zorundasın."
+      },
+      {
+        "speaker": "A",
+        "en": "True. Half my friends shared it without checking.",
+        "tr": "Doğru. Arkadaşlarımın yarısı kontrol etmeden paylaştı."
+      },
+      {
+        "speaker": "B",
+        "en": "Everyone [[jump-on-the-bandwagon|jumps on the bandwagon]] because it's funny, and nobody asks if it's true.",
+        "tr": "Herkes komik olduğu için rüzgâra kapılıyor ve kimse doğru olup olmadığını sormuyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Does it matter, though? It's just a cat video.",
+        "tr": "Ama önemli mi? Sadece bir kedi videosu."
+      },
+      {
+        "speaker": "B",
+        "en": "For a cat video, no. But the same thing happens with news about health or politics.",
+        "tr": "Kedi videosu için hayır. Ama aynı şey sağlık ya da siyaset haberlerinde de oluyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Fair point. So what do you do before you share something?",
+        "tr": "Haklısın. Peki sen bir şeyi paylaşmadan önce ne yapıyorsun?"
+      },
+      {
+        "speaker": "B",
+        "en": "I check if a reliable source reports it too. It takes thirty seconds.",
+        "tr": "Güvenilir bir kaynağın da haber yapıp yapmadığına bakıyorum. Otuz saniye sürüyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Thirty seconds I usually don't have time for, apparently.",
+        "tr": "Görünüşe göre genelde ayıracak vaktim olmayan otuz saniye."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Videoda ne var?",
+        "options": [
+          "Dans eden köpek",
+          "Piyano çalan kedi",
+          "Konuşan papağan"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Videoyla ilgili gerçek ne?",
+        "options": [
+          "Tamamen gerçek",
+          "Müzik sonradan eklenmiş, sahte",
+          "Reklam filmi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen paylaşmadan önce ne yapıyorsun?",
+        "options": [
+          "Arkadaşlarına soruyorsun",
+          "Güvenilir bir kaynağın da haber yapıp yapmadığına bakıyorsun",
+          "Yorumları okuyorsun"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-09",
+    "placeId": "culture",
+    "titleTr": "Kitap kulübü",
+    "level": "C1",
+    "speakers": {
+      "A": "Kitap kulübünden Helen",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Did you finish this month's book?",
+        "tr": "Bu ayın kitabını bitirdin mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "I did, last night. The author's name [[ring-a-bell|rang a bell]], and then I realised I'd read her first novel at university.",
+        "tr": "Bitirdim, dün gece. Yazarın adı tanıdık gelmişti, sonra ilk romanını üniversitede okuduğumu fark ettim."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, which one?",
+        "tr": "Ah, hangisi?"
+      },
+      {
+        "speaker": "B",
+        "en": "It's on [[tip-of-my-tongue|the tip of my tongue]]... something about a lighthouse.",
+        "tr": "Dilimin ucunda... bir deniz feneriyle ilgili bir şeydi."
+      },
+      {
+        "speaker": "A",
+        "en": "Never mind. What did you think of this one?",
+        "tr": "Boş ver. Bu kitap hakkında ne düşündün?"
+      },
+      {
+        "speaker": "B",
+        "en": "It's [[far-cry-from|a far cry from]] her early work. Much darker, and the ending is completely open.",
+        "tr": "İlk eserlerinden çok farklı. Çok daha karanlık ve sonu tamamen açık."
+      },
+      {
+        "speaker": "A",
+        "en": "I found the ending frustrating. I wanted to know what happened to the sister.",
+        "tr": "Ben sonunu sinir bozucu buldum. Kız kardeşe ne olduğunu bilmek istedim."
+      },
+      {
+        "speaker": "B",
+        "en": "I think that's the point. She wants us to decide.",
+        "tr": "Bence asıl mesele bu. Karar vermemizi istiyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Maybe. The chapter about memory gave me a lot of [[food-for-thought|food for thought]], though.",
+        "tr": "Belki. Ama hafızayla ilgili bölüm bana üzerinde düşünecek çok şey verdi."
+      },
+      {
+        "speaker": "B",
+        "en": "Same. I underlined half of it. Let's start the discussion with that chapter.",
+        "tr": "Bende de öyle. Yarısının altını çizdim. Tartışmaya o bölümle başlayalım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Yazarın adı sana neden tanıdık gelmiş?",
+        "options": [
+          "Haberlerde görmüştün",
+          "İlk romanını üniversitede okumuştun",
+          "Helen söylemişti"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Bu kitap yazarın ilk eserlerinden nasıl farklı?",
+        "options": [
+          "Daha komik",
+          "Çok daha karanlık ve sonu açık",
+          "Daha kısa"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Helen sonu neden sinir bozucu bulmuş?",
+        "options": [
+          "Çok uzun",
+          "Kız kardeşe ne olduğunu öğrenemedi",
+          "Mutlu bitiyordu"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-10",
+    "placeId": "culture",
+    "titleTr": "Ölmeden önce yapılacaklar",
+    "level": "C1",
+    "speakers": {
+      "A": "Arkadaşın Can",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "What's at the top of your [[bucket-list|bucket list]]?",
+        "tr": "Ölmeden önce yapılacaklar listenin en başında ne var?"
+      },
+      {
+        "speaker": "B",
+        "en": "Seeing the northern lights. You?",
+        "tr": "Kuzey ışıklarını görmek. Ya sen?"
+      },
+      {
+        "speaker": "A",
+        "en": "Eating real pizza in Naples. Not the frozen stuff, [[real-deal|the real deal]].",
+        "tr": "Napoli'de gerçek pizza yemek. Dondurulmuş olanı değil, hakikisini."
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, that's a cheaper dream than mine.",
+        "tr": "Ha, bu benimkinden daha ucuz bir hayal."
+      },
+      {
+        "speaker": "A",
+        "en": "True. Where would you go for the northern lights?",
+        "tr": "Doğru. Kuzey ışıkları için nereye giderdin?"
+      },
+      {
+        "speaker": "B",
+        "en": "Norway, probably. I found a small guesthouse up north. No website, no ads.",
+        "tr": "Muhtemelen Norveç. Kuzeyde küçük bir misafirhane buldum. Web sitesi yok, reklam yok."
+      },
+      {
+        "speaker": "A",
+        "en": "Then how did you hear about it?",
+        "tr": "O zaman nereden duydun?"
+      },
+      {
+        "speaker": "B",
+        "en": "[[word-of-mouth|Word of mouth]]. A colleague went last winter and said it was magical.",
+        "tr": "Kulaktan kulağa. Bir iş arkadaşım geçen kış gitmiş, büyülü olduğunu söyledi."
+      },
+      {
+        "speaker": "A",
+        "en": "Those places are always the best. So why haven't you gone yet?",
+        "tr": "Öyle yerler her zaman en iyisidir. Peki neden hâlâ gitmedin?"
+      },
+      {
+        "speaker": "B",
+        "en": "The usual reasons: money, time, and always thinking \"next year\".",
+        "tr": "Her zamanki sebepler: para, zaman ve hep \"seneye\" diye düşünmek."
+      },
+      {
+        "speaker": "A",
+        "en": "Let's make a deal. You book Norway, I book Naples, both before the summer.",
+        "tr": "Anlaşalım. Sen Norveç'i ayırt, ben Napoli'yi, ikisi de yazdan önce."
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. No more \"next year\".",
+        "tr": "Anlaştık. Artık \"seneye\" yok."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Senin listenin başında ne var?",
+        "options": [
+          "Napoli'de pizza",
+          "Kuzey ışıklarını görmek",
+          "Dalış yapmak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Misafirhaneyi nasıl duymuşsun?",
+        "options": [
+          "Reklamdan",
+          "Kulaktan kulağa, bir iş arkadaşından",
+          "İnternetten"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sonunda ne kararlaştırıyorlar?",
+        "options": [
+          "Birlikte Norveç'e gitmek",
+          "Yazdan önce ikisinin de yolculuğunu ayırtmak",
+          "Seneye gitmek"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-11",
+    "placeId": "culture",
+    "titleTr": "Akşam yemeğinde yabancıyla sohbet",
+    "level": "C1",
+    "speakers": {
+      "A": "Yanındaki misafir Martin",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "I'm terrible at [[small-talk|small talk]], so I'll just ask: what do you do in your free time?",
+        "tr": "Havadan sudan sohbette berbatımdır, o yüzden direkt soracağım: boş zamanlarında ne yaparsın?"
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, that's a great start. I read a lot, and I try to [[keep-up-with|keep up with]] new films. What about you?",
+        "tr": "Ha, harika bir başlangıç. Çok okurum ve yeni filmleri takip etmeye çalışırım. Ya sen?"
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly? In winter I'm a total [[couch-potato|couch potato]]. Documentaries, mostly.",
+        "tr": "Dürüst olmak gerekirse? Kışın tam bir koltuk patatesiyim. Çoğunlukla belgeseller."
+      },
+      {
+        "speaker": "B",
+        "en": "Anything you'd recommend?",
+        "tr": "Önerebileceğin bir şey var mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "There's one about the deep ocean. It's so [[underrated|underrated]]. Hardly anyone has heard of it.",
+        "tr": "Derin okyanusla ilgili bir tane var. Değeri hiç bilinmiyor. Neredeyse kimse duymamış."
+      },
+      {
+        "speaker": "B",
+        "en": "I love that kind of thing. What's it called?",
+        "tr": "O tür şeylere bayılırım. Adı ne?"
+      },
+      {
+        "speaker": "A",
+        "en": "It's on the tip of my tongue... I'll find it and send it to you.",
+        "tr": "Dilimin ucunda... Bulup sana gönderirim."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. You see, you're not bad at small talk at all.",
+        "tr": "Harika. Gördün mü, havadan sudan sohbette hiç de fena değilsin."
+      },
+      {
+        "speaker": "A",
+        "en": "Only when the other person makes it easy.",
+        "tr": "Sadece karşımdaki kolaylaştırınca."
+      },
+      {
+        "speaker": "B",
+        "en": "Then we [[hit-it-off|hit it off]]. That's a good sign.",
+        "tr": "O zaman kaynaştık. Bu iyi bir işaret."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Martin kendini nasıl tanımlıyor?",
+        "options": [
+          "Sohbette çok iyi",
+          "Havadan sudan sohbette berbat",
+          "Utangaç değil"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen boş zamanında ne yapıyorsun?",
+        "options": [
+          "Spor",
+          "Okuma ve yeni filmleri takip etme",
+          "Seyahat"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Martin hangi belgeseli öneriyor?",
+        "options": [
+          "Uzayla ilgili",
+          "Derin okyanusla ilgili",
+          "Tarihle ilgili"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-p1",
+    "kind": "podcast",
+    "placeId": "culture",
+    "titleTr": "Dizi bağımlılığı",
+    "level": "B2",
+    "speakers": {
+      "A": "Sunucu Rosa",
+      "B": "Sunucu Dan"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi everyone, welcome to Culture Chat. I'm Rosa.",
+        "tr": "Herkese merhaba, Culture Chat'e hoş geldiniz. Ben Rosa."
+      },
+      {
+        "speaker": "B",
+        "en": "And I'm Dan. Rosa, I have to confess something. I stayed up until three last night.",
+        "tr": "Ben de Dan. Rosa, bir şey itiraf etmeliyim. Dün gece saat üçe kadar oturdum."
+      },
+      {
+        "speaker": "A",
+        "en": "Let me guess. A series?",
+        "tr": "Tahmin edeyim. Bir dizi mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes. I [[binge-watch|binge-watched]] the whole second season.",
+        "tr": "Evet. Bütün ikinci sezonu art arda izledim."
+      },
+      {
+        "speaker": "A",
+        "en": "So that's today's topic: why are we so [[hooked|hooked]] on series?",
+        "tr": "O zaman bugünün konusu bu: neden dizilere bu kadar bağımlıyız?"
+      },
+      {
+        "speaker": "B",
+        "en": "I think it's the cliffhangers. Every episode ends at the most exciting moment.",
+        "tr": "Bence merak uyandıran sonlar yüzünden. Her bölüm en heyecanlı anda bitiyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. And streaming apps start the next episode automatically in five seconds.",
+        "tr": "Aynen. Bir de yayın uygulamaları sonraki bölümü beş saniyede otomatik başlatıyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Five seconds! That's not enough time to make a good decision.",
+        "tr": "Beş saniye! İyi bir karar vermek için yeterli zaman değil."
+      },
+      {
+        "speaker": "A",
+        "en": "It's designed that way. Our brains get a small reward every time something exciting happens.",
+        "tr": "Bu şekilde tasarlanmış. Beynimiz heyecanlı bir şey olduğu her seferde küçük bir ödül alıyor."
+      },
+      {
+        "speaker": "B",
+        "en": "So is binge-watching bad for us?",
+        "tr": "Peki art arda izlemek bizim için kötü mü?"
+      },
+      {
+        "speaker": "A",
+        "en": "Not necessarily. It's a nice way to relax. The problem is when it replaces sleep, exercise or people.",
+        "tr": "Şart değil. Rahatlamanın güzel bir yolu. Sorun uykunun, sporun ya da insanların yerini aldığında başlıyor."
+      },
+      {
+        "speaker": "B",
+        "en": "So I shouldn't become a [[couch-potato|couch potato]].",
+        "tr": "Yani koltuk patatesine dönüşmemeliyim."
+      },
+      {
+        "speaker": "A",
+        "en": "Ha, maybe not every night.",
+        "tr": "Ha, belki her gece değil."
+      },
+      {
+        "speaker": "B",
+        "en": "And there's another problem: [[no-spoilers|spoilers]]. If you don't watch fast, someone ruins the ending.",
+        "tr": "Bir sorun daha var: sürpriz bozanlar. Hızlı izlemezsen biri sonunu mahvediyor."
+      },
+      {
+        "speaker": "A",
+        "en": "That's why people feel they have to [[keep-up-with|keep up with]] everything.",
+        "tr": "Bu yüzden insanlar her şeyi takip etmek zorundaymış gibi hissediyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. At work, everyone talks about the latest show on Monday morning.",
+        "tr": "Aynen. İş yerinde herkes pazartesi sabahı son diziyi konuşuyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Here's my tip: decide how many episodes before you start, not after.",
+        "tr": "Benim tavsiyem şu: kaç bölüm izleyeceğine başlamadan önce karar ver, sonra değil."
+      },
+      {
+        "speaker": "B",
+        "en": "And turn off autoplay in the settings.",
+        "tr": "Bir de ayarlardan otomatik oynatmayı kapat."
+      },
+      {
+        "speaker": "A",
+        "en": "Yes! That one small change really helps.",
+        "tr": "Evet! O küçük değişiklik gerçekten işe yarıyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Another idea: watch with a friend. You can't binge as much when someone has to go home.",
+        "tr": "Bir fikir daha: bir arkadaşla izle. Biri eve gitmek zorunda olunca o kadar çok izleyemezsin."
+      },
+      {
+        "speaker": "A",
+        "en": "And it's more fun to talk about it together.",
+        "tr": "Hem birlikte konuşmak daha eğlenceli."
+      },
+      {
+        "speaker": "A",
+        "en": "Some people even rewatch their favourite series again and again.",
+        "tr": "Bazı insanlar en sevdikleri diziyi tekrar tekrar izliyor bile."
+      },
+      {
+        "speaker": "B",
+        "en": "Guilty. I've seen my comfort show at least five times. It's like visiting old friends.",
+        "tr": "Suçluyum. Rahatlatıcı dizimi en az beş kez izledim. Eski arkadaşları ziyaret etmek gibi."
+      },
+      {
+        "speaker": "B",
+        "en": "Good point. Also, series are great for learning English.",
+        "tr": "İyi nokta. Ayrıca diziler İngilizce öğrenmek için harika."
+      },
+      {
+        "speaker": "A",
+        "en": "Definitely. Try English subtitles instead of Turkish ones.",
+        "tr": "Kesinlikle. Türkçe yerine İngilizce altyazı deneyin."
+      },
+      {
+        "speaker": "B",
+        "en": "Hard at first, but you learn so many real expressions.",
+        "tr": "İlk başta zor ama çok fazla gerçek ifade öğreniyorsunuz."
+      },
+      {
+        "speaker": "A",
+        "en": "Like the ones in this app!",
+        "tr": "Bu uygulamadakiler gibi!"
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, exactly. Thanks for listening, everyone.",
+        "tr": "Ha, aynen. Dinlediğiniz için herkese teşekkürler."
+      },
+      {
+        "speaker": "A",
+        "en": "And go to bed on time tonight!",
+        "tr": "Ve bu gece zamanında yatın!"
+      },
+      {
+        "speaker": "B",
+        "en": "I'll try. No promises.",
+        "tr": "Deneyeceğim. Söz vermiyorum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Dan dün gece ne yapmış?",
+        "options": [
+          "Erkenden yatmış",
+          "Bütün ikinci sezonu art arda izlemiş",
+          "Sinemaya gitmiş"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Uygulamalar bir sonraki bölümü ne kadar sürede başlatıyor?",
+        "options": [
+          "Bir dakikada",
+          "Beş saniyede",
+          "Hiç başlatmıyor"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Rosa'ya göre art arda izlemek ne zaman sorun olur?",
+        "options": [
+          "Hep sorundur",
+          "Uyku, spor ya da insanların yerini aldığında",
+          "Hafta sonları"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Rosa'nın tavsiyesi ne?",
+        "options": [
+          "Hiç dizi izlememek",
+          "Kaç bölüm izleneceğine önceden karar vermek",
+          "Daha hızlı izlemek"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "İngilizce öğrenmek için ne öneriliyor?",
+        "options": [
+          "Altyazısız izlemek",
+          "Türkçe yerine İngilizce altyazı kullanmak",
+          "Dublaj izlemek"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-p2",
+    "kind": "podcast",
+    "placeId": "culture",
+    "titleTr": "Kültür şoku",
+    "level": "C1",
+    "speakers": {
+      "A": "Sunucu Rosa",
+      "B": "Sunucu Dan"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Welcome back to Culture Chat. Dan, you lived in Japan for two years, right?",
+        "tr": "Culture Chat'e tekrar hoş geldiniz. Dan, Japonya'da iki yıl yaşadın, değil mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "I did. And the [[culture-shock|culture shock]] was much bigger than I expected.",
+        "tr": "Evet. Ve kültür şoku beklediğimden çok daha büyüktü."
+      },
+      {
+        "speaker": "A",
+        "en": "Tell us about the first few weeks.",
+        "tr": "Bize ilk birkaç haftayı anlat."
+      },
+      {
+        "speaker": "B",
+        "en": "At first, everything was exciting. The food, the trains, the lights. That's called the honeymoon phase.",
+        "tr": "İlk başta her şey heyecan vericiydi. Yemekler, trenler, ışıklar. Buna balayı evresi deniyor."
+      },
+      {
+        "speaker": "A",
+        "en": "And then?",
+        "tr": "Sonra?"
+      },
+      {
+        "speaker": "B",
+        "en": "Then the small things started to bother me. I couldn't read anything. I didn't understand the rules.",
+        "tr": "Sonra küçük şeyler beni rahatsız etmeye başladı. Hiçbir şey okuyamıyordum. Kuralları anlamıyordum."
+      },
+      {
+        "speaker": "A",
+        "en": "Like what?",
+        "tr": "Mesela?"
+      },
+      {
+        "speaker": "B",
+        "en": "Like taking off your shoes in certain restaurants, or how to sort the rubbish. There are about six categories.",
+        "tr": "Bazı restoranlarda ayakkabı çıkarmak ya da çöpün nasıl ayrılacağı gibi. Yaklaşık altı kategori var."
+      },
+      {
+        "speaker": "A",
+        "en": "Six! That's [[far-cry-from|a far cry from]] my flat, where we have one bin.",
+        "tr": "Altı! Tek çöp kutumuzun olduğu evimden çok farklı."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. I felt so far out of my [[comfort-zone|comfort zone]]. Even buying a train ticket was stressful.",
+        "tr": "Aynen. Konfor alanımın çok dışında hissettim. Tren bileti almak bile stresliydi."
+      },
+      {
+        "speaker": "A",
+        "en": "How long did that phase last?",
+        "tr": "O evre ne kadar sürdü?"
+      },
+      {
+        "speaker": "B",
+        "en": "About three months. Then, slowly, I started to [[get-the-hang-of|get the hang of]] daily life.",
+        "tr": "Yaklaşık üç ay. Sonra yavaş yavaş günlük hayata alışmaya başladım."
+      },
+      {
+        "speaker": "A",
+        "en": "What helped the most?",
+        "tr": "En çok ne yardımcı oldu?"
+      },
+      {
+        "speaker": "B",
+        "en": "Learning the language, even a little. People were so happy when I tried.",
+        "tr": "Dili biraz bile olsa öğrenmek. Denediğimde insanlar çok mutlu oluyordu."
+      },
+      {
+        "speaker": "A",
+        "en": "And making local friends?",
+        "tr": "Peki yerel arkadaşlar edinmek?"
+      },
+      {
+        "speaker": "B",
+        "en": "That was harder. [[small-talk|Small talk]] works very differently there. People are more reserved at first.",
+        "tr": "O daha zordu. Orada havadan sudan sohbet çok farklı işliyor. İnsanlar başta daha mesafeli."
+      },
+      {
+        "speaker": "A",
+        "en": "But once they trust you?",
+        "tr": "Ama sana güvendikleri anda?"
+      },
+      {
+        "speaker": "B",
+        "en": "They're incredibly loyal. One colleague drove three hours to help me move flats.",
+        "tr": "İnanılmaz derecede sadıklar. Bir iş arkadaşım ev taşımama yardım etmek için üç saat araba sürdü."
+      },
+      {
+        "speaker": "A",
+        "en": "That's beautiful. And when you came home?",
+        "tr": "Çok güzel. Peki eve döndüğünde?"
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, that's the surprise. Reverse culture shock. Everything at home felt loud and messy.",
+        "tr": "Ha, sürpriz de bu. Ters kültür şoku. Evdeki her şey gürültülü ve dağınık geldi."
+      },
+      {
+        "speaker": "A",
+        "en": "I've heard that's often harder, because nobody expects it.",
+        "tr": "Bunun genelde daha zor olduğunu duydum, çünkü kimse beklemiyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. Your friends think you're just back from a holiday, but you've changed.",
+        "tr": "Aynen. Arkadaşların tatilden döndüğünü sanıyor ama sen değişmişsin."
+      },
+      {
+        "speaker": "A",
+        "en": "Did you ever think about giving up and coming home early?",
+        "tr": "Hiç pes edip erken dönmeyi düşündün mü?"
+      },
+      {
+        "speaker": "B",
+        "en": "Once, in the third month. Then a neighbour invited me to dinner, and everything felt different.",
+        "tr": "Bir kez, üçüncü ayda. Sonra bir komşum beni yemeğe davet etti ve her şey farklı hissettirdi."
+      },
+      {
+        "speaker": "A",
+        "en": "Any advice for listeners who are moving abroad?",
+        "tr": "Yurt dışına taşınan dinleyiciler için tavsiyen var mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Be patient with yourself. Feeling lost is normal. It doesn't mean you made a mistake.",
+        "tr": "Kendine karşı sabırlı ol. Kaybolmuş hissetmek normal. Hata yaptığın anlamına gelmiyor."
+      },
+      {
+        "speaker": "A",
+        "en": "And keep a diary. You'll laugh at it later.",
+        "tr": "Bir de günlük tut. Sonra okuyup güleceksin."
+      },
+      {
+        "speaker": "B",
+        "en": "I still laugh at mine. Especially the rubbish chapter.",
+        "tr": "Ben hâlâ benimkine gülüyorum. Özellikle çöp bölümüne."
+      },
+      {
+        "speaker": "A",
+        "en": "Ha! Thanks for sharing, Dan.",
+        "tr": "Ha! Paylaştığın için teşekkürler Dan."
+      },
+      {
+        "speaker": "B",
+        "en": "My pleasure. See you next week, everyone.",
+        "tr": "Benim için zevkti. Gelecek hafta görüşürüz herkese."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "İlk heyecanlı döneme ne deniyor?",
+        "options": [
+          "Uyum evresi",
+          "Balayı evresi",
+          "Şok evresi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Japonya'da çöp kaç kategoriye ayrılıyormuş?",
+        "options": [
+          "İki",
+          "Yaklaşık altı",
+          "On"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Dan'e en çok ne yardımcı olmuş?",
+        "options": [
+          "Turist rehberi",
+          "Dili biraz bile olsa öğrenmek",
+          "İnternet"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ters kültür şoku neden daha zor olabilir?",
+        "options": [
+          "Daha uzun sürer",
+          "Kimse beklemez",
+          "Daha pahalıdır"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Dan'in yurt dışına taşınanlara tavsiyesi ne?",
+        "options": [
+          "Hemen geri dönmek",
+          "Kendine karşı sabırlı olmak",
+          "Sadece kendi dilinden arkadaş edinmek"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-p3",
+    "kind": "podcast",
+    "placeId": "culture",
+    "titleTr": "Sokak lezzetleri",
+    "level": "B2",
+    "speakers": {
+      "A": "Sunucu Rosa",
+      "B": "Sunucu Dan"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Welcome to Culture Chat. Today we're talking about my favourite subject: street food.",
+        "tr": "Culture Chat'e hoş geldiniz. Bugün en sevdiğim konudan bahsediyoruz: sokak yemekleri."
+      },
+      {
+        "speaker": "B",
+        "en": "As a true [[foodie|foodie]], I'm very excited.",
+        "tr": "Gerçek bir yemek meraklısı olarak çok heyecanlıyım."
+      },
+      {
+        "speaker": "A",
+        "en": "What's the best street food you've ever had?",
+        "tr": "Şimdiye kadar yediğin en iyi sokak yemeği ne?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly? A fish sandwich in Istanbul, right next to the water.",
+        "tr": "Dürüst olmak gerekirse? İstanbul'da tam su kenarında bir balık ekmek."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, I know that one. It's [[mouth-watering|mouth-watering]].",
+        "tr": "Ah, onu biliyorum. Ağız sulandırıcı."
+      },
+      {
+        "speaker": "B",
+        "en": "Fresh fish, onions, a bit of lemon. Simple, but perfect.",
+        "tr": "Taze balık, soğan, biraz limon. Basit ama mükemmel."
+      },
+      {
+        "speaker": "A",
+        "en": "That's the magic of street food. It's cheap, fast, and often better than restaurants.",
+        "tr": "Sokak yemeğinin büyüsü bu. Ucuz, hızlı ve çoğu zaman restoranlardan daha iyi."
+      },
+      {
+        "speaker": "B",
+        "en": "How do you find good places when you travel?",
+        "tr": "Seyahat ederken iyi yerleri nasıl buluyorsun?"
+      },
+      {
+        "speaker": "A",
+        "en": "My rule: look for long lines of locals. If only tourists are waiting, walk away.",
+        "tr": "Kuralım şu: yerlilerin uzun kuyruklarına bak. Sadece turistler bekliyorsa uzaklaş."
+      },
+      {
+        "speaker": "B",
+        "en": "Good rule. And avoid places with menus in ten languages.",
+        "tr": "İyi kural. Bir de on dilde menüsü olan yerlerden kaçın."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. The best stalls are usually [[hidden-gem|hidden gems]] in small streets.",
+        "tr": "Aynen. En iyi tezgâhlar genelde küçük sokaklardaki saklı hazinelerdir."
+      },
+      {
+        "speaker": "B",
+        "en": "Have you ever tried something really strange?",
+        "tr": "Hiç gerçekten tuhaf bir şey denedin mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "In Thailand, I tried fried insects.",
+        "tr": "Tayland'da kızarmış böcek denedim."
+      },
+      {
+        "speaker": "B",
+        "en": "And?",
+        "tr": "Ve?"
+      },
+      {
+        "speaker": "A",
+        "en": "Crunchy and salty. Like chips with legs. Definitely an [[acquired-taste|acquired taste]].",
+        "tr": "Çıtır ve tuzlu. Bacaklı cips gibi. Kesinlikle zamanla sevilen bir tat."
+      },
+      {
+        "speaker": "B",
+        "en": "Ha! I don't think I'll acquire it.",
+        "tr": "Ha! Ben o tadı sevmeyi öğreneceğimi sanmıyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "What about you? Anything strange?",
+        "tr": "Ya sen? Tuhaf bir şey?"
+      },
+      {
+        "speaker": "B",
+        "en": "In Scotland, haggis. It sounds terrible when people explain it, but it's actually delicious.",
+        "tr": "İskoçya'da haggis. İnsanlar anlatınca kulağa berbat geliyor ama aslında çok lezzetli."
+      },
+      {
+        "speaker": "A",
+        "en": "Do you have a favourite street food city?",
+        "tr": "En sevdiğin sokak yemeği şehri var mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Bangkok, without a doubt. You can eat something different on every corner, all night long.",
+        "tr": "Hiç şüphesiz Bangkok. Bütün gece her köşede farklı bir şey yiyebilirsin."
+      },
+      {
+        "speaker": "A",
+        "en": "I agree. It's [[worth-the-hype|worth the hype]].",
+        "tr": "Katılıyorum. Konuşulduğu kadar var."
+      },
+      {
+        "speaker": "B",
+        "en": "And the prices! A full meal for two dollars.",
+        "tr": "Bir de fiyatlar! İki dolara tam bir öğün."
+      },
+      {
+        "speaker": "A",
+        "en": "Is it safe to eat street food, though? People worry about that.",
+        "tr": "Peki sokak yemeği yemek güvenli mi? İnsanlar bundan endişeleniyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Choose busy places, where food is cooked in front of you and doesn't sit around for hours.",
+        "tr": "Kalabalık yerleri seç; yemeğin önünde piştiği ve saatlerce beklemediği yerleri."
+      },
+      {
+        "speaker": "A",
+        "en": "And trust your nose. If it smells wrong, don't eat it.",
+        "tr": "Bir de burnuna güven. Kokusu yanlışsa yeme."
+      },
+      {
+        "speaker": "B",
+        "en": "Good advice. What about street food at home?",
+        "tr": "İyi tavsiye. Peki memlekette sokak yemeği?"
+      },
+      {
+        "speaker": "A",
+        "en": "My favourite is a simple simit with tea in the morning. Nothing fancy, just [[real-deal|the real deal]].",
+        "tr": "En sevdiğim, sabah çayla sade bir simit. Gösterişli bir şey değil, sadece hakikisi."
+      },
+      {
+        "speaker": "B",
+        "en": "Now I'm hungry. Let's end the episode and go eat.",
+        "tr": "Şimdi acıktım. Bölümü bitirip yemeğe gidelim."
+      },
+      {
+        "speaker": "A",
+        "en": "Great idea. Thanks for listening, everyone!",
+        "tr": "Harika fikir. Dinlediğiniz için herkese teşekkürler!"
+      },
+      {
+        "speaker": "B",
+        "en": "Enjoy your next street snack!",
+        "tr": "Bir sonraki sokak atıştırmalığınızın tadını çıkarın!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Dan'in yediği en iyi sokak yemeği ne?",
+        "options": [
+          "Tayland'da pad thai",
+          "İstanbul'da balık ekmek",
+          "Napoli'de pizza"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Rosa iyi yerleri nasıl buluyor?",
+        "options": [
+          "İnternet yorumlarından",
+          "Yerlilerin uzun kuyruklarına bakarak",
+          "Otel görevlisine sorarak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Rosa Tayland'da ne denemiş?",
+        "options": [
+          "Çiğ balık",
+          "Kızarmış böcek",
+          "Acı çorba"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Güvenli sokak yemeği için ne öneriliyor?",
+        "options": [
+          "Sadece pahalı yerler",
+          "Kalabalık ve yemeğin önünde piştiği yerler",
+          "Sadece paketli yiyecekler"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Rosa'nın memlekette en sevdiği sokak yemeği ne?",
+        "options": [
+          "Kumpir",
+          "Çayla simit",
+          "Döner"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-p4",
+    "kind": "podcast",
+    "placeId": "culture",
+    "titleTr": "Neden spor izleriz?",
+    "level": "C1",
+    "speakers": {
+      "A": "Sunucu Rosa",
+      "B": "Sunucu Dan"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Welcome to Culture Chat. Dan, I've noticed you check football scores during our meetings.",
+        "tr": "Culture Chat'e hoş geldiniz. Dan, toplantılarımızda futbol skorlarına baktığını fark ettim."
+      },
+      {
+        "speaker": "B",
+        "en": "Guilty. So today's question is perfect: why do we care so much about sport?",
+        "tr": "Suçluyum. O yüzden bugünün sorusu mükemmel: neden spora bu kadar önem veriyoruz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. Grown adults crying because strangers kicked a ball.",
+        "tr": "Aynen. Yetişkin insanlar yabancılar bir topa vurdu diye ağlıyor."
+      },
+      {
+        "speaker": "B",
+        "en": "When you put it like that, it sounds ridiculous.",
+        "tr": "Öyle söyleyince kulağa saçma geliyor."
+      },
+      {
+        "speaker": "A",
+        "en": "But it's clearly not ridiculous to millions of people. So what's going on?",
+        "tr": "Ama milyonlarca insan için açıkça saçma değil. Peki ne oluyor?"
+      },
+      {
+        "speaker": "B",
+        "en": "For me, it's about belonging. When I [[root-for|root for]] my team, I'm part of something bigger.",
+        "tr": "Benim için mesele aidiyet. Takımımı tuttuğumda daha büyük bir şeyin parçası oluyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Psychologists say the same. Fans even say \"we won\", not \"they won\".",
+        "tr": "Psikologlar da aynısını söylüyor. Taraftarlar \"onlar kazandı\" değil, \"biz kazandık\" diyor bile."
+      },
+      {
+        "speaker": "B",
+        "en": "I definitely do that.",
+        "tr": "Ben kesinlikle öyle diyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "And there's the drama. Unlike a film, nobody knows the ending.",
+        "tr": "Bir de drama var. Bir filmin aksine kimse sonunu bilmiyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Right. A good final is a [[nail-biter|nail-biter]] until the last second.",
+        "tr": "Doğru. İyi bir final son saniyeye kadar nefes keser."
+      },
+      {
+        "speaker": "A",
+        "en": "I watched the women's World Cup final last year and I was [[edge-of-my-seat|on the edge of my seat]] for ninety minutes.",
+        "tr": "Geçen yıl kadınlar Dünya Kupası finalini izledim ve doksan dakika boyunca heyecandan yerimde duramadım."
+      },
+      {
+        "speaker": "B",
+        "en": "And it's live. Millions of people feel the same thing at the same moment.",
+        "tr": "Üstelik canlı. Milyonlarca insan aynı anda aynı şeyi hissediyor."
+      },
+      {
+        "speaker": "A",
+        "en": "That's rare in modern life. Most of what we watch, we watch alone.",
+        "tr": "Bu modern hayatta nadir. İzlediklerimizin çoğunu tek başımıza izliyoruz."
+      },
+      {
+        "speaker": "B",
+        "en": "What about the dark side? Fans can be pretty aggressive.",
+        "tr": "Peki karanlık yüzü? Taraftarlar oldukça saldırgan olabiliyor."
+      },
+      {
+        "speaker": "A",
+        "en": "True. When \"us versus them\" goes too far, it can turn ugly.",
+        "tr": "Doğru. \"Biz ve onlar\" fazla ileri gidince işler çirkinleşebiliyor."
+      },
+      {
+        "speaker": "B",
+        "en": "And some people are only fans when the team is winning.",
+        "tr": "Bir de bazı insanlar sadece takım kazanırken taraftar oluyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Ha, I know a few of those.",
+        "tr": "Ha, öyle birkaç kişi tanıyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "What about smaller sports? I think table tennis is so [[underrated|underrated]].",
+        "tr": "Peki daha küçük sporlar? Bence masa tenisinin değeri hiç bilinmiyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Agreed. And women's sport has grown hugely in the last few years.",
+        "tr": "Katılıyorum. Kadın sporları da son birkaç yılda muazzam büyüdü."
+      },
+      {
+        "speaker": "B",
+        "en": "More viewers, better pay, bigger stadiums. It's been great to see.",
+        "tr": "Daha çok izleyici, daha iyi ücret, daha büyük stadyumlar. Görmek harika oldu."
+      },
+      {
+        "speaker": "A",
+        "en": "And sometimes sport gives us moments we never forget.",
+        "tr": "Bir de spor bazen bize hiç unutmadığımız anlar yaşatıyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Like seeing a final in the stadium with my dad when I was ten. Truly [[once-in-a-lifetime|once-in-a-lifetime]].",
+        "tr": "On yaşındayken babamla stadyumda bir final izlemek gibi. Gerçekten hayatta bir kez yaşanacak bir şey."
+      },
+      {
+        "speaker": "A",
+        "en": "That's lovely. Those memories are often more about the people than the game.",
+        "tr": "Çok güzel. O anılar çoğu zaman oyundan çok insanlarla ilgili."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. I don't remember the score, but I remember his face.",
+        "tr": "Aynen. Skoru hatırlamıyorum ama onun yüzünü hatırlıyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "So, if you had to summarise why we watch sport?",
+        "tr": "Peki neden spor izlediğimizi özetlemek zorunda olsan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Belonging, drama, and sharing a moment with millions of strangers.",
+        "tr": "Aidiyet, drama ve milyonlarca yabancıyla bir anı paylaşmak."
+      },
+      {
+        "speaker": "A",
+        "en": "And a good excuse to eat snacks with friends.",
+        "tr": "Bir de arkadaşlarla atıştırmak için iyi bir bahane."
+      },
+      {
+        "speaker": "B",
+        "en": "That too. Very important.",
+        "tr": "O da. Çok önemli."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks for listening, everyone. And Dan, phone away during the next meeting.",
+        "tr": "Dinlediğiniz için herkese teşekkürler. Dan, bir sonraki toplantıda telefon cebe."
+      },
+      {
+        "speaker": "B",
+        "en": "No promises during the cup final!",
+        "tr": "Kupa finali sırasında söz yok!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Dan'e göre spor izlemenin ana sebebi ne?",
+        "options": [
+          "Para kazanmak",
+          "Aidiyet hissi",
+          "Sağlık"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Taraftarlar kazanınca ne diyor?",
+        "options": [
+          "\"Onlar kazandı\"",
+          "\"Biz kazandık\"",
+          "\"Ben kazandım\""
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sporu filmden farklı kılan şey ne?",
+        "options": [
+          "Daha kısa olması",
+          "Kimsenin sonunu bilmemesi",
+          "Daha ucuz olması"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Taraftarlığın karanlık yüzü olarak ne söyleniyor?",
+        "options": [
+          "Pahalı biletler",
+          "\"Biz ve onlar\" fazla ileri gidince saldırganlık",
+          "Uzun maçlar"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Son yıllarda neyin büyüdüğü söyleniyor?",
+        "options": [
+          "Futbol bilet fiyatları",
+          "Kadın sporları",
+          "Masa tenisi turnuvaları"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]

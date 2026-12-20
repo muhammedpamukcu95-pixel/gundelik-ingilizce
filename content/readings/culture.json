@@ -1,0 +1,242 @@
+[
+  {
+    "id": "culture-r1",
+    "placeId": "culture",
+    "level": "B1",
+    "titleTr": "Çayın kısa tarihi",
+    "titleEn": "A Short History of Tea",
+    "source": {
+      "kind": "original",
+      "author": "Gündelik İngilizce",
+      "year": "2026",
+      "note": "Özgün makale"
+    },
+    "names": [
+      "China",
+      "Britain",
+      "Turkey",
+      "Rize",
+      "India",
+      "Europe"
+    ],
+    "paragraphs": [
+      "Tea is the most popular drink in the world after water. Every day, people drink billions of cups of it, from small glasses in Turkey to large mugs in Britain.",
+      "The story of tea started in China thousands of years ago. At first, people used it as a medicine. Later, it became an everyday drink, and traders carried it along long routes to other parts of Asia and, much later, to Europe.",
+      "In Britain, tea was very expensive at first, and only rich people could buy it. Over time it became cheaper, and the afternoon tea break became a national habit. In Turkey, tea became popular in the twentieth century, when farmers began to grow it near Rize, on the Black Sea coast. Today, Turkish people drink more tea per person than almost anyone else.",
+      "Each country has its own way of drinking it: with milk, with lemon, with sugar, or plain. But in every culture, a cup of tea means the same thing: a short break, and often a conversation."
+    ],
+    "questions": [
+      {
+        "promptTr": "Dünyada sudan sonra en popüler içecek ne?",
+        "options": [
+          "Kahve",
+          "Çay",
+          "Meyve suyu"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Çay ilk başta ne için kullanılmış?",
+        "options": [
+          "Boya olarak",
+          "İlaç olarak",
+          "Para olarak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Türkiye'de çay nerede yetiştirilmeye başlanmış?",
+        "options": [
+          "İstanbul'da",
+          "Karadeniz kıyısında, Rize'de",
+          "Ege'de"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-r2",
+    "placeId": "culture",
+    "level": "B2",
+    "titleTr": "Bir teknede üç adam: bavul hazırlamak",
+    "titleEn": "Three Men in a Boat: Packing",
+    "source": {
+      "kind": "adapted",
+      "author": "Jerome K. Jerome",
+      "year": "1889",
+      "note": "Kamu malı romandan günümüz İngilizcesiyle uyarlama"
+    },
+    "names": [
+      "Jerome",
+      "George",
+      "Harris",
+      "Thames",
+      "Montmorency"
+    ],
+    "paragraphs": [
+      "Three friends, George, Harris and the narrator, decide to take a holiday on the River Thames. On the evening before the trip, the narrator proudly announces that he will do the packing, because he is an expert. George and Harris immediately sit back and relax, which annoys him a great deal.",
+      "He had imagined himself giving instructions while the others did the work. Instead, he finds himself doing everything while they watch, smoke and offer unhelpful advice. Finally, he closes the bag with great satisfaction, and then realises that he has packed his toothbrush.",
+      "Searching for the toothbrush, he empties the entire bag. Of course, he finds everyone else's toothbrush first. When he finally finds his own, he packs everything again, and then discovers that he has forgotten his glasses, which are inside the bag.",
+      "Eventually, George and Harris decide to help with the food. This turns out to be even worse: they step on the butter, sit on the tomatoes and lose the cake, while the dog, Montmorency, tries to sit on everything that is about to be packed. The chapter is still famous for showing, with great humour, how simple tasks become disasters when everyone believes they are an expert."
+    ],
+    "questions": [
+      {
+        "promptTr": "Anlatıcı neden bavulu kendisi hazırlamayı teklif ediyor?",
+        "options": [
+          "Diğerleri hasta olduğu için",
+          "Kendini uzman sandığı için",
+          "Zorunlu olduğu için"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Bavulu kapattıktan sonra ne fark ediyor?",
+        "options": [
+          "Para unutmuş",
+          "Diş fırçasını bavulun içine koymuş",
+          "Bavul çok ağır"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "George ve Harris yemek konusunda ne yapıyor?",
+        "options": [
+          "Her şeyi düzgün paketliyorlar",
+          "Tereyağına basıp domateslerin üstüne oturuyorlar",
+          "Yemek almaya gidiyorlar"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Bölümün ana mesajı ne?",
+        "options": [
+          "Bavul hazırlamak kolaydır",
+          "Herkes kendini uzman sanınca basit işler felakete döner",
+          "Köpekler yardımcıdır"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-r3",
+    "placeId": "culture",
+    "level": "B2",
+    "titleTr": "Hüzünlü şarkıları neden severiz?",
+    "titleEn": "Why Do We Love Sad Songs?",
+    "source": {
+      "kind": "original",
+      "author": "Gündelik İngilizce",
+      "year": "2026",
+      "note": "Özgün makale"
+    },
+    "names": [],
+    "paragraphs": [
+      "If music is supposed to make us feel good, why do so many people choose to listen to sad songs, especially when they are already feeling low?",
+      "Researchers have found several possible answers. One is that sad music makes us feel understood. When a singer describes a pain similar to ours, we feel less alone. Another is that sadness in art is safe: we can experience strong emotions without any real loss in our own lives.",
+      "Some scientists also believe that sad music may cause the brain to release chemicals that comfort us, in a similar way to how our body reacts when someone takes care of us. In other words, a sad song can feel like a friendly hand on the shoulder.",
+      "Interestingly, not everyone enjoys sad music. People who are more empathetic, who easily feel what others feel, tend to enjoy it most. So the next time you play the same heartbreaking song for the tenth time, don't worry. Your brain may simply be looking after you."
+    ],
+    "questions": [
+      {
+        "promptTr": "Araştırmacılara göre hüzünlü müzik bize ne hissettirir?",
+        "options": [
+          "Kızgınlık",
+          "Anlaşılmış olma",
+          "Korku"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sanattaki hüzün neden \"güvenli\"?",
+        "options": [
+          "Kısa sürdüğü için",
+          "Gerçek bir kayıp yaşamadan güçlü duygular hissettirdiği için",
+          "Herkes sevdiği için"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Hüzünlü müzikten en çok kimler hoşlanır?",
+        "options": [
+          "Müzisyenler",
+          "Empati yeteneği yüksek olanlar",
+          "Gençler"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "culture-r4",
+    "placeId": "culture",
+    "level": "C1",
+    "titleTr": "Masumlar yurt dışında: Rehberler",
+    "titleEn": "The Innocents Abroad: On Guides",
+    "source": {
+      "kind": "adapted",
+      "author": "Mark Twain",
+      "year": "1869",
+      "note": "Kamu malı eserden günümüz İngilizcesiyle uyarlama"
+    },
+    "names": [
+      "Mark",
+      "Twain",
+      "Italy",
+      "Genoa",
+      "Christopher",
+      "Columbus",
+      "Rome",
+      "American",
+      "Americans",
+      "Innocents",
+      "Abroad",
+      "Michelangelo"
+    ],
+    "paragraphs": [
+      "In 1867, the American writer Mark Twain joined a group of tourists on one of the first organised pleasure cruises to Europe and the Middle East. The book he wrote about it, The Innocents Abroad, became one of the best-selling travel books of the century, largely because it refused to be impressed by everything.",
+      "Twain was especially amused by the local guides in Italy, who led visitors from one famous monument to the next, expecting endless admiration. He and his companions decided to fight back with a simple strategy: they would show no reaction at all.",
+      "In Genoa, a guide proudly presented them with a letter written by Christopher Columbus. The guide waited for the usual cries of wonder. Instead, the Americans examined it calmly and asked whether Columbus had written it himself. When the guide said yes, they remarked that the handwriting was rather poor. In Rome, shown an ancient statue, they politely asked if the man was dead.",
+      "Behind the jokes, Twain was making a serious point. Travellers, he suggested, often admire things because they are told to, not because they genuinely feel anything. His humorous honesty was a refreshing change from the reverent travel writing of the time, and modern readers still recognise the tourist who photographs everything and looks at nothing."
+    ],
+    "questions": [
+      {
+        "promptTr": "Twain hangi geziye katılmış?",
+        "options": [
+          "Bir askerî göreve",
+          "Avrupa ve Orta Doğu'ya ilk organize turistik gemi yolculuklarından birine",
+          "Bir iş seyahatine"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Twain ve arkadaşları rehberlere karşı hangi stratejiyi kullanmış?",
+        "options": [
+          "Çok soru sormak",
+          "Hiç tepki göstermemek",
+          "Rehbersiz gezmek"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Columbus'un mektubu karşısında ne demişler?",
+        "options": [
+          "Çok etkilendiklerini",
+          "El yazısının oldukça kötü olduğunu",
+          "Sahte olduğunu"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Şakaların ardındaki ciddi mesaj ne?",
+        "options": [
+          "Rehberler gereksizdir",
+          "Gezginler çoğu zaman bir şeye, öyle söylendiği için hayran olur",
+          "İtalya pahalıdır"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]

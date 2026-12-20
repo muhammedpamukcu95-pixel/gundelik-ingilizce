@@ -1,0 +1,351 @@
+# Kültür ve sohbet — ifadeler
+@ binge-watch | slang | binge-watch | (diziyi) art arda izlemek | Birçok bölümü bir oturuşta izlemek. | We binge-watched the whole season in two days. = Bütün sezonu iki günde art arda izledik.
+@ no-spoilers | slang | No spoilers! | Sürpriz bozma yok! | Bir filmin/dizinin sonunu anlatmamasını istemek. | I haven't seen the final yet, so no spoilers! = Finali henüz izlemedim, o yüzden sürpriz bozma!
+@ hooked | slang | hooked (on) | (bir şeye) kafayı takmış / bağımlı | Bir diziye, oyuna ya da hobiye bağlanmak. | I watched one episode and now I'm hooked. = Bir bölüm izledim ve şimdi bağımlı oldum.
+@ overrated | pattern | overrated | abartılmış / olduğundan fazla övülen | Hak ettiğinden daha çok beğenildiğini düşündüğün şey. | Honestly, I think that restaurant is overrated. = Açıkçası bence o restoran abartılıyor.
+@ underrated | pattern | underrated | hakkı verilmemiş / değeri bilinmeyen | Hak ettiği kadar tanınmayan ya da övülmeyen şey. | This is the most underrated film of the year. = Bu yılın değeri en az bilinen filmi bu.
+@ not-my-cup-of-tea | idiom | not my cup of tea | benim tarzım değil | Bir şeyi sevmediğini kibarca söylemek. | Opera is great, but it's not my cup of tea. = Opera güzel ama benim tarzım değil.
+@ steal-the-show | idiom | steal the show | şovu çalmak / herkesi gölgede bırakmak | Bir etkinlikte en çok dikkat çeken kişi olmak. | The little dog totally stole the show. = Küçük köpek tamamen şovu çaldı.
+@ foodie | slang | a foodie | yemek meraklısı | Yemeği seven ve yeni tatlar keşfetmekten hoşlanan kişi. | As a foodie, I always eat where the locals eat. = Bir yemek meraklısı olarak hep yerlilerin yediği yerde yerim.
+@ acquired-taste | idiom | an acquired taste | zamanla sevilen tat | İlk denemede sevilmeyen ama alıştıkça sevilen şey. | Coffee was an acquired taste for me. = Kahve benim için zamanla sevdiğim bir tattı.
+@ mouth-watering | pattern | mouth-watering | ağız sulandıran | Çok iştah açıcı yemekler için. | The smell from the bakery was mouth-watering. = Fırından gelen koku ağız sulandırıcıydı.
+@ once-in-a-lifetime | idiom | once-in-a-lifetime | hayatta bir kez yaşanacak | Tekrar yaşanması çok zor, çok özel deneyim. | Seeing the northern lights was a once-in-a-lifetime experience. = Kuzey ışıklarını görmek hayatta bir kez yaşanacak bir deneyimdi.
+@ culture-shock | pattern | culture shock | kültür şoku | Çok farklı bir kültüre girince yaşanan şaşkınlık ve zorlanma. | The biggest culture shock for me was the food. = Benim için en büyük kültür şoku yemekti.
+@ hidden-gem | idiom | a hidden gem | saklı cennet / keşfedilmemiş hazine | Az bilinen ama çok güzel yer ya da şey. | This little café is a hidden gem. = Bu küçük kafe keşfedilmemiş bir hazine.
+@ root-for | phrasal | root for | (birini) tutmak, desteklemek | Bir takımın ya da kişinin kazanmasını istemek. | Which team are you rooting for? = Hangi takımı tutuyorsun?
+@ nail-biter | idiom | a nail-biter | nefes kesen (maç/film) | Sonuna kadar heyecanlı ve belirsiz olan şey. | The final was a real nail-biter. = Final gerçekten nefes kesiciydi.
+@ edge-of-my-seat | idiom | on the edge of (my) seat | heyecandan yerimde duramamak | Bir filmin ya da maçın çok heyecanlı olduğunu söylemek. | The whole film kept me on the edge of my seat. = Bütün film boyunca heyecandan yerimde duramadım.
+@ sold-out | pattern | sold out | biletleri tükenmiş | Hiç bilet kalmadığında. | The show sold out in ten minutes. = Gösterinin biletleri on dakikada tükendi.
+@ worth-the-hype | idiom | worth the hype | konuşulduğu kadar var / abartıyı hak ediyor | Çok övülen bir şeyin gerçekten iyi olup olmadığını söylemek. | Was the new phone worth the hype? = Yeni telefon konuşulduğu kadar var mıydı?
+@ icing-on-the-cake | idiom | the icing on the cake | tadı tuzu / üstüne bir de | Zaten iyi olan bir şeyi daha da iyi yapan ek. | We won, and the free pizza was the icing on the cake. = Kazandık, bir de üstüne bedava pizza tadı tuzu oldu.
+@ get-the-hang-of | idiom | get the hang of (something) | (bir şeyin) alışmak / elini alıştırmak | Bir şeyi yapmayı yavaş yavaş öğrenmek. | Driving is hard at first, but you'll get the hang of it. = Araba kullanmak ilk başta zor ama elin alışır.
+@ right-up-my-alley | idiom | right up (my) alley | tam bana göre | Birinin ilgisine ve yeteneğine çok uygun şey. | A cooking class? That's right up my alley. = Yemek kursu mu? Tam bana göre.
+@ go-viral | slang | go viral | viral olmak, internette çok yayılmak | Bir paylaşımın kısa sürede milyonlara ulaşması. | Her video went viral overnight. = Videosu bir gecede viral oldu.
+@ jump-on-the-bandwagon | idiom | jump on the bandwagon | moda olana uymak / rüzgâra kapılmak | Popüler olduğu için bir şeyi yapmak ya da desteklemek. | Everyone's jumping on the bandwagon and buying electric scooters. = Herkes rüzgâra kapılıp elektrikli scooter alıyor.
+@ pinch-of-salt | idiom | take (something) with a pinch of salt | (bir şeye) ihtiyatla yaklaşmak | Bir bilgiye tamamen inanmamak. ABD'de "with a grain of salt". | Take online reviews with a pinch of salt. = İnternetteki yorumlara ihtiyatla yaklaş.
+@ ring-a-bell | idiom | ring a bell | tanıdık gelmek | Bir isim ya da şeyin hafızanda bir şey çağrıştırması. | Her name rings a bell, but I can't remember from where. = Adı tanıdık geliyor ama nereden hatırlayamıyorum.
+@ tip-of-my-tongue | idiom | on the tip of (my) tongue | dilimin ucunda | Bir kelimeyi tam hatırlayacakken hatırlayamamak. | His name is on the tip of my tongue. = Adı dilimin ucunda.
+@ far-cry-from | idiom | a far cry from | …'den çok farklı | İki şey arasındaki büyük farkı vurgulamak. | This tiny flat is a far cry from our old house. = Bu minik daire eski evimizden çok farklı.
+@ bucket-list | idiom | a bucket list | ölmeden önce yapılacaklar listesi | Hayatta mutlaka yapmak istediğin şeyler. | Skydiving is at the top of my bucket list. = Paraşütle atlamak yapılacaklar listemin en başında.
+@ word-of-mouth | idiom | word of mouth | kulaktan kulağa / ağızdan ağıza | Reklamla değil, insanların birbirine anlatmasıyla yayılmak. | The restaurant became famous through word of mouth. = Restoran kulaktan kulağa ünlü oldu.
+@ real-deal | idiom | the real deal | gerçeğinin ta kendisi / hakiki | Bir şeyin sahte değil, gerçek ve kaliteli olduğunu söylemek. | This pizza is the real deal, just like in Naples. = Bu pizza hakiki, tıpkı Napoli'deki gibi.
+@ small-talk | pattern | small talk | havadan sudan sohbet | Tanımadığın biriyle hava, iş gibi hafif konularda sohbet. | I'm not very good at small talk. = Havadan sudan sohbette pek iyi değilim.
+@ keep-up-with | phrasal | keep up with | (bir şeyi) takip etmek, ayak uydurmak | Haberleri, diziyi ya da hızlı birini takip edebilmek. | I can't keep up with all the new shows. = Bütün yeni dizileri takip edemiyorum.
+@ couch-potato | idiom | a couch potato | koltuk patatesi / hep oturup TV izleyen kişi | Hareketsiz, sürekli televizyon başında olan kişi. | In winter, I turn into a total couch potato. = Kışın tam bir koltuk patatesine dönüşüyorum.
+
+== culture-01 | B1 | Dizi önerisi | Arkadaşın Mert | Sen
+A: Are you watching anything good at the moment? = Şu sıralar iyi bir şey izliyor musun?
+B: Yes! A Spanish crime series. I [[binge-watch|binge-watched]] six episodes last night. = Evet! İspanyol bir polisiye dizi. Dün gece altı bölüm art arda izledim.
+A: Six? Didn't you go to sleep? = Altı mı? Uyumadın mı?
+B: Very late. I'm completely [[hooked|hooked]]. = Çok geç. Tamamen bağımlı oldum.
+A: What's it about? = Ne hakkında?
+B: A detective in Madrid tries to find a missing painting, and then... = Madrid'de bir dedektif kayıp bir tabloyu bulmaya çalışıyor ve sonra...
+A: Stop! [[no-spoilers|No spoilers]]! I might watch it. = Dur! Sürpriz bozma yok! Belki izlerim.
+B: Ha, OK. Just watch the first episode. It's slow at the beginning, but then it gets amazing. = Ha, tamam. Sadece ilk bölümü izle. Başı yavaş ama sonra harika oluyor.
+A: Is it in Spanish with subtitles? = İspanyolca altyazılı mı?
+B: Yes, but you forget about the subtitles after ten minutes. = Evet ama on dakika sonra altyazıyı unutuyorsun.
+? Dizi hangi ülkeden? | İtalya | *İspanya | Fransa
+? Dün gece kaç bölüm izlenmiş? | İki | *Altı | On
+? Mert neden "No spoilers!" diyor? | Diziyi sevmiyor | *Kendisi de izleyebilir | Zaten izledi
+
+== culture-02 | B1 | Film hakkında | İş arkadaşın Lisa | Sen
+A: Did you see the film everyone's talking about? = Herkesin konuştuğu filmi izledin mi?
+B: I did, on Saturday. Honestly, I think it's a bit [[overrated|overrated]]. = İzledim, cumartesi. Açıkçası bence biraz abartılıyor.
+A: Really? I loved it! = Gerçekten mi? Ben bayıldım!
+B: The story was too long. And romantic comedies are [[not-my-cup-of-tea|not my cup of tea]]. = Hikâye çok uzundu. Romantik komediler de benim tarzım değil.
+A: But what about the grandmother? She was hilarious. = Peki ya büyükanne? Çok komikti.
+B: Oh, I agree. She completely [[steal-the-show|stole the show]]. = Ah, katılıyorum. Şovu tamamen o çaldı.
+A: See? You liked something! = Gördün mü? Bir şeyi sevmişsin!
+B: Ha, OK, the grandmother and the music were great. = Ha, tamam, büyükanne ve müzik harikaydı.
+A: Next time you choose the film, then. = O zaman bir dahaki sefere filmi sen seç.
+B: Deal. Something with a car chase. = Anlaştık. Araba kovalamacası olan bir şey.
+? Sen film hakkında genel olarak ne düşünüyorsun? | Mükemmel | *Biraz abartılıyor | Hiç izlemedin
+? Filmde kim şovu çalmış? | Başrol oyuncusu | *Büyükanne | Köpek
+? Sen ne tür film seviyorsun? | Romantik komedi | *Araba kovalamacası olan | Belgesel
+
+== culture-03 | B1 | Yemek maceraları | Arkadaşın Nora | Sen
+A: You're such a [[foodie|foodie]]. Where should we eat on Saturday? = Sen tam bir yemek meraklısısın. Cumartesi nerede yiyelim?
+B: There's a new Korean place near the station. The photos look [[mouth-watering|mouth-watering]]. = İstasyonun yakınında yeni bir Kore restoranı var. Fotoğraflar ağız sulandırıyor.
+A: I've never tried Korean food. Is it spicy? = Hiç Kore yemeği denemedim. Acı mı?
+B: Some dishes are, but you can choose mild ones. Have you tried kimchi? = Bazı yemekler acı ama hafif olanları seçebilirsin. Kimçi denedin mi?
+A: What's that? = O ne?
+B: Fermented cabbage. It's a bit of an [[acquired-taste|acquired taste]]. = Fermente lahana. Biraz zamanla sevilen bir tat.
+A: Fermented? That sounds brave. = Fermente mi? Kulağa cesaret isteyen bir şey gibi geliyor.
+B: Ha, just try a little. If you don't like it, I'll eat yours. = Ha, sadece biraz dene. Sevmezsen seninkini ben yerim.
+A: Deal. What time? = Anlaştık. Saat kaçta?
+B: Let's say seven. I'll book a table. = Yedi diyelim. Masa ayırtırım.
+? Hangi mutfaktan bir restorana gidiyorlar? | Japon | *Kore | Tayland
+? Kimçi nedir? | Pirinç tatlısı | *Fermente lahana | Acı sos
+? Nora sevmezse ne olacak? | Başka yemek sipariş edecek | *Sen onunkini yiyeceksin | Restorandan çıkacaklar
+
+== culture-04 | B2 | Seyahat anısı | Yeni tanıştığın Ben | Sen
+A: So, have you travelled much? = Peki, çok seyahat ettin mi?
+B: A bit. The best trip was Japan last spring. It was a [[once-in-a-lifetime|once-in-a-lifetime]] experience. = Biraz. En iyisi geçen bahar Japonya'ydı. Hayatta bir kez yaşanacak bir deneyimdi.
+A: Wow. Was it a big [[culture-shock|culture shock]]? = Vay. Büyük bir kültür şoku oldu mu?
+B: Totally. Everything is so quiet and organised. Nobody talks on the train. = Kesinlikle. Her şey çok sessiz ve düzenli. Trende kimse konuşmuyor.
+A: I've heard that. And the food? = Bunu duymuştum. Peki yemekler?
+B: Incredible. But my favourite place wasn't Tokyo. It was a tiny mountain village. = İnanılmaz. Ama en sevdiğim yer Tokyo değildi. Küçücük bir dağ köyüydü.
+A: How did you find it? = Onu nasıl buldun?
+B: A local recommended it. It's a real [[hidden-gem|hidden gem]], no tourists, just hot springs and forests. = Bir yerli önerdi. Gerçek bir saklı cennet, turist yok, sadece kaplıcalar ve ormanlar.
+A: That sounds like the kind of place I'd love. = Tam seveceğim türden bir yer gibi görünüyor.
+B: I'll send you the name. Just don't tell too many people! = Sana adını gönderirim. Sadece çok kişiye söyleme!
+? En iyi gezi nereye yapılmış? | Kore | *Japonya | Tayland
+? Kültür şoku olarak ne anlatılıyor? | Yemekler | *Her şeyin çok sessiz ve düzenli olması | Fiyatlar
+? En sevilen yer neresi? | Tokyo | *Küçük bir dağ köyü | Bir sahil kasabası
+
+== culture-05 | B2 | Maç gecesi | Arkadaşın Kerem | Sen
+A: Are you watching the final tonight? = Bu akşam finali izliyor musun?
+B: Of course! I've been waiting all week. Which team are you [[root-for|rooting for]]? = Elbette! Bütün hafta bekledim. Sen hangi takımı tutuyorsun?
+A: The underdogs, obviously. Nobody thinks they can win. = Elbette favori olmayanları. Kimse kazanabileceklerini düşünmüyor.
+B: That's what makes it exciting. = İşi heyecanlı yapan da bu.
+A: Last year's final was a real [[nail-biter|nail-biter]]. It went to penalties. = Geçen yılın finali gerçekten nefes kesiciydi. Penaltılara kalmıştı.
+B: I remember! I was [[edge-of-my-seat|on the edge of my seat]] for the last thirty minutes. = Hatırlıyorum! Son otuz dakika heyecandan yerimde duramamıştım.
+A: Do you want to watch it at my place? I'll order pizza. = Bende izlemek ister misin? Pizza söylerim.
+B: Perfect. I'll bring drinks. What time does it start? = Harika. İçecekleri ben getiririm. Saat kaçta başlıyor?
+A: Nine. Come at half eight so we don't miss the start. = Dokuzda. Başlangıcı kaçırmayalım diye sekiz buçukta gel.
+B: See you then. And if your team loses, no crying! = Görüşürüz. Takımın kaybederse ağlamak yok!
+? Kerem hangi takımı tutuyor? | Favori takımı | *Kimsenin kazanmasını beklemediği takımı | Hiçbirini
+? Geçen yılın finali nasıl bitmişti? | Uzatmalarda | *Penaltılarda | Normal sürede
+? Maç saat kaçta başlıyor? | Sekiz buçukta | *Dokuzda | Onda
+
+== culture-06 | B2 | Konser sonrası | Arkadaşın Defne | Sen
+A: How was the concert? I can't believe you got tickets. It [[sold-out|sold out]] in five minutes! = Konser nasıldı? Bilet bulduğuna inanamıyorum. Biletler beş dakikada tükenmişti!
+B: I was so lucky. And it was amazing. = Çok şanslıydım. Ve harikaydı.
+A: Was it really [[worth-the-hype|worth the hype]]? Everyone's been talking about it for months. = Gerçekten konuşulduğu kadar var mıydı? Herkes aylardır bundan bahsediyor.
+B: Absolutely. Her voice is even better live. = Kesinlikle. Sesi canlıda daha da iyi.
+A: What was the best part? = En güzel kısmı neydi?
+B: She sang our song, the one from our road trip. I nearly cried. = Bizim şarkımızı söyledi, yolculuğumuzdakini. Neredeyse ağlıyordum.
+A: No way! I'm so jealous. = Hadi ya! Çok kıskandım.
+B: And [[icing-on-the-cake|the icing on the cake]]: she came out and signed autographs after the show. = Bir de üstüne tadı tuzu: gösteriden sonra çıkıp imza dağıttı.
+A: Did you get one? = Sen alabildin mi?
+B: I did. I got one for you too. = Aldım. Sana da bir tane aldım.
+A: You're the best friend ever! = Sen dünyanın en iyi arkadaşısın!
+? Biletler ne kadar sürede tükenmiş? | Bir saatte | *Beş dakikada | Bir günde
+? Konserin en güzel anı ne olmuş? | Havai fişekler | *Sizin yolculuk şarkınızın söylenmesi | Sahne tasarımı
+? "Tadı tuzu" olan şey ne? | Ücretsiz içecek | *Şarkıcının konserden sonra imza dağıtması | Ön sıra
+
+== culture-07 | B2 | Yeni hobi | İş arkadaşın Sophie | Sen
+A: I've started a pottery class on Thursday evenings. = Perşembe akşamları bir seramik kursuna başladım.
+B: Pottery? That sounds fun. Is it difficult? = Seramik mi? Eğlenceli görünüyor. Zor mu?
+A: Very, at the beginning. My first bowl looked like a pancake. = İlk başta çok. İlk kâsem krep gibi görünüyordu.
+B: Ha! But you're enjoying it? = Ha! Ama keyif alıyor musun?
+A: I love it. After three weeks, I'm starting to [[get-the-hang-of|get the hang of it]]. = Bayılıyorum. Üç hafta sonra elim alışmaya başladı.
+B: I've always wanted to try something creative, but it's so far out of my [[comfort-zone|comfort zone]]. = Hep yaratıcı bir şey denemek istemişimdir ama konfor alanımın çok dışında.
+A: You'd be great at it. You're so patient. It's [[right-up-my-alley|right up your alley]]. = Bu işte harika olurdun. Çok sabırlısın. Tam sana göre.
+B: Really? Maybe I could come once, just to see. = Gerçekten mi? Belki bir kez sadece görmek için gelebilirim.
+A: There's a free trial class next week. I'll sign you up. = Gelecek hafta ücretsiz bir deneme dersi var. Seni kaydederim.
+B: OK, but if my bowl looks like a pancake, you can't laugh. = Tamam, ama kâsem krep gibi olursa gülemezsin.
+? Sophie hangi kursa başlamış? | Resim | *Seramik | Yemek
+? Sophie'nin ilk kâsesi neye benziyormuş? | Bir bardağa | *Bir krepe | Bir vazoya
+? Sophie ne öneriyor? | Kursa yazılıp ücret ödemeni | *Ücretsiz deneme dersine katılmanı | İnternetten izlemeni
+
+== culture-08 | C1 | Viral haber | Ev arkadaşın Leo | Sen
+A: Have you seen this video? A cat that plays the piano. It's [[go-viral|gone viral]], fifty million views. = Bu videoyu gördün mü? Piyano çalan bir kedi. Viral oldu, elli milyon izlenme.
+B: Ha, I saw it. But apparently, it's fake. Someone added the music afterwards. = Ha, gördüm. Ama görünüşe göre sahte. Biri müziği sonradan eklemiş.
+A: No way! It looked so real. = Hadi ya! Çok gerçek görünüyordu.
+B: That's the thing these days. You have to [[pinch-of-salt|take everything with a pinch of salt]]. = Günümüzde işler böyle. Her şeye ihtiyatla yaklaşmak zorundasın.
+A: True. Half my friends shared it without checking. = Doğru. Arkadaşlarımın yarısı kontrol etmeden paylaştı.
+B: Everyone [[jump-on-the-bandwagon|jumps on the bandwagon]] because it's funny, and nobody asks if it's true. = Herkes komik olduğu için rüzgâra kapılıyor ve kimse doğru olup olmadığını sormuyor.
+A: Does it matter, though? It's just a cat video. = Ama önemli mi? Sadece bir kedi videosu.
+B: For a cat video, no. But the same thing happens with news about health or politics. = Kedi videosu için hayır. Ama aynı şey sağlık ya da siyaset haberlerinde de oluyor.
+A: Fair point. So what do you do before you share something? = Haklısın. Peki sen bir şeyi paylaşmadan önce ne yapıyorsun?
+B: I check if a reliable source reports it too. It takes thirty seconds. = Güvenilir bir kaynağın da haber yapıp yapmadığına bakıyorum. Otuz saniye sürüyor.
+A: Thirty seconds I usually don't have time for, apparently. = Görünüşe göre genelde ayıracak vaktim olmayan otuz saniye.
+? Videoda ne var? | Dans eden köpek | *Piyano çalan kedi | Konuşan papağan
+? Videoyla ilgili gerçek ne? | Tamamen gerçek | *Müzik sonradan eklenmiş, sahte | Reklam filmi
+? Sen paylaşmadan önce ne yapıyorsun? | Arkadaşlarına soruyorsun | *Güvenilir bir kaynağın da haber yapıp yapmadığına bakıyorsun | Yorumları okuyorsun
+
+== culture-09 | C1 | Kitap kulübü | Kitap kulübünden Helen | Sen
+A: Did you finish this month's book? = Bu ayın kitabını bitirdin mi?
+B: I did, last night. The author's name [[ring-a-bell|rang a bell]], and then I realised I'd read her first novel at university. = Bitirdim, dün gece. Yazarın adı tanıdık gelmişti, sonra ilk romanını üniversitede okuduğumu fark ettim.
+A: Oh, which one? = Ah, hangisi?
+B: It's on [[tip-of-my-tongue|the tip of my tongue]]... something about a lighthouse. = Dilimin ucunda... bir deniz feneriyle ilgili bir şeydi.
+A: Never mind. What did you think of this one? = Boş ver. Bu kitap hakkında ne düşündün?
+B: It's [[far-cry-from|a far cry from]] her early work. Much darker, and the ending is completely open. = İlk eserlerinden çok farklı. Çok daha karanlık ve sonu tamamen açık.
+A: I found the ending frustrating. I wanted to know what happened to the sister. = Ben sonunu sinir bozucu buldum. Kız kardeşe ne olduğunu bilmek istedim.
+B: I think that's the point. She wants us to decide. = Bence asıl mesele bu. Karar vermemizi istiyor.
+A: Maybe. The chapter about memory gave me a lot of [[food-for-thought|food for thought]], though. = Belki. Ama hafızayla ilgili bölüm bana üzerinde düşünecek çok şey verdi.
+B: Same. I underlined half of it. Let's start the discussion with that chapter. = Bende de öyle. Yarısının altını çizdim. Tartışmaya o bölümle başlayalım.
+? Yazarın adı sana neden tanıdık gelmiş? | Haberlerde görmüştün | *İlk romanını üniversitede okumuştun | Helen söylemişti
+? Bu kitap yazarın ilk eserlerinden nasıl farklı? | Daha komik | *Çok daha karanlık ve sonu açık | Daha kısa
+? Helen sonu neden sinir bozucu bulmuş? | Çok uzun | *Kız kardeşe ne olduğunu öğrenemedi | Mutlu bitiyordu
+
+== culture-10 | C1 | Ölmeden önce yapılacaklar | Arkadaşın Can | Sen
+A: What's at the top of your [[bucket-list|bucket list]]? = Ölmeden önce yapılacaklar listenin en başında ne var?
+B: Seeing the northern lights. You? = Kuzey ışıklarını görmek. Ya sen?
+A: Eating real pizza in Naples. Not the frozen stuff, [[real-deal|the real deal]]. = Napoli'de gerçek pizza yemek. Dondurulmuş olanı değil, hakikisini.
+B: Ha, that's a cheaper dream than mine. = Ha, bu benimkinden daha ucuz bir hayal.
+A: True. Where would you go for the northern lights? = Doğru. Kuzey ışıkları için nereye giderdin?
+B: Norway, probably. I found a small guesthouse up north. No website, no ads. = Muhtemelen Norveç. Kuzeyde küçük bir misafirhane buldum. Web sitesi yok, reklam yok.
+A: Then how did you hear about it? = O zaman nereden duydun?
+B: [[word-of-mouth|Word of mouth]]. A colleague went last winter and said it was magical. = Kulaktan kulağa. Bir iş arkadaşım geçen kış gitmiş, büyülü olduğunu söyledi.
+A: Those places are always the best. So why haven't you gone yet? = Öyle yerler her zaman en iyisidir. Peki neden hâlâ gitmedin?
+B: The usual reasons: money, time, and always thinking "next year". = Her zamanki sebepler: para, zaman ve hep "seneye" diye düşünmek.
+A: Let's make a deal. You book Norway, I book Naples, both before the summer. = Anlaşalım. Sen Norveç'i ayırt, ben Napoli'yi, ikisi de yazdan önce.
+B: Deal. No more "next year". = Anlaştık. Artık "seneye" yok.
+? Senin listenin başında ne var? | Napoli'de pizza | *Kuzey ışıklarını görmek | Dalış yapmak
+? Misafirhaneyi nasıl duymuşsun? | Reklamdan | *Kulaktan kulağa, bir iş arkadaşından | İnternetten
+? Sonunda ne kararlaştırıyorlar? | Birlikte Norveç'e gitmek | *Yazdan önce ikisinin de yolculuğunu ayırtmak | Seneye gitmek
+
+== culture-11 | C1 | Akşam yemeğinde yabancıyla sohbet | Yanındaki misafir Martin | Sen
+A: I'm terrible at [[small-talk|small talk]], so I'll just ask: what do you do in your free time? = Havadan sudan sohbette berbatımdır, o yüzden direkt soracağım: boş zamanlarında ne yaparsın?
+B: Ha, that's a great start. I read a lot, and I try to [[keep-up-with|keep up with]] new films. What about you? = Ha, harika bir başlangıç. Çok okurum ve yeni filmleri takip etmeye çalışırım. Ya sen?
+A: Honestly? In winter I'm a total [[couch-potato|couch potato]]. Documentaries, mostly. = Dürüst olmak gerekirse? Kışın tam bir koltuk patatesiyim. Çoğunlukla belgeseller.
+B: Anything you'd recommend? = Önerebileceğin bir şey var mı?
+A: There's one about the deep ocean. It's so [[underrated|underrated]]. Hardly anyone has heard of it. = Derin okyanusla ilgili bir tane var. Değeri hiç bilinmiyor. Neredeyse kimse duymamış.
+B: I love that kind of thing. What's it called? = O tür şeylere bayılırım. Adı ne?
+A: It's on the tip of my tongue... I'll find it and send it to you. = Dilimin ucunda... Bulup sana gönderirim.
+B: Great. You see, you're not bad at small talk at all. = Harika. Gördün mü, havadan sudan sohbette hiç de fena değilsin.
+A: Only when the other person makes it easy. = Sadece karşımdaki kolaylaştırınca.
+B: Then we [[hit-it-off|hit it off]]. That's a good sign. = O zaman kaynaştık. Bu iyi bir işaret.
+? Martin kendini nasıl tanımlıyor? | Sohbette çok iyi | *Havadan sudan sohbette berbat | Utangaç değil
+? Sen boş zamanında ne yapıyorsun? | Spor | *Okuma ve yeni filmleri takip etme | Seyahat
+? Martin hangi belgeseli öneriyor? | Uzayla ilgili | *Derin okyanusla ilgili | Tarihle ilgili
+
+=P culture-p1 | B2 | Dizi bağımlılığı | Sunucu Rosa | Sunucu Dan
+A: Hi everyone, welcome to Culture Chat. I'm Rosa. = Herkese merhaba, Culture Chat'e hoş geldiniz. Ben Rosa.
+B: And I'm Dan. Rosa, I have to confess something. I stayed up until three last night. = Ben de Dan. Rosa, bir şey itiraf etmeliyim. Dün gece saat üçe kadar oturdum.
+A: Let me guess. A series? = Tahmin edeyim. Bir dizi mi?
+B: Yes. I [[binge-watch|binge-watched]] the whole second season. = Evet. Bütün ikinci sezonu art arda izledim.
+A: So that's today's topic: why are we so [[hooked|hooked]] on series? = O zaman bugünün konusu bu: neden dizilere bu kadar bağımlıyız?
+B: I think it's the cliffhangers. Every episode ends at the most exciting moment. = Bence merak uyandıran sonlar yüzünden. Her bölüm en heyecanlı anda bitiyor.
+A: Exactly. And streaming apps start the next episode automatically in five seconds. = Aynen. Bir de yayın uygulamaları sonraki bölümü beş saniyede otomatik başlatıyor.
+B: Five seconds! That's not enough time to make a good decision. = Beş saniye! İyi bir karar vermek için yeterli zaman değil.
+A: It's designed that way. Our brains get a small reward every time something exciting happens. = Bu şekilde tasarlanmış. Beynimiz heyecanlı bir şey olduğu her seferde küçük bir ödül alıyor.
+B: So is binge-watching bad for us? = Peki art arda izlemek bizim için kötü mü?
+A: Not necessarily. It's a nice way to relax. The problem is when it replaces sleep, exercise or people. = Şart değil. Rahatlamanın güzel bir yolu. Sorun uykunun, sporun ya da insanların yerini aldığında başlıyor.
+B: So I shouldn't become a [[couch-potato|couch potato]]. = Yani koltuk patatesine dönüşmemeliyim.
+A: Ha, maybe not every night. = Ha, belki her gece değil.
+B: And there's another problem: [[no-spoilers|spoilers]]. If you don't watch fast, someone ruins the ending. = Bir sorun daha var: sürpriz bozanlar. Hızlı izlemezsen biri sonunu mahvediyor.
+A: That's why people feel they have to [[keep-up-with|keep up with]] everything. = Bu yüzden insanlar her şeyi takip etmek zorundaymış gibi hissediyor.
+B: Exactly. At work, everyone talks about the latest show on Monday morning. = Aynen. İş yerinde herkes pazartesi sabahı son diziyi konuşuyor.
+A: Here's my tip: decide how many episodes before you start, not after. = Benim tavsiyem şu: kaç bölüm izleyeceğine başlamadan önce karar ver, sonra değil.
+B: And turn off autoplay in the settings. = Bir de ayarlardan otomatik oynatmayı kapat.
+A: Yes! That one small change really helps. = Evet! O küçük değişiklik gerçekten işe yarıyor.
+B: Another idea: watch with a friend. You can't binge as much when someone has to go home. = Bir fikir daha: bir arkadaşla izle. Biri eve gitmek zorunda olunca o kadar çok izleyemezsin.
+A: And it's more fun to talk about it together. = Hem birlikte konuşmak daha eğlenceli.
+A: Some people even rewatch their favourite series again and again. = Bazı insanlar en sevdikleri diziyi tekrar tekrar izliyor bile.
+B: Guilty. I've seen my comfort show at least five times. It's like visiting old friends. = Suçluyum. Rahatlatıcı dizimi en az beş kez izledim. Eski arkadaşları ziyaret etmek gibi.
+B: Good point. Also, series are great for learning English. = İyi nokta. Ayrıca diziler İngilizce öğrenmek için harika.
+A: Definitely. Try English subtitles instead of Turkish ones. = Kesinlikle. Türkçe yerine İngilizce altyazı deneyin.
+B: Hard at first, but you learn so many real expressions. = İlk başta zor ama çok fazla gerçek ifade öğreniyorsunuz.
+A: Like the ones in this app! = Bu uygulamadakiler gibi!
+B: Ha, exactly. Thanks for listening, everyone. = Ha, aynen. Dinlediğiniz için herkese teşekkürler.
+A: And go to bed on time tonight! = Ve bu gece zamanında yatın!
+B: I'll try. No promises. = Deneyeceğim. Söz vermiyorum.
+? Dan dün gece ne yapmış? | Erkenden yatmış | *Bütün ikinci sezonu art arda izlemiş | Sinemaya gitmiş
+? Uygulamalar bir sonraki bölümü ne kadar sürede başlatıyor? | Bir dakikada | *Beş saniyede | Hiç başlatmıyor
+? Rosa'ya göre art arda izlemek ne zaman sorun olur? | Hep sorundur | *Uyku, spor ya da insanların yerini aldığında | Hafta sonları
+? Rosa'nın tavsiyesi ne? | Hiç dizi izlememek | *Kaç bölüm izleneceğine önceden karar vermek | Daha hızlı izlemek
+? İngilizce öğrenmek için ne öneriliyor? | Altyazısız izlemek | *Türkçe yerine İngilizce altyazı kullanmak | Dublaj izlemek
+
+=P culture-p2 | C1 | Kültür şoku | Sunucu Rosa | Sunucu Dan
+A: Welcome back to Culture Chat. Dan, you lived in Japan for two years, right? = Culture Chat'e tekrar hoş geldiniz. Dan, Japonya'da iki yıl yaşadın, değil mi?
+B: I did. And the [[culture-shock|culture shock]] was much bigger than I expected. = Evet. Ve kültür şoku beklediğimden çok daha büyüktü.
+A: Tell us about the first few weeks. = Bize ilk birkaç haftayı anlat.
+B: At first, everything was exciting. The food, the trains, the lights. That's called the honeymoon phase. = İlk başta her şey heyecan vericiydi. Yemekler, trenler, ışıklar. Buna balayı evresi deniyor.
+A: And then? = Sonra?
+B: Then the small things started to bother me. I couldn't read anything. I didn't understand the rules. = Sonra küçük şeyler beni rahatsız etmeye başladı. Hiçbir şey okuyamıyordum. Kuralları anlamıyordum.
+A: Like what? = Mesela?
+B: Like taking off your shoes in certain restaurants, or how to sort the rubbish. There are about six categories. = Bazı restoranlarda ayakkabı çıkarmak ya da çöpün nasıl ayrılacağı gibi. Yaklaşık altı kategori var.
+A: Six! That's [[far-cry-from|a far cry from]] my flat, where we have one bin. = Altı! Tek çöp kutumuzun olduğu evimden çok farklı.
+B: Exactly. I felt so far out of my [[comfort-zone|comfort zone]]. Even buying a train ticket was stressful. = Aynen. Konfor alanımın çok dışında hissettim. Tren bileti almak bile stresliydi.
+A: How long did that phase last? = O evre ne kadar sürdü?
+B: About three months. Then, slowly, I started to [[get-the-hang-of|get the hang of]] daily life. = Yaklaşık üç ay. Sonra yavaş yavaş günlük hayata alışmaya başladım.
+A: What helped the most? = En çok ne yardımcı oldu?
+B: Learning the language, even a little. People were so happy when I tried. = Dili biraz bile olsa öğrenmek. Denediğimde insanlar çok mutlu oluyordu.
+A: And making local friends? = Peki yerel arkadaşlar edinmek?
+B: That was harder. [[small-talk|Small talk]] works very differently there. People are more reserved at first. = O daha zordu. Orada havadan sudan sohbet çok farklı işliyor. İnsanlar başta daha mesafeli.
+A: But once they trust you? = Ama sana güvendikleri anda?
+B: They're incredibly loyal. One colleague drove three hours to help me move flats. = İnanılmaz derecede sadıklar. Bir iş arkadaşım ev taşımama yardım etmek için üç saat araba sürdü.
+A: That's beautiful. And when you came home? = Çok güzel. Peki eve döndüğünde?
+B: Ha, that's the surprise. Reverse culture shock. Everything at home felt loud and messy. = Ha, sürpriz de bu. Ters kültür şoku. Evdeki her şey gürültülü ve dağınık geldi.
+A: I've heard that's often harder, because nobody expects it. = Bunun genelde daha zor olduğunu duydum, çünkü kimse beklemiyor.
+B: Exactly. Your friends think you're just back from a holiday, but you've changed. = Aynen. Arkadaşların tatilden döndüğünü sanıyor ama sen değişmişsin.
+A: Did you ever think about giving up and coming home early? = Hiç pes edip erken dönmeyi düşündün mü?
+B: Once, in the third month. Then a neighbour invited me to dinner, and everything felt different. = Bir kez, üçüncü ayda. Sonra bir komşum beni yemeğe davet etti ve her şey farklı hissettirdi.
+A: Any advice for listeners who are moving abroad? = Yurt dışına taşınan dinleyiciler için tavsiyen var mı?
+B: Be patient with yourself. Feeling lost is normal. It doesn't mean you made a mistake. = Kendine karşı sabırlı ol. Kaybolmuş hissetmek normal. Hata yaptığın anlamına gelmiyor.
+A: And keep a diary. You'll laugh at it later. = Bir de günlük tut. Sonra okuyup güleceksin.
+B: I still laugh at mine. Especially the rubbish chapter. = Ben hâlâ benimkine gülüyorum. Özellikle çöp bölümüne.
+A: Ha! Thanks for sharing, Dan. = Ha! Paylaştığın için teşekkürler Dan.
+B: My pleasure. See you next week, everyone. = Benim için zevkti. Gelecek hafta görüşürüz herkese.
+? İlk heyecanlı döneme ne deniyor? | Uyum evresi | *Balayı evresi | Şok evresi
+? Japonya'da çöp kaç kategoriye ayrılıyormuş? | İki | *Yaklaşık altı | On
+? Dan'e en çok ne yardımcı olmuş? | Turist rehberi | *Dili biraz bile olsa öğrenmek | İnternet
+? Ters kültür şoku neden daha zor olabilir? | Daha uzun sürer | *Kimse beklemez | Daha pahalıdır
+? Dan'in yurt dışına taşınanlara tavsiyesi ne? | Hemen geri dönmek | *Kendine karşı sabırlı olmak | Sadece kendi dilinden arkadaş edinmek
+
+=P culture-p3 | B2 | Sokak lezzetleri | Sunucu Rosa | Sunucu Dan
+A: Welcome to Culture Chat. Today we're talking about my favourite subject: street food. = Culture Chat'e hoş geldiniz. Bugün en sevdiğim konudan bahsediyoruz: sokak yemekleri.
+B: As a true [[foodie|foodie]], I'm very excited. = Gerçek bir yemek meraklısı olarak çok heyecanlıyım.
+A: What's the best street food you've ever had? = Şimdiye kadar yediğin en iyi sokak yemeği ne?
+B: Honestly? A fish sandwich in Istanbul, right next to the water. = Dürüst olmak gerekirse? İstanbul'da tam su kenarında bir balık ekmek.
+A: Oh, I know that one. It's [[mouth-watering|mouth-watering]]. = Ah, onu biliyorum. Ağız sulandırıcı.
+B: Fresh fish, onions, a bit of lemon. Simple, but perfect. = Taze balık, soğan, biraz limon. Basit ama mükemmel.
+A: That's the magic of street food. It's cheap, fast, and often better than restaurants. = Sokak yemeğinin büyüsü bu. Ucuz, hızlı ve çoğu zaman restoranlardan daha iyi.
+B: How do you find good places when you travel? = Seyahat ederken iyi yerleri nasıl buluyorsun?
+A: My rule: look for long lines of locals. If only tourists are waiting, walk away. = Kuralım şu: yerlilerin uzun kuyruklarına bak. Sadece turistler bekliyorsa uzaklaş.
+B: Good rule. And avoid places with menus in ten languages. = İyi kural. Bir de on dilde menüsü olan yerlerden kaçın.
+A: Exactly. The best stalls are usually [[hidden-gem|hidden gems]] in small streets. = Aynen. En iyi tezgâhlar genelde küçük sokaklardaki saklı hazinelerdir.
+B: Have you ever tried something really strange? = Hiç gerçekten tuhaf bir şey denedin mi?
+A: In Thailand, I tried fried insects. = Tayland'da kızarmış böcek denedim.
+B: And? = Ve?
+A: Crunchy and salty. Like chips with legs. Definitely an [[acquired-taste|acquired taste]]. = Çıtır ve tuzlu. Bacaklı cips gibi. Kesinlikle zamanla sevilen bir tat.
+B: Ha! I don't think I'll acquire it. = Ha! Ben o tadı sevmeyi öğreneceğimi sanmıyorum.
+A: What about you? Anything strange? = Ya sen? Tuhaf bir şey?
+B: In Scotland, haggis. It sounds terrible when people explain it, but it's actually delicious. = İskoçya'da haggis. İnsanlar anlatınca kulağa berbat geliyor ama aslında çok lezzetli.
+A: Do you have a favourite street food city? = En sevdiğin sokak yemeği şehri var mı?
+B: Bangkok, without a doubt. You can eat something different on every corner, all night long. = Hiç şüphesiz Bangkok. Bütün gece her köşede farklı bir şey yiyebilirsin.
+A: I agree. It's [[worth-the-hype|worth the hype]]. = Katılıyorum. Konuşulduğu kadar var.
+B: And the prices! A full meal for two dollars. = Bir de fiyatlar! İki dolara tam bir öğün.
+A: Is it safe to eat street food, though? People worry about that. = Peki sokak yemeği yemek güvenli mi? İnsanlar bundan endişeleniyor.
+B: Choose busy places, where food is cooked in front of you and doesn't sit around for hours. = Kalabalık yerleri seç; yemeğin önünde piştiği ve saatlerce beklemediği yerleri.
+A: And trust your nose. If it smells wrong, don't eat it. = Bir de burnuna güven. Kokusu yanlışsa yeme.
+B: Good advice. What about street food at home? = İyi tavsiye. Peki memlekette sokak yemeği?
+A: My favourite is a simple simit with tea in the morning. Nothing fancy, just [[real-deal|the real deal]]. = En sevdiğim, sabah çayla sade bir simit. Gösterişli bir şey değil, sadece hakikisi.
+B: Now I'm hungry. Let's end the episode and go eat. = Şimdi acıktım. Bölümü bitirip yemeğe gidelim.
+A: Great idea. Thanks for listening, everyone! = Harika fikir. Dinlediğiniz için herkese teşekkürler!
+B: Enjoy your next street snack! = Bir sonraki sokak atıştırmalığınızın tadını çıkarın!
+? Dan'in yediği en iyi sokak yemeği ne? | Tayland'da pad thai | *İstanbul'da balık ekmek | Napoli'de pizza
+? Rosa iyi yerleri nasıl buluyor? | İnternet yorumlarından | *Yerlilerin uzun kuyruklarına bakarak | Otel görevlisine sorarak
+? Rosa Tayland'da ne denemiş? | Çiğ balık | *Kızarmış böcek | Acı çorba
+? Güvenli sokak yemeği için ne öneriliyor? | Sadece pahalı yerler | *Kalabalık ve yemeğin önünde piştiği yerler | Sadece paketli yiyecekler
+? Rosa'nın memlekette en sevdiği sokak yemeği ne? | Kumpir | *Çayla simit | Döner
+
+=P culture-p4 | C1 | Neden spor izleriz? | Sunucu Rosa | Sunucu Dan
+A: Welcome to Culture Chat. Dan, I've noticed you check football scores during our meetings. = Culture Chat'e hoş geldiniz. Dan, toplantılarımızda futbol skorlarına baktığını fark ettim.
+B: Guilty. So today's question is perfect: why do we care so much about sport? = Suçluyum. O yüzden bugünün sorusu mükemmel: neden spora bu kadar önem veriyoruz?
+A: Exactly. Grown adults crying because strangers kicked a ball. = Aynen. Yetişkin insanlar yabancılar bir topa vurdu diye ağlıyor.
+B: When you put it like that, it sounds ridiculous. = Öyle söyleyince kulağa saçma geliyor.
+A: But it's clearly not ridiculous to millions of people. So what's going on? = Ama milyonlarca insan için açıkça saçma değil. Peki ne oluyor?
+B: For me, it's about belonging. When I [[root-for|root for]] my team, I'm part of something bigger. = Benim için mesele aidiyet. Takımımı tuttuğumda daha büyük bir şeyin parçası oluyorum.
+A: Psychologists say the same. Fans even say "we won", not "they won". = Psikologlar da aynısını söylüyor. Taraftarlar "onlar kazandı" değil, "biz kazandık" diyor bile.
+B: I definitely do that. = Ben kesinlikle öyle diyorum.
+A: And there's the drama. Unlike a film, nobody knows the ending. = Bir de drama var. Bir filmin aksine kimse sonunu bilmiyor.
+B: Right. A good final is a [[nail-biter|nail-biter]] until the last second. = Doğru. İyi bir final son saniyeye kadar nefes keser.
+A: I watched the women's World Cup final last year and I was [[edge-of-my-seat|on the edge of my seat]] for ninety minutes. = Geçen yıl kadınlar Dünya Kupası finalini izledim ve doksan dakika boyunca heyecandan yerimde duramadım.
+B: And it's live. Millions of people feel the same thing at the same moment. = Üstelik canlı. Milyonlarca insan aynı anda aynı şeyi hissediyor.
+A: That's rare in modern life. Most of what we watch, we watch alone. = Bu modern hayatta nadir. İzlediklerimizin çoğunu tek başımıza izliyoruz.
+B: What about the dark side? Fans can be pretty aggressive. = Peki karanlık yüzü? Taraftarlar oldukça saldırgan olabiliyor.
+A: True. When "us versus them" goes too far, it can turn ugly. = Doğru. "Biz ve onlar" fazla ileri gidince işler çirkinleşebiliyor.
+B: And some people are only fans when the team is winning. = Bir de bazı insanlar sadece takım kazanırken taraftar oluyor.
+A: Ha, I know a few of those. = Ha, öyle birkaç kişi tanıyorum.
+B: What about smaller sports? I think table tennis is so [[underrated|underrated]]. = Peki daha küçük sporlar? Bence masa tenisinin değeri hiç bilinmiyor.
+A: Agreed. And women's sport has grown hugely in the last few years. = Katılıyorum. Kadın sporları da son birkaç yılda muazzam büyüdü.
+B: More viewers, better pay, bigger stadiums. It's been great to see. = Daha çok izleyici, daha iyi ücret, daha büyük stadyumlar. Görmek harika oldu.
+A: And sometimes sport gives us moments we never forget. = Bir de spor bazen bize hiç unutmadığımız anlar yaşatıyor.
+B: Like seeing a final in the stadium with my dad when I was ten. Truly [[once-in-a-lifetime|once-in-a-lifetime]]. = On yaşındayken babamla stadyumda bir final izlemek gibi. Gerçekten hayatta bir kez yaşanacak bir şey.
+A: That's lovely. Those memories are often more about the people than the game. = Çok güzel. O anılar çoğu zaman oyundan çok insanlarla ilgili.
+B: Exactly. I don't remember the score, but I remember his face. = Aynen. Skoru hatırlamıyorum ama onun yüzünü hatırlıyorum.
+A: So, if you had to summarise why we watch sport? = Peki neden spor izlediğimizi özetlemek zorunda olsan?
+B: Belonging, drama, and sharing a moment with millions of strangers. = Aidiyet, drama ve milyonlarca yabancıyla bir anı paylaşmak.
+A: And a good excuse to eat snacks with friends. = Bir de arkadaşlarla atıştırmak için iyi bir bahane.
+B: That too. Very important. = O da. Çok önemli.
+A: Thanks for listening, everyone. And Dan, phone away during the next meeting. = Dinlediğiniz için herkese teşekkürler. Dan, bir sonraki toplantıda telefon cebe.
+B: No promises during the cup final! = Kupa finali sırasında söz yok!
+? Dan'e göre spor izlemenin ana sebebi ne? | Para kazanmak | *Aidiyet hissi | Sağlık
+? Taraftarlar kazanınca ne diyor? | "Onlar kazandı" | *"Biz kazandık" | "Ben kazandım"
+? Sporu filmden farklı kılan şey ne? | Daha kısa olması | *Kimsenin sonunu bilmemesi | Daha ucuz olması
+? Taraftarlığın karanlık yüzü olarak ne söyleniyor? | Pahalı biletler | *"Biz ve onlar" fazla ileri gidince saldırganlık | Uzun maçlar
+? Son yıllarda neyin büyüdüğü söyleniyor? | Futbol bilet fiyatları | *Kadın sporları | Masa tenisi turnuvaları

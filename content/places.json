@@ -79,5 +79,12 @@
     "icon": "🎭",
     "order": 13,
     "group": "advanced"
+  },
+  {
+    "id": "culture",
+    "titleTr": "Kültür ve sohbet",
+    "icon": "🎬",
+    "order": 14,
+    "group": "advanced"
   }
 ]

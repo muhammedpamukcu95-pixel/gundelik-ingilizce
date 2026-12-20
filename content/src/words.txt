@@ -507,7 +507,7 @@
 @ possible | sıfat | - | mümkün, olası | - | - | -
 @ precious | sıfat | - | değerli, kıymetli | - | - | -
 @ prejudice | isim | prejudices | önyargı | - | Hukuk: (without prejudice) haklar saklı kalmak kaydıyla | -
-@ present | isim | presents | hediye; şimdiki zaman | - | Dilbilgisi: şimdiki zaman | -
+@ present | isim | presents, presented, presenting | hediye; şimdiki zaman; (fiil) sunmak, göstermek | - | Dilbilgisi: şimdiki zaman | -
 @ pretty | sıfat | - | güzel, hoş; (zarf) oldukça | - | - | -
 @ pride | isim | - | gurur, kibir | - | - | -
 @ private | sıfat | - | özel, gizli | - | - | -
@@ -540,3 +540,136 @@
 @ want | fiil | wants, wanted, wanting | istemek | - | - | -
 @ watch | isim | watches, watched, watching | saat (kol/cep); (fiil) izlemek | - | - | -
 @ wise | sıfat | wiser, wisest | bilge, akıllı | - | - | -
+# — Kültür ve sohbet okumaları
+@ admiration | isim | - | hayranlık | takdir | - | -
+@ afternoon | isim | afternoons | öğleden sonra | - | - | afternoon tea = ikindi çayı
+@ ago | zarf | - | önce (zaman) | - | - | two years ago = iki yıl önce
+@ amused | sıfat | amuse | eğlenmiş, hoşuna gitmiş | - | - | -
+@ ancient | sıfat | - | antik, çok eski | - | Tarih: antik çağa ait | -
+@ announce | fiil | announces, announced, announcing | duyurmak, ilan etmek | - | - | -
+@ annoy | fiil | annoys, annoyed, annoying | sinirlendirmek, kızdırmak | - | - | -
+@ art | isim | arts | sanat | - | - | -
+@ asia | isim | - | Asya | - | Coğrafya: kıta | -
+@ back | zarf | - | geri; arka | - | - | sit back = arkasına yaslanmak; fight back = karşılık vermek
+@ bag | isim | bags | çanta, bavul | - | - | -
+@ begin | fiil | begins, began, begun, beginning | başlamak | - | - | -
+@ billion | sayı | billions | milyar | - | - | -
+@ black | sıfat | - | siyah | - | - | the Black Sea = Karadeniz
+@ break | isim | breaks | mola, ara | - | - | tea break = çay molası
+@ butter | isim | - | tereyağı | - | - | -
+@ cake | isim | cakes | kek, pasta | - | - | -
+@ carry | fiil | carries, carried, carrying | taşımak | - | - | -
+@ cause | fiil | causes, caused, causing | sebep olmak; (isim) sebep | - | - | -
+@ chapter | isim | chapters | bölüm (kitap) | - | - | -
+@ cheap | sıfat | cheaper, cheapest | ucuz | - | - | -
+@ chemical | isim | chemicals | kimyasal (madde) | - | Kimya: kimyasal | -
+@ close | fiil | closes, closed, closing | kapatmak | - | - | -
+@ coast | isim | coasts | kıyı, sahil | - | - | -
+@ comfort | fiil | comforts, comforted, comforting | teselli etmek, rahatlatmak; (isim) rahatlık | - | - | -
+@ companion | isim | companions | arkadaş, yol arkadaşı | - | - | -
+@ course | isim | courses | kurs; yemek (menüde) | - | - | of course = elbette
+@ cruise | isim | cruises | gemi turu, kruvaziyer | - | - | -
+@ culture | isim | cultures | kültür | - | Biyoloji: kültür (bakteri) | -
+@ cup | isim | cups | fincan, bardak; kupa | - | Spor: kupa | -
+@ deal | isim | deals | anlaşma; (a great deal) çok, epey | - | - | -
+@ decide | fiil | decides, decided, deciding | karar vermek | - | - | -
+@ describe | fiil | describes, described, describing | tarif etmek, anlatmak | betimlemek | - | -
+@ dog | isim | dogs | köpek | - | - | -
+@ doing | fiil | - | (do) yapmak, yapıyor | - | - | -
+@ drink | isim | drinks, drank, drunk, drinking | içecek; içmek | - | - | -
+@ east | isim | - | doğu | - | Coğrafya: doğu | the Middle East = Orta Doğu
+@ else | zarf | - | başka | - | - | everyone else = diğer herkes
+@ empathetic | sıfat | empathy | empati yeteneği yüksek, duyarlı | - | Psikoloji: empatik | -
+@ empty | fiil | empties, emptied, emptying | boşaltmak; (sıfat) boş | - | - | -
+@ endless | sıfat | - | sonsuz, bitmek bilmeyen | - | - | -
+@ enjoy | fiil | enjoys, enjoyed, enjoying | keyif almak, sevmek | - | - | -
+@ entire | sıfat | - | bütün, tüm | - | - | -
+@ europe | isim | - | Avrupa | - | Coğrafya: kıta | -
+@ everyday | sıfat | - | gündelik | - | - | -
+@ examine | fiil | examines, examined, examining | incelemek | - | Tıp: muayene etmek | -
+@ expert | isim | experts | uzman | - | - | -
+@ farmer | isim | farmers | çiftçi | - | - | -
+@ friendly | sıfat | - | cana yakın, dostça | - | - | -
+@ genuinely | zarf | genuine | gerçekten, içtenlikle | - | - | -
+@ glass | isim | glasses | bardak; cam; (glasses) gözlük | - | - | -
+@ group | isim | groups | grup | - | - | -
+@ guide | isim | guides | rehber | kılavuz | - | -
+@ handwriting | isim | - | el yazısı | - | - | -
+@ heartbreaking | sıfat | - | yürek parçalayan | - | - | -
+@ holiday | isim | holidays | tatil | - | - | -
+@ humorous | sıfat | - | esprili, mizahi | - | - | -
+@ humour | isim | humor | mizah | - | - | -
+@ immediately | zarf | - | hemen, derhal | - | - | -
+@ impressed | sıfat | impress | etkilenmiş | - | - | -
+@ instruction | isim | instructions | talimat, yönerge | - | - | -
+@ interestingly | zarf | interesting | ilginç bir şekilde | - | - | -
+@ join | fiil | joins, joined, joining | katılmak | - | - | -
+@ joke | isim | jokes | şaka | - | - | -
+@ largely | zarf | - | büyük ölçüde | - | - | -
+@ lead | fiil | leads, led, leading | götürmek, yönetmek | - | - | -
+@ lemon | isim | lemons | limon | - | - | -
+@ local | sıfat | locals | yerel; (isim) yerli | - | - | -
+@ loss | isim | losses | kayıp | - | Ekonomi: zarar | -
+@ low | sıfat | - | alçak; (feeling low) moralsiz | - | - | -
+@ medicine | isim | medicines | ilaç; tıp | - | Tıp: tıp bilimi | -
+@ middle | sıfat | - | orta | - | - | -
+@ milk | isim | - | süt | - | - | -
+@ monument | isim | monuments | anıt | - | - | -
+@ mug | isim | mugs | kupa (bardak) | - | - | -
+@ narrator | isim | narrators | anlatıcı | - | Edebiyat: anlatıcı | -
+@ national | sıfat | - | ulusal | - | - | -
+@ organised | sıfat | organized, organise, organize | organize, düzenli | - | - | -
+@ pack | fiil | packs, packed, packing | (bavul) hazırlamak, paketlemek | - | - | -
+@ pain | isim | pains | acı, ağrı | - | Tıp: ağrı | -
+@ photograph | fiil | photographs, photographed, photographing | fotoğrafını çekmek; fotoğraf | - | - | -
+@ plain | sıfat | - | sade | - | - | -
+@ pleasure | isim | - | zevk, keyif | - | - | pleasure cruise = gezi amaçlı gemi turu
+@ politely | zarf | polite | kibarca | - | - | -
+@ poor | sıfat | - | kötü, zayıf; fakir | - | - | -
+@ popular | sıfat | - | popüler, sevilen | - | - | -
+@ proudly | zarf | - | gururla | - | - | -
+@ reaction | isim | reactions | tepki | - | Kimya: tepkime | -
+@ realise | fiil | realises, realised, realising, realize, realizes, realized | fark etmek | - | - | -
+@ recognise | fiil | recognises, recognised, recognize, recognized | tanımak, fark etmek | - | - | -
+@ refreshing | sıfat | - | ferahlatıcı; hoş bir değişiklik | - | - | -
+@ relax | fiil | relaxes, relaxed, relaxing | dinlenmek, rahatlamak | - | - | -
+@ release | fiil | releases, released, releasing | salgılamak, serbest bırakmak; yayımlamak | - | Biyoloji: salgılamak | -
+@ remark | fiil | remarks, remarked | söylemek, belirtmek; (isim) söz | - | - | -
+@ researcher | isim | researchers | araştırmacı | - | - | -
+@ reverent | sıfat | - | saygılı, hürmetkâr | - | - | -
+@ rich | sıfat | - | zengin | - | - | -
+@ river | isim | rivers | nehir | - | - | -
+@ route | isim | routes | rota, yol | güzergâh | - | -
+@ sad | sıfat | sadder | üzgün, hüzünlü | - | - | -
+@ sadness | isim | - | üzüntü, hüzün | - | - | -
+@ safe | sıfat | - | güvenli | - | - | -
+@ satisfaction | isim | - | memnuniyet, tatmin | - | - | -
+@ scientist | isim | scientists | bilim insanı | - | - | -
+@ sea | isim | seas | deniz | - | - | -
+@ search | fiil | searches, searched, searching | aramak | - | Bilişim: arama | -
+@ serious | sıfat | seriously | ciddi | - | - | -
+@ shoulder | isim | shoulders | omuz | - | - | -
+@ similar | sıfat | - | benzer | - | - | -
+@ singer | isim | singers | şarkıcı | - | - | -
+@ smoke | fiil | smokes, smoked, smoking | sigara içmek; duman | - | - | -
+@ song | isim | songs | şarkı | - | - | -
+@ statue | isim | statues | heykel | - | - | -
+@ strategy | isim | strategies | strateji | - | - | -
+@ sugar | isim | - | şeker | - | - | -
+@ supposed | sıfat | - | (be supposed to) …mesi gerekmek, …mesi beklenmek | - | - | -
+@ tea | isim | teas | çay | - | - | -
+@ tend | fiil | tends, tended | (tend to) eğiliminde olmak | - | - | -
+@ tenth | sayı | - | onuncu | - | - | -
+@ tomato | isim | tomatoes | domates | - | - | -
+@ toothbrush | isim | toothbrushes | diş fırçası | - | - | -
+@ tourist | isim | tourists | turist | - | - | -
+@ trader | isim | traders | tüccar | - | Ekonomi: işlem yapan kişi (borsa) | -
+@ travel | isim | travels, travelled, traveled | seyahat; seyahat etmek | - | - | -
+@ trip | isim | trips | gezi, yolculuk | - | - | -
+@ turkish | sıfat | - | Türk; Türkçe | - | - | -
+@ twentieth | sayı | - | yirminci | - | - | -
+@ unhelpful | sıfat | - | işe yaramaz, yardımcı olmayan | - | - | -
+@ visitor | isim | visitors | ziyaretçi | - | - | -
+@ water | isim | - | su | - | - | -
+@ wonder | isim | wonders | hayranlık, şaşkınlık; (fiil) merak etmek | - | - | -
+@ worry | fiil | worries, worried, worrying | endişelenmek | - | - | -

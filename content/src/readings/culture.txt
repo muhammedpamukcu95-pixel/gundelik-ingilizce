@@ -1,0 +1,41 @@
+# Kültür ve sohbet — okuma metinleri
+== culture-r1 | B1 | Çayın kısa tarihi | A Short History of Tea | original | Gündelik İngilizce | 2026 | Özgün makale
+N: China, Britain, Turkey, Rize, India, Europe
+P: Tea is the most popular drink in the world after water. Every day, people drink billions of cups of it, from small glasses in Turkey to large mugs in Britain.
+P: The story of tea started in China thousands of years ago. At first, people used it as a medicine. Later, it became an everyday drink, and traders carried it along long routes to other parts of Asia and, much later, to Europe.
+P: In Britain, tea was very expensive at first, and only rich people could buy it. Over time it became cheaper, and the afternoon tea break became a national habit. In Turkey, tea became popular in the twentieth century, when farmers began to grow it near Rize, on the Black Sea coast. Today, Turkish people drink more tea per person than almost anyone else.
+P: Each country has its own way of drinking it: with milk, with lemon, with sugar, or plain. But in every culture, a cup of tea means the same thing: a short break, and often a conversation.
+? Dünyada sudan sonra en popüler içecek ne? | Kahve | *Çay | Meyve suyu
+? Çay ilk başta ne için kullanılmış? | Boya olarak | *İlaç olarak | Para olarak
+? Türkiye'de çay nerede yetiştirilmeye başlanmış? | İstanbul'da | *Karadeniz kıyısında, Rize'de | Ege'de
+
+== culture-r2 | B2 | Bir teknede üç adam: bavul hazırlamak | Three Men in a Boat: Packing | adapted | Jerome K. Jerome | 1889 | Kamu malı romandan günümüz İngilizcesiyle uyarlama
+N: Jerome, George, Harris, Thames, Montmorency
+P: Three friends, George, Harris and the narrator, decide to take a holiday on the River Thames. On the evening before the trip, the narrator proudly announces that he will do the packing, because he is an expert. George and Harris immediately sit back and relax, which annoys him a great deal.
+P: He had imagined himself giving instructions while the others did the work. Instead, he finds himself doing everything while they watch, smoke and offer unhelpful advice. Finally, he closes the bag with great satisfaction, and then realises that he has packed his toothbrush.
+P: Searching for the toothbrush, he empties the entire bag. Of course, he finds everyone else's toothbrush first. When he finally finds his own, he packs everything again, and then discovers that he has forgotten his glasses, which are inside the bag.
+P: Eventually, George and Harris decide to help with the food. This turns out to be even worse: they step on the butter, sit on the tomatoes and lose the cake, while the dog, Montmorency, tries to sit on everything that is about to be packed. The chapter is still famous for showing, with great humour, how simple tasks become disasters when everyone believes they are an expert.
+? Anlatıcı neden bavulu kendisi hazırlamayı teklif ediyor? | Diğerleri hasta olduğu için | *Kendini uzman sandığı için | Zorunlu olduğu için
+? Bavulu kapattıktan sonra ne fark ediyor? | Para unutmuş | *Diş fırçasını bavulun içine koymuş | Bavul çok ağır
+? George ve Harris yemek konusunda ne yapıyor? | Her şeyi düzgün paketliyorlar | *Tereyağına basıp domateslerin üstüne oturuyorlar | Yemek almaya gidiyorlar
+? Bölümün ana mesajı ne? | Bavul hazırlamak kolaydır | *Herkes kendini uzman sanınca basit işler felakete döner | Köpekler yardımcıdır
+
+== culture-r3 | B2 | Hüzünlü şarkıları neden severiz? | Why Do We Love Sad Songs? | original | Gündelik İngilizce | 2026 | Özgün makale
+P: If music is supposed to make us feel good, why do so many people choose to listen to sad songs, especially when they are already feeling low?
+P: Researchers have found several possible answers. One is that sad music makes us feel understood. When a singer describes a pain similar to ours, we feel less alone. Another is that sadness in art is safe: we can experience strong emotions without any real loss in our own lives.
+P: Some scientists also believe that sad music may cause the brain to release chemicals that comfort us, in a similar way to how our body reacts when someone takes care of us. In other words, a sad song can feel like a friendly hand on the shoulder.
+P: Interestingly, not everyone enjoys sad music. People who are more empathetic, who easily feel what others feel, tend to enjoy it most. So the next time you play the same heartbreaking song for the tenth time, don't worry. Your brain may simply be looking after you.
+? Araştırmacılara göre hüzünlü müzik bize ne hissettirir? | Kızgınlık | *Anlaşılmış olma | Korku
+? Sanattaki hüzün neden "güvenli"? | Kısa sürdüğü için | *Gerçek bir kayıp yaşamadan güçlü duygular hissettirdiği için | Herkes sevdiği için
+? Hüzünlü müzikten en çok kimler hoşlanır? | Müzisyenler | *Empati yeteneği yüksek olanlar | Gençler
+
+== culture-r4 | C1 | Masumlar yurt dışında: Rehberler | The Innocents Abroad: On Guides | adapted | Mark Twain | 1869 | Kamu malı eserden günümüz İngilizcesiyle uyarlama
+N: Mark, Twain, Italy, Genoa, Christopher, Columbus, Rome, American, Americans, Innocents, Abroad, Michelangelo
+P: In 1867, the American writer Mark Twain joined a group of tourists on one of the first organised pleasure cruises to Europe and the Middle East. The book he wrote about it, The Innocents Abroad, became one of the best-selling travel books of the century, largely because it refused to be impressed by everything.
+P: Twain was especially amused by the local guides in Italy, who led visitors from one famous monument to the next, expecting endless admiration. He and his companions decided to fight back with a simple strategy: they would show no reaction at all.
+P: In Genoa, a guide proudly presented them with a letter written by Christopher Columbus. The guide waited for the usual cries of wonder. Instead, the Americans examined it calmly and asked whether Columbus had written it himself. When the guide said yes, they remarked that the handwriting was rather poor. In Rome, shown an ancient statue, they politely asked if the man was dead.
+P: Behind the jokes, Twain was making a serious point. Travellers, he suggested, often admire things because they are told to, not because they genuinely feel anything. His humorous honesty was a refreshing change from the reverent travel writing of the time, and modern readers still recognise the tourist who photographs everything and looks at nothing.
+? Twain hangi geziye katılmış? | Bir askerî göreve | *Avrupa ve Orta Doğu'ya ilk organize turistik gemi yolculuklarından birine | Bir iş seyahatine
+? Twain ve arkadaşları rehberlere karşı hangi stratejiyi kullanmış? | Çok soru sormak | *Hiç tepki göstermemek | Rehbersiz gezmek
+? Columbus'un mektubu karşısında ne demişler? | Çok etkilendiklerini | *El yazısının oldukça kötü olduğunu | Sahte olduğunu
+? Şakaların ardındaki ciddi mesaj ne? | Rehberler gereksizdir | *Gezginler çoğu zaman bir şeye, öyle söylendiği için hayran olur | İtalya pahalıdır
