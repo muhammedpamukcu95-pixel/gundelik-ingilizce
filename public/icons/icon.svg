@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0f766e"/>
+  <path d="M96 150c0-26 21-46 46-46h170c26 0 46 20 46 46v96c0 26-20 46-46 46H210l-62 50v-50h-6c-25 0-46-20-46-46z" fill="#ffffff"/>
+  <path d="M248 304h94l50 42v-42h8c22 0 40-18 40-40v-78c0-22-18-40-40-40h-22v104c0 30-24 54-54 54z" fill="#99f6e4"/>
+  <text x="227" y="232" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="104" text-anchor="middle" fill="#0f766e">Hi!</text>
+</svg>
