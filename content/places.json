@@ -72,5 +72,12 @@
     "icon": "💬",
     "order": 12,
     "group": "advanced"
+  },
+  {
+    "id": "drama",
+    "titleTr": "Günlük hayat dramaları",
+    "icon": "🎭",
+    "order": 13,
+    "group": "advanced"
   }
 ]

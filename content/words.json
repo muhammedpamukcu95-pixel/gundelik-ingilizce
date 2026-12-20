@@ -3477,8 +3477,7 @@
     "pos": "fiil",
     "forms": [
       "feels",
-      "felt",
-      "feeling"
+      "felt"
     ],
     "everyday": "hissetmek",
     "formal": null,
@@ -3701,7 +3700,6 @@
     "pos": "sıfat",
     "forms": [
       "live",
-      "lives",
       "lived"
     ],
     "everyday": "yaşayan, canlı",
@@ -4642,6 +4640,1487 @@
     "pos": "sıfat",
     "forms": [],
     "everyday": "yanlış",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "accept",
+    "pos": "fiil",
+    "forms": [
+      "accepts",
+      "accepted",
+      "accepting"
+    ],
+    "everyday": "kabul etmek",
+    "formal": "onaylamak",
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "alone",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "yalnız, tek başına",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "appear",
+    "pos": "fiil",
+    "forms": [
+      "appears",
+      "appeared",
+      "appearing"
+    ],
+    "everyday": "ortaya çıkmak, görünmek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "astonished",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "çok şaşırmış, hayrete düşmüş",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "avoid",
+    "pos": "fiil",
+    "forms": [
+      "avoids",
+      "avoided",
+      "avoiding"
+    ],
+    "everyday": "kaçınmak, kaçmak",
+    "formal": "sakınmak",
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "away",
+    "pos": "zarf",
+    "forms": [],
+    "everyday": "uzağa; (give away) vermek, elden çıkarmak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "bad",
+    "pos": "sıfat",
+    "forms": [
+      "badly"
+    ],
+    "everyday": "kötü",
+    "formal": null,
+    "technical": null,
+    "example": {
+      "en": "behave badly",
+      "tr": "kötü davranmak"
+    }
+  },
+  {
+    "lemma": "beautiful",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "güzel",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "behave",
+    "pos": "fiil",
+    "forms": [
+      "behaves",
+      "behaved",
+      "behaving"
+    ],
+    "everyday": "davranmak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "belong",
+    "pos": "fiil",
+    "forms": [
+      "belongs",
+      "belonged",
+      "belonging"
+    ],
+    "everyday": "ait olmak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "beloved",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "çok sevilen",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "buy",
+    "pos": "fiil",
+    "forms": [
+      "buys",
+      "bought",
+      "buying"
+    ],
+    "everyday": "satın almak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "brown",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "kahverengi",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "care",
+    "pos": "fiil",
+    "forms": [
+      "cares",
+      "cared",
+      "caring"
+    ],
+    "everyday": "önemsemek, umursamak; (isim) bakım",
+    "formal": null,
+    "technical": "Tıp: bakım",
+    "example": {
+      "en": "care about",
+      "tr": "önemsemek"
+    }
+  },
+  {
+    "lemma": "cent",
+    "pos": "isim",
+    "forms": [
+      "cents"
+    ],
+    "everyday": "sent (para birimi)",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "chain",
+    "pos": "isim",
+    "forms": [
+      "chains"
+    ],
+    "everyday": "zincir; köstek",
+    "formal": null,
+    "technical": "Ekonomi: zincir (mağaza zinciri)",
+    "example": null
+  },
+  {
+    "lemma": "choose",
+    "pos": "fiil",
+    "forms": [
+      "chooses",
+      "chose",
+      "chosen",
+      "choosing"
+    ],
+    "everyday": "seçmek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "class",
+    "pos": "isim",
+    "forms": [
+      "classes"
+    ],
+    "everyday": "sınıf; ders",
+    "formal": null,
+    "technical": "Sosyoloji: toplumsal sınıf",
+    "example": null
+  },
+  {
+    "lemma": "clean",
+    "pos": "sıfat",
+    "forms": [
+      "cleans",
+      "cleaned",
+      "cleaning"
+    ],
+    "everyday": "temiz; (fiil) temizlemek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "comb",
+    "pos": "isim",
+    "forms": [
+      "combs"
+    ],
+    "everyday": "tarak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "conflict",
+    "pos": "isim",
+    "forms": [
+      "conflicts"
+    ],
+    "everyday": "çatışma, anlaşmazlık",
+    "formal": null,
+    "technical": "Askeri: çatışma",
+    "example": null
+  },
+  {
+    "lemma": "conversation",
+    "pos": "isim",
+    "forms": [
+      "conversations"
+    ],
+    "everyday": "sohbet, konuşma",
+    "formal": "görüşme",
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "cost",
+    "pos": "isim",
+    "forms": [
+      "costs"
+    ],
+    "everyday": "maliyet, bedel",
+    "formal": null,
+    "technical": "Ekonomi: maliyet",
+    "example": null
+  },
+  {
+    "lemma": "couple",
+    "pos": "isim",
+    "forms": [
+      "couples"
+    ],
+    "everyday": "çift",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "cry",
+    "pos": "fiil",
+    "forms": [
+      "cries",
+      "cried",
+      "crying"
+    ],
+    "everyday": "ağlamak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "cruel",
+    "pos": "sıfat",
+    "forms": [
+      "cruelly"
+    ],
+    "everyday": "zalim, acımasız",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "damage",
+    "pos": "fiil",
+    "forms": [
+      "damages",
+      "damaged",
+      "damaging"
+    ],
+    "everyday": "zarar vermek; (isim) hasar",
+    "formal": null,
+    "technical": "Hukuk: (damages) tazminat",
+    "example": null
+  },
+  {
+    "lemma": "deep",
+    "pos": "sıfat",
+    "forms": [
+      "deeply"
+    ],
+    "everyday": "derin",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "delay",
+    "pos": "fiil",
+    "forms": [
+      "delays",
+      "delayed",
+      "delaying"
+    ],
+    "everyday": "ertelemek, geciktirmek; gecikme",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "detail",
+    "pos": "isim",
+    "forms": [
+      "details"
+    ],
+    "everyday": "ayrıntı",
+    "formal": null,
+    "technical": null,
+    "example": {
+      "en": "in great detail",
+      "tr": "en ince ayrıntısıyla"
+    }
+  },
+  {
+    "lemma": "dinner",
+    "pos": "isim",
+    "forms": [
+      "dinners"
+    ],
+    "everyday": "akşam yemeği",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "disaster",
+    "pos": "isim",
+    "forms": [
+      "disasters"
+    ],
+    "everyday": "felaket",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "dislike",
+    "pos": "fiil",
+    "forms": [
+      "dislikes",
+      "disliked"
+    ],
+    "everyday": "sevmemek, hoşlanmamak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "dollar",
+    "pos": "isim",
+    "forms": [
+      "dollars"
+    ],
+    "everyday": "dolar",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "door",
+    "pos": "isim",
+    "forms": [
+      "doors"
+    ],
+    "everyday": "kapı",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "early",
+    "pos": "zarf",
+    "forms": [
+      "earlier"
+    ],
+    "everyday": "erken",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "eat",
+    "pos": "fiil",
+    "forms": [
+      "eats",
+      "ate",
+      "eaten",
+      "eating"
+    ],
+    "everyday": "yemek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "eighty",
+    "pos": "sayı",
+    "forms": [],
+    "everyday": "seksen",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "enough",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "yeterli, yeterince",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "evening",
+    "pos": "isim",
+    "forms": [
+      "evenings"
+    ],
+    "everyday": "akşam",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "expect",
+    "pos": "fiil",
+    "forms": [
+      "expects",
+      "expected",
+      "expecting"
+    ],
+    "everyday": "beklemek, ummak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "experience",
+    "pos": "isim",
+    "forms": [
+      "experiences"
+    ],
+    "everyday": "deneyim, tecrübe",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "explain",
+    "pos": "fiil",
+    "forms": [
+      "explains",
+      "explained",
+      "explaining"
+    ],
+    "everyday": "açıklamak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "father",
+    "pos": "isim",
+    "forms": [
+      "fathers"
+    ],
+    "everyday": "baba",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "fear",
+    "pos": "isim",
+    "forms": [
+      "fears"
+    ],
+    "everyday": "korku",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "feeling",
+    "pos": "isim",
+    "forms": [
+      "feelings"
+    ],
+    "everyday": "duygu, his",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "firmly",
+    "pos": "zarf",
+    "forms": [
+      "firm"
+    ],
+    "everyday": "kararlı bir şekilde, sertçe",
+    "formal": null,
+    "technical": "Ekonomi: firm = firma (isim)",
+    "example": null
+  },
+  {
+    "lemma": "flat",
+    "pos": "isim",
+    "forms": [
+      "flats"
+    ],
+    "everyday": "daire (İngiltere)",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "food",
+    "pos": "isim",
+    "forms": [],
+    "everyday": "yemek, yiyecek",
+    "formal": "gıda",
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "forget",
+    "pos": "fiil",
+    "forms": [
+      "forgets",
+      "forgot",
+      "forgotten",
+      "forgetting"
+    ],
+    "everyday": "unutmak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "forward",
+    "pos": "zarf",
+    "forms": [],
+    "everyday": "ileri",
+    "formal": null,
+    "technical": null,
+    "example": {
+      "en": "a way forward",
+      "tr": "ilerleme yolu"
+    }
+  },
+  {
+    "lemma": "frustration",
+    "pos": "isim",
+    "forms": [
+      "frustrations"
+    ],
+    "everyday": "hayal kırıklığı, sinir",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "fun",
+    "pos": "isim",
+    "forms": [],
+    "everyday": "eğlence; eğlenceli",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "gift",
+    "pos": "isim",
+    "forms": [
+      "gifts"
+    ],
+    "everyday": "hediye",
+    "formal": "armağan; yetenek",
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "goal",
+    "pos": "isim",
+    "forms": [
+      "goals"
+    ],
+    "everyday": "amaç, hedef",
+    "formal": null,
+    "technical": "Spor: gol",
+    "example": null
+  },
+  {
+    "lemma": "gold",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "altın",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "grandfather",
+    "pos": "isim",
+    "forms": [
+      "grandfathers"
+    ],
+    "everyday": "büyükbaba, dede",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "great",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "harika; büyük",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "grow",
+    "pos": "fiil",
+    "forms": [
+      "grows",
+      "grew",
+      "grown",
+      "growing"
+    ],
+    "everyday": "büyümek; yetiştirmek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "guest",
+    "pos": "isim",
+    "forms": [
+      "guests"
+    ],
+    "everyday": "misafir",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "hair",
+    "pos": "isim",
+    "forms": [],
+    "everyday": "saç",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "hand",
+    "pos": "isim",
+    "forms": [
+      "hands"
+    ],
+    "everyday": "el",
+    "formal": null,
+    "technical": null,
+    "example": {
+      "en": "the offer of your hand",
+      "tr": "evlenme teklifi (eski)"
+    }
+  },
+  {
+    "lemma": "home",
+    "pos": "isim",
+    "forms": [
+      "homes"
+    ],
+    "everyday": "ev",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "house",
+    "pos": "isim",
+    "forms": [
+      "houses"
+    ],
+    "everyday": "ev",
+    "formal": null,
+    "technical": null,
+    "example": {
+      "en": "house rules",
+      "tr": "ev kuralları"
+    }
+  },
+  {
+    "lemma": "hurt",
+    "pos": "fiil",
+    "forms": [
+      "hurts",
+      "hurting"
+    ],
+    "everyday": "incitmek, acıtmak; kırılmış",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "husband",
+    "pos": "isim",
+    "forms": [
+      "husbands"
+    ],
+    "everyday": "koca, eş",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "imagination",
+    "pos": "isim",
+    "forms": [],
+    "everyday": "hayal gücü",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "inside",
+    "pos": "zarf",
+    "forms": [],
+    "everyday": "içinde, içeride",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "instead",
+    "pos": "zarf",
+    "forms": [],
+    "everyday": "onun yerine",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "insult",
+    "pos": "fiil",
+    "forms": [
+      "insults",
+      "insulted",
+      "insulting"
+    ],
+    "everyday": "hakaret etmek; hakaret",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "kitchen",
+    "pos": "isim",
+    "forms": [
+      "kitchens"
+    ],
+    "everyday": "mutfak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "learn",
+    "pos": "fiil",
+    "forms": [
+      "learns",
+      "learned",
+      "learnt",
+      "learning"
+    ],
+    "everyday": "öğrenmek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "life",
+    "pos": "isim",
+    "forms": [
+      "lives"
+    ],
+    "everyday": "hayat",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "like",
+    "pos": "fiil",
+    "forms": [
+      "likes",
+      "liked",
+      "liking"
+    ],
+    "everyday": "sevmek, hoşlanmak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "lonely",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "yalnız (hisseden)",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "love",
+    "pos": "isim",
+    "forms": [
+      "loves",
+      "loved",
+      "loving"
+    ],
+    "everyday": "aşk, sevgi; sevmek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "marry",
+    "pos": "fiil",
+    "forms": [
+      "marries",
+      "married",
+      "marrying"
+    ],
+    "everyday": "evlenmek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "meanwhile",
+    "pos": "zarf",
+    "forms": [],
+    "everyday": "bu arada, öte yandan",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "midnight",
+    "pos": "isim",
+    "forms": [],
+    "everyday": "gece yarısı",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "minute",
+    "pos": "isim",
+    "forms": [
+      "minutes"
+    ],
+    "everyday": "dakika",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "mirror",
+    "pos": "isim",
+    "forms": [
+      "mirrors"
+    ],
+    "everyday": "ayna",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "moment",
+    "pos": "isim",
+    "forms": [
+      "moments"
+    ],
+    "everyday": "an",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "month",
+    "pos": "isim",
+    "forms": [
+      "months"
+    ],
+    "everyday": "ay",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "mother",
+    "pos": "isim",
+    "forms": [
+      "mothers"
+    ],
+    "everyday": "anne",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "mr",
+    "pos": "kısaltma",
+    "forms": [],
+    "everyday": "Bay (unvan)",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "music",
+    "pos": "isim",
+    "forms": [],
+    "everyday": "müzik",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "nervous",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "gergin, heyecanlı",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "noise",
+    "pos": "isim",
+    "forms": [
+      "noises"
+    ],
+    "everyday": "gürültü",
+    "formal": null,
+    "technical": "Teknik: parazit, gürültü",
+    "example": null
+  },
+  {
+    "lemma": "novel",
+    "pos": "isim",
+    "forms": [
+      "novels"
+    ],
+    "everyday": "roman",
+    "formal": null,
+    "technical": "Edebiyat: roman",
+    "example": null
+  },
+  {
+    "lemma": "offer",
+    "pos": "isim",
+    "forms": [
+      "offers",
+      "offered",
+      "offering"
+    ],
+    "everyday": "teklif; teklif etmek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "own",
+    "pos": "fiil",
+    "forms": [
+      "owns",
+      "owned",
+      "owning"
+    ],
+    "everyday": "sahip olmak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "package",
+    "pos": "isim",
+    "forms": [
+      "packages"
+    ],
+    "everyday": "paket",
+    "formal": null,
+    "technical": "Bilişim: paket",
+    "example": null
+  },
+  {
+    "lemma": "parent",
+    "pos": "isim",
+    "forms": [
+      "parents"
+    ],
+    "everyday": "ebeveyn; (parents) anne baba",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "partly",
+    "pos": "zarf",
+    "forms": [],
+    "everyday": "kısmen",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "partner",
+    "pos": "isim",
+    "forms": [
+      "partners"
+    ],
+    "everyday": "partner, sevgili, eş",
+    "formal": "ortak",
+    "technical": "İş: ortak",
+    "example": null
+  },
+  {
+    "lemma": "picture",
+    "pos": "fiil",
+    "forms": [
+      "pictures",
+      "pictured",
+      "picturing"
+    ],
+    "everyday": "gözünde canlandırmak; (isim) resim",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "place",
+    "pos": "isim",
+    "forms": [
+      "places"
+    ],
+    "everyday": "yer",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "possible",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "mümkün, olası",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "precious",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "değerli, kıymetli",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "prejudice",
+    "pos": "isim",
+    "forms": [
+      "prejudices"
+    ],
+    "everyday": "önyargı",
+    "formal": null,
+    "technical": "Hukuk: (without prejudice) haklar saklı kalmak kaydıyla",
+    "example": null
+  },
+  {
+    "lemma": "present",
+    "pos": "isim",
+    "forms": [
+      "presents"
+    ],
+    "everyday": "hediye; şimdiki zaman",
+    "formal": null,
+    "technical": "Dilbilgisi: şimdiki zaman",
+    "example": null
+  },
+  {
+    "lemma": "pretty",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "güzel, hoş; (zarf) oldukça",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "pride",
+    "pos": "isim",
+    "forms": [],
+    "everyday": "gurur, kibir",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "private",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "özel, gizli",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "proud",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "gururlu; kibirli",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "public",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "kamuya açık; (in public) herkesin içinde",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "refuse",
+    "pos": "fiil",
+    "forms": [
+      "refuses",
+      "refused",
+      "refusing"
+    ],
+    "everyday": "reddetmek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "reject",
+    "pos": "fiil",
+    "forms": [
+      "rejects",
+      "rejected",
+      "rejecting"
+    ],
+    "everyday": "reddetmek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "relationship",
+    "pos": "isim",
+    "forms": [
+      "relationships"
+    ],
+    "everyday": "ilişki",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "resist",
+    "pos": "fiil",
+    "forms": [
+      "resists",
+      "resisted",
+      "resisting"
+    ],
+    "everyday": "direnmek, karşı koymak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "rise",
+    "pos": "isim",
+    "forms": [
+      "rises"
+    ],
+    "everyday": "artış; (pay rise) zam",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "room",
+    "pos": "isim",
+    "forms": [
+      "rooms"
+    ],
+    "everyday": "oda; yer",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "rude",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "kaba",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "save",
+    "pos": "fiil",
+    "forms": [
+      "saves",
+      "saved",
+      "saving"
+    ],
+    "everyday": "biriktirmek; kurtarmak",
+    "formal": null,
+    "technical": "Bilişim: kaydetmek",
+    "example": null
+  },
+  {
+    "lemma": "scene",
+    "pos": "isim",
+    "forms": [
+      "scenes"
+    ],
+    "everyday": "sahne",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "separate",
+    "pos": "fiil",
+    "forms": [
+      "separates",
+      "separated",
+      "separating"
+    ],
+    "everyday": "ayırmak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "seven",
+    "pos": "sayı",
+    "forms": [],
+    "everyday": "yedi",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "sister",
+    "pos": "isim",
+    "forms": [
+      "sisters"
+    ],
+    "everyday": "kız kardeş",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "sofa",
+    "pos": "isim",
+    "forms": [
+      "sofas"
+    ],
+    "everyday": "kanepe",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "somewhere",
+    "pos": "zarf",
+    "forms": [],
+    "everyday": "bir yerde, bir yere",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "stare",
+    "pos": "fiil",
+    "forms": [
+      "stares",
+      "stared",
+      "staring"
+    ],
+    "everyday": "dik dik bakmak",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "strange",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "tuhaf, garip",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "study",
+    "pos": "isim",
+    "forms": [
+      "studies"
+    ],
+    "everyday": "araştırma; ders çalışma",
+    "formal": null,
+    "technical": "Bilim: çalışma, araştırma",
+    "example": null
+  },
+  {
+    "lemma": "suddenly",
+    "pos": "zarf",
+    "forms": [],
+    "everyday": "aniden",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "tempt",
+    "pos": "fiil",
+    "forms": [
+      "tempts",
+      "tempted",
+      "tempting"
+    ],
+    "everyday": "cezbetmek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "together",
+    "pos": "zarf",
+    "forms": [],
+    "everyday": "birlikte",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "treasure",
+    "pos": "isim",
+    "forms": [
+      "treasures"
+    ],
+    "everyday": "hazine",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "treat",
+    "pos": "fiil",
+    "forms": [
+      "treats",
+      "treated",
+      "treating"
+    ],
+    "everyday": "davranmak; ısmarlamak",
+    "formal": null,
+    "technical": "Tıp: tedavi etmek",
+    "example": null
+  },
+  {
+    "lemma": "twenty",
+    "pos": "sayı",
+    "forms": [],
+    "everyday": "yirmi",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "useless",
+    "pos": "sıfat",
+    "forms": [],
+    "everyday": "işe yaramaz, boşuna",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "want",
+    "pos": "fiil",
+    "forms": [
+      "wants",
+      "wanted",
+      "wanting"
+    ],
+    "everyday": "istemek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "watch",
+    "pos": "isim",
+    "forms": [
+      "watches",
+      "watched",
+      "watching"
+    ],
+    "everyday": "saat (kol/cep); (fiil) izlemek",
+    "formal": null,
+    "technical": null,
+    "example": null
+  },
+  {
+    "lemma": "wise",
+    "pos": "sıfat",
+    "forms": [
+      "wiser",
+      "wisest"
+    ],
+    "everyday": "bilge, akıllı",
     "formal": null,
     "technical": null,
     "example": null

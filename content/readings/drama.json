@@ -1,0 +1,241 @@
+[
+  {
+    "id": "drama-r1",
+    "placeId": "drama",
+    "level": "B1",
+    "titleTr": "Ev arkadaşıyla huzurlu yaşamak",
+    "titleEn": "Living Happily With Flatmates",
+    "source": {
+      "kind": "original",
+      "author": "Gündelik İngilizce",
+      "year": "2026",
+      "note": "Özgün makale"
+    },
+    "names": [],
+    "paragraphs": [
+      "Sharing a flat can be a great experience. You save money, you are never lonely, and you might even make a friend for life. But small problems can quickly grow into big fights if nobody talks about them.",
+      "The most common problems are cleaning, food, noise and guests. One person thinks the kitchen is clean enough, another person thinks it is a disaster. One person likes to sleep early, another plays music until midnight. Nobody is completely right or wrong; people simply have different habits.",
+      "That is why it is a good idea to agree on a few house rules in the first week. Who cleans what, and when? Can we eat each other's food? How many nights can a partner stay? Write the answers down and keep them somewhere everyone can see them.",
+      "When a problem appears, talk about it early and calmly, before you get angry. And don't forget to spend some fun time together. A shared dinner once a month can make the difficult conversations much easier."
+    ],
+    "questions": [
+      {
+        "promptTr": "Ev paylaşmanın faydaları neler?",
+        "options": [
+          "Daha büyük oda",
+          "Para tasarrufu ve yalnız olmamak",
+          "Ücretsiz yemek"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "En yaygın sorunlar neler?",
+        "options": [
+          "Para ve iş",
+          "Temizlik, yemek, gürültü ve misafirler",
+          "Komşular ve ev sahibi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "İlk hafta ne yapılması öneriliyor?",
+        "options": [
+          "Parti vermek",
+          "Birkaç ev kuralında anlaşmak",
+          "Mobilya almak"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-r2",
+    "placeId": "drama",
+    "level": "B2",
+    "titleTr": "Bilgelerin armağanı",
+    "titleEn": "The Gift of the Magi",
+    "source": {
+      "kind": "adapted",
+      "author": "O. Henry",
+      "year": "1905",
+      "note": "Kamu malı öyküden günümüz İngilizcesiyle uyarlama"
+    },
+    "names": [
+      "Della",
+      "Jim",
+      "Christmas",
+      "Magi",
+      "Henry",
+      "New",
+      "York"
+    ],
+    "paragraphs": [
+      "It was the day before Christmas in New York, and Della had only one dollar and eighty-seven cents. She had saved it slowly, one coin at a time, but it was not enough to buy a present for her husband, Jim. She sat down on the old sofa and cried.",
+      "The young couple had very little, but they had two treasures. One was Jim's gold watch, which had belonged to his father and grandfather. The other was Della's hair: long, brown and beautiful. Della looked in the mirror for a long time. Then she put on her old coat, went out, and sold her hair for twenty dollars. With the money, she bought a simple chain for Jim's watch.",
+      "When Jim came home that evening, he stopped at the door and stared at her short hair. Della was afraid he no longer found her pretty. \"I sold it to buy you a present,\" she said. Jim held her and then gave her a small package. Inside were two beautiful combs for her long hair. He had sold his watch to buy them.",
+      "Neither gift could be used. And yet, the writer tells us, of all the people who give gifts, these two were the wisest, because each had given away the most precious thing they owned out of love."
+    ],
+    "questions": [
+      {
+        "promptTr": "Della'nın ne kadar parası var?",
+        "options": [
+          "Yirmi dolar",
+          "Bir dolar seksen yedi sent",
+          "Hiç parası yok"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Della hediye için parayı nasıl buluyor?",
+        "options": [
+          "Borç alarak",
+          "Saçını satarak",
+          "Saatini satarak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Jim Della'ya ne almış?",
+        "options": [
+          "Bir kolye",
+          "Uzun saçları için iki güzel tarak",
+          "Bir palto"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Yazara göre neden en bilge onlar?",
+        "options": [
+          "Çok pahalı hediyeler aldıkları için",
+          "Sevgi için en değerli şeylerini verdikleri için",
+          "Hediyeleri kullanabildikleri için"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-r3",
+    "placeId": "drama",
+    "level": "B2",
+    "titleTr": "Zor konuşmalardan neden kaçarız?",
+    "titleEn": "Why We Avoid Difficult Conversations",
+    "source": {
+      "kind": "original",
+      "author": "Gündelik İngilizce",
+      "year": "2026",
+      "note": "Özgün makale"
+    },
+    "names": [],
+    "paragraphs": [
+      "Asking for a pay rise, telling a friend they hurt you, saying no to your parents: most of us will do almost anything to avoid conversations like these. We delay them for days, weeks or even years.",
+      "Psychologists say the main reason is fear. We are afraid of conflict, of being rejected, or of damaging a relationship we care about. Our imagination makes things worse: before the conversation even starts, we picture the other person getting angry or crying.",
+      "The strange thing is that the reality is usually much easier than we expect. In studies, people who finally had a difficult conversation often said it went better than they had imagined. Meanwhile, avoiding the problem has its own cost. Small frustrations grow, and the relationship slowly becomes colder.",
+      "A few simple steps can help. Choose a calm moment and a private place. Start with what you want, not with what the other person did wrong. Use \"I\" sentences, such as \"I felt hurt when…\", instead of \"You always…\". And remember that the goal is not to win, but to understand each other and find a way forward."
+    ],
+    "questions": [
+      {
+        "promptTr": "Yazara göre zor konuşmalardan kaçmamızın ana sebebi ne?",
+        "options": [
+          "Tembellik",
+          "Korku",
+          "Zaman yokluğu"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Araştırmalarda insanlar zor konuşmadan sonra ne söylemiş?",
+        "options": [
+          "Hiç yapmamalıydım",
+          "Beklediğimden daha iyi geçti",
+          "Daha kötü oldu"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Konuşmaya nasıl başlanması öneriliyor?",
+        "options": [
+          "Karşı tarafın hatasıyla",
+          "Ne istediğinle",
+          "Bir şakayla"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Hangi cümle türü öneriliyor?",
+        "options": [
+          "\"Sen hep…\" cümleleri",
+          "\"Ben … hissettim\" cümleleri",
+          "Soru cümleleri"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-r4",
+    "placeId": "drama",
+    "level": "C1",
+    "titleTr": "Gurur ve Önyargı: ilk evlilik teklifi",
+    "titleEn": "Pride and Prejudice: The First Proposal",
+    "source": {
+      "kind": "adapted",
+      "author": "Jane Austen",
+      "year": "1813",
+      "note": "Kamu malı romandan günümüz İngilizcesiyle uyarlama"
+    },
+    "names": [
+      "Elizabeth",
+      "Bennet",
+      "Darcy",
+      "Jane",
+      "Austen",
+      "Bingley",
+      "Wickham"
+    ],
+    "paragraphs": [
+      "Elizabeth Bennet was alone, reading her sister's letters, when Mr Darcy suddenly walked into the room. He seemed nervous. After a few minutes of uncomfortable silence, he told her that he had fought against his feelings for months, but it was useless: he admired and loved her deeply.",
+      "Elizabeth was astonished. The proud, cold man she had disliked since their first meeting was asking her to marry him. But Darcy did not stop there. He went on to explain, in great detail, why he had resisted: her family was not of his social class, and her mother and younger sisters often behaved badly in public. He clearly expected her to accept.",
+      "Instead, Elizabeth refused him, calmly but firmly. She told him that he had insulted her family, that he had separated her beloved sister Jane from his friend Bingley, and that she had heard he had treated Mr Wickham cruelly. \"You could not have made me the offer of your hand,\" she said, \"in any possible way that would have tempted me to accept it.\"",
+      "The scene is famous because both characters are partly wrong. Darcy's pride makes him rude, and Elizabeth's prejudice makes her believe a story that later turns out to be false. Much of the novel is about how they learn to see each other, and themselves, more clearly."
+    ],
+    "questions": [
+      {
+        "promptTr": "Darcy neden aylarca duygularıyla savaşmış?",
+        "options": [
+          "Elizabeth'i tanımadığı için",
+          "Elizabeth'in ailesi kendi sosyal sınıfından olmadığı için",
+          "Başka biriyle nişanlı olduğu için"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Darcy, Elizabeth'in teklife ne cevap vereceğini bekliyordu?",
+        "options": [
+          "Reddedeceğini",
+          "Kabul edeceğini",
+          "Düşüneceğini"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Elizabeth teklifi neden reddediyor?",
+        "options": [
+          "Başkasını sevdiği için",
+          "Ailesine hakaret ettiği ve kız kardeşini mutsuz ettiği için",
+          "Parası olmadığı için"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Yazara göre sahne neden ünlü?",
+        "options": [
+          "Çok romantik olduğu için",
+          "İki karakterin de kısmen haksız olduğu için",
+          "Mutlu sonla bittiği için"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]

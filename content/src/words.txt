@@ -303,7 +303,7 @@
 @ false | sıfat | - | yanlış, sahte | asılsız | Mantık: yanlış | -
 @ family | isim | families | aile | - | - | -
 @ fast | sıfat | faster, fastest | hızlı | - | - | -
-@ feel | fiil | feels, felt, feeling | hissetmek | - | - | -
+@ feel | fiil | feels, felt | hissetmek | - | - | -
 @ field | isim | fields | tarla, çayır; alan | - | Bilim: alan (field of study) | -
 @ fight | isim | fights, fought, fighting | kavga; kavga etmek | mücadele | - | -
 @ finish | fiil | finishes, finished, finishing | bitirmek | tamamlamak | - | -
@@ -322,7 +322,7 @@
 @ late | zarf | later, latest | geç; (later) sonra | - | - | -
 @ listen | fiil | listens, listened, listening | dinlemek | - | - | -
 @ little | sıfat | - | küçük; az | - | - | a little later = biraz sonra
-@ living | sıfat | live, lives, lived | yaşayan, canlı | - | - | -
+@ living | sıfat | live, lived | yaşayan, canlı | - | - | -
 @ look | fiil | looks, looked, looking | bakmak; görünmek | - | - | look for = aramak
 @ mass | sıfat | - | kitle, toplu | - | Fizik: kütle | mass media = kitle iletişim araçları
 @ mean | fiil | means, meant, meaning | demek, kastetmek | anlamına gelmek | - | -
@@ -406,3 +406,137 @@
 @ wind | isim | winds | rüzgâr | - | - | -
 @ word | isim | words | kelime, söz | - | - | -
 @ wrong | sıfat | - | yanlış | - | - | -
+# — Günlük hayat dramaları okumaları
+@ accept | fiil | accepts, accepted, accepting | kabul etmek | onaylamak | - | -
+@ alone | sıfat | - | yalnız, tek başına | - | - | -
+@ appear | fiil | appears, appeared, appearing | ortaya çıkmak, görünmek | - | - | -
+@ astonished | sıfat | - | çok şaşırmış, hayrete düşmüş | - | - | -
+@ avoid | fiil | avoids, avoided, avoiding | kaçınmak, kaçmak | sakınmak | - | -
+@ away | zarf | - | uzağa; (give away) vermek, elden çıkarmak | - | - | -
+@ bad | sıfat | badly | kötü | - | - | behave badly = kötü davranmak
+@ beautiful | sıfat | - | güzel | - | - | -
+@ behave | fiil | behaves, behaved, behaving | davranmak | - | - | -
+@ belong | fiil | belongs, belonged, belonging | ait olmak | - | - | -
+@ beloved | sıfat | - | çok sevilen | - | - | -
+@ buy | fiil | buys, bought, buying | satın almak | - | - | -
+@ brown | sıfat | - | kahverengi | - | - | -
+@ care | fiil | cares, cared, caring | önemsemek, umursamak; (isim) bakım | - | Tıp: bakım | care about = önemsemek
+@ cent | isim | cents | sent (para birimi) | - | - | -
+@ chain | isim | chains | zincir; köstek | - | Ekonomi: zincir (mağaza zinciri) | -
+@ choose | fiil | chooses, chose, chosen, choosing | seçmek | - | - | -
+@ class | isim | classes | sınıf; ders | - | Sosyoloji: toplumsal sınıf | -
+@ clean | sıfat | cleans, cleaned, cleaning | temiz; (fiil) temizlemek | - | - | -
+@ comb | isim | combs | tarak | - | - | -
+@ conflict | isim | conflicts | çatışma, anlaşmazlık | - | Askeri: çatışma | -
+@ conversation | isim | conversations | sohbet, konuşma | görüşme | - | -
+@ cost | isim | costs | maliyet, bedel | - | Ekonomi: maliyet | -
+@ couple | isim | couples | çift | - | - | -
+@ cry | fiil | cries, cried, crying | ağlamak | - | - | -
+@ cruel | sıfat | cruelly | zalim, acımasız | - | - | -
+@ damage | fiil | damages, damaged, damaging | zarar vermek; (isim) hasar | - | Hukuk: (damages) tazminat | -
+@ deep | sıfat | deeply | derin | - | - | -
+@ delay | fiil | delays, delayed, delaying | ertelemek, geciktirmek; gecikme | - | - | -
+@ detail | isim | details | ayrıntı | - | - | in great detail = en ince ayrıntısıyla
+@ dinner | isim | dinners | akşam yemeği | - | - | -
+@ disaster | isim | disasters | felaket | - | - | -
+@ dislike | fiil | dislikes, disliked | sevmemek, hoşlanmamak | - | - | -
+@ dollar | isim | dollars | dolar | - | - | -
+@ door | isim | doors | kapı | - | - | -
+@ early | zarf | earlier | erken | - | - | -
+@ eat | fiil | eats, ate, eaten, eating | yemek | - | - | -
+@ eighty | sayı | - | seksen | - | - | -
+@ enough | sıfat | - | yeterli, yeterince | - | - | -
+@ evening | isim | evenings | akşam | - | - | -
+@ expect | fiil | expects, expected, expecting | beklemek, ummak | - | - | -
+@ experience | isim | experiences | deneyim, tecrübe | - | - | -
+@ explain | fiil | explains, explained, explaining | açıklamak | - | - | -
+@ father | isim | fathers | baba | - | - | -
+@ fear | isim | fears | korku | - | - | -
+@ feeling | isim | feelings | duygu, his | - | - | -
+@ firmly | zarf | firm | kararlı bir şekilde, sertçe | - | Ekonomi: firm = firma (isim) | -
+@ flat | isim | flats | daire (İngiltere) | - | - | -
+@ food | isim | - | yemek, yiyecek | gıda | - | -
+@ forget | fiil | forgets, forgot, forgotten, forgetting | unutmak | - | - | -
+@ forward | zarf | - | ileri | - | - | a way forward = ilerleme yolu
+@ frustration | isim | frustrations | hayal kırıklığı, sinir | - | - | -
+@ fun | isim | - | eğlence; eğlenceli | - | - | -
+@ gift | isim | gifts | hediye | armağan; yetenek | - | -
+@ goal | isim | goals | amaç, hedef | - | Spor: gol | -
+@ gold | sıfat | - | altın | - | - | -
+@ grandfather | isim | grandfathers | büyükbaba, dede | - | - | -
+@ great | sıfat | - | harika; büyük | - | - | -
+@ grow | fiil | grows, grew, grown, growing | büyümek; yetiştirmek | - | - | -
+@ guest | isim | guests | misafir | - | - | -
+@ hair | isim | - | saç | - | - | -
+@ hand | isim | hands | el | - | - | the offer of your hand = evlenme teklifi (eski)
+@ home | isim | homes | ev | - | - | -
+@ house | isim | houses | ev | - | - | house rules = ev kuralları
+@ hurt | fiil | hurts, hurting | incitmek, acıtmak; kırılmış | - | - | -
+@ husband | isim | husbands | koca, eş | - | - | -
+@ imagination | isim | - | hayal gücü | - | - | -
+@ inside | zarf | - | içinde, içeride | - | - | -
+@ instead | zarf | - | onun yerine | - | - | -
+@ insult | fiil | insults, insulted, insulting | hakaret etmek; hakaret | - | - | -
+@ kitchen | isim | kitchens | mutfak | - | - | -
+@ learn | fiil | learns, learned, learnt, learning | öğrenmek | - | - | -
+@ life | isim | lives | hayat | - | - | -
+@ like | fiil | likes, liked, liking | sevmek, hoşlanmak | - | - | -
+@ lonely | sıfat | - | yalnız (hisseden) | - | - | -
+@ love | isim | loves, loved, loving | aşk, sevgi; sevmek | - | - | -
+@ marry | fiil | marries, married, marrying | evlenmek | - | - | -
+@ meanwhile | zarf | - | bu arada, öte yandan | - | - | -
+@ midnight | isim | - | gece yarısı | - | - | -
+@ minute | isim | minutes | dakika | - | - | -
+@ mirror | isim | mirrors | ayna | - | - | -
+@ moment | isim | moments | an | - | - | -
+@ month | isim | months | ay | - | - | -
+@ mother | isim | mothers | anne | - | - | -
+@ mr | kısaltma | - | Bay (unvan) | - | - | -
+@ music | isim | - | müzik | - | - | -
+@ nervous | sıfat | - | gergin, heyecanlı | - | - | -
+@ noise | isim | noises | gürültü | - | Teknik: parazit, gürültü | -
+@ novel | isim | novels | roman | - | Edebiyat: roman | -
+@ offer | isim | offers, offered, offering | teklif; teklif etmek | - | - | -
+@ own | fiil | owns, owned, owning | sahip olmak | - | - | -
+@ package | isim | packages | paket | - | Bilişim: paket | -
+@ parent | isim | parents | ebeveyn; (parents) anne baba | - | - | -
+@ partly | zarf | - | kısmen | - | - | -
+@ partner | isim | partners | partner, sevgili, eş | ortak | İş: ortak | -
+@ picture | fiil | pictures, pictured, picturing | gözünde canlandırmak; (isim) resim | - | - | -
+@ place | isim | places | yer | - | - | -
+@ possible | sıfat | - | mümkün, olası | - | - | -
+@ precious | sıfat | - | değerli, kıymetli | - | - | -
+@ prejudice | isim | prejudices | önyargı | - | Hukuk: (without prejudice) haklar saklı kalmak kaydıyla | -
+@ present | isim | presents | hediye; şimdiki zaman | - | Dilbilgisi: şimdiki zaman | -
+@ pretty | sıfat | - | güzel, hoş; (zarf) oldukça | - | - | -
+@ pride | isim | - | gurur, kibir | - | - | -
+@ private | sıfat | - | özel, gizli | - | - | -
+@ proud | sıfat | - | gururlu; kibirli | - | - | -
+@ public | sıfat | - | kamuya açık; (in public) herkesin içinde | - | - | -
+@ refuse | fiil | refuses, refused, refusing | reddetmek | - | - | -
+@ reject | fiil | rejects, rejected, rejecting | reddetmek | - | - | -
+@ relationship | isim | relationships | ilişki | - | - | -
+@ resist | fiil | resists, resisted, resisting | direnmek, karşı koymak | - | - | -
+@ rise | isim | rises | artış; (pay rise) zam | - | - | -
+@ room | isim | rooms | oda; yer | - | - | -
+@ rude | sıfat | - | kaba | - | - | -
+@ save | fiil | saves, saved, saving | biriktirmek; kurtarmak | - | Bilişim: kaydetmek | -
+@ scene | isim | scenes | sahne | - | - | -
+@ separate | fiil | separates, separated, separating | ayırmak | - | - | -
+@ seven | sayı | - | yedi | - | - | -
+@ sister | isim | sisters | kız kardeş | - | - | -
+@ sofa | isim | sofas | kanepe | - | - | -
+@ somewhere | zarf | - | bir yerde, bir yere | - | - | -
+@ stare | fiil | stares, stared, staring | dik dik bakmak | - | - | -
+@ strange | sıfat | - | tuhaf, garip | - | - | -
+@ study | isim | studies | araştırma; ders çalışma | - | Bilim: çalışma, araştırma | -
+@ suddenly | zarf | - | aniden | - | - | -
+@ tempt | fiil | tempts, tempted, tempting | cezbetmek | - | - | -
+@ together | zarf | - | birlikte | - | - | -
+@ treasure | isim | treasures | hazine | - | - | -
+@ treat | fiil | treats, treated, treating | davranmak; ısmarlamak | - | Tıp: tedavi etmek | -
+@ twenty | sayı | - | yirmi | - | - | -
+@ useless | sıfat | - | işe yaramaz, boşuna | - | - | -
+@ want | fiil | wants, wanted, wanting | istemek | - | - | -
+@ watch | isim | watches, watched, watching | saat (kol/cep); (fiil) izlemek | - | - | -
+@ wise | sıfat | wiser, wisest | bilge, akıllı | - | - | -

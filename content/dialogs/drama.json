@@ -1,0 +1,1907 @@
+[
+  {
+    "id": "drama-01",
+    "placeId": "drama",
+    "titleTr": "Depozito meselesi",
+    "level": "B1",
+    "speakers": {
+      "A": "Ev sahibi Mr. Lewis (telefonda)",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi Mr. Lewis. I moved out two weeks ago, and I'm calling about my deposit.",
+        "tr": "Merhaba Bay Lewis. İki hafta önce taşındım ve depozitom için arıyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Ah yes. I'm afraid I'm keeping half of it. There's damage to the walls.",
+        "tr": "Ah evet. Maalesef yarısını tutuyorum. Duvarlarda hasar var."
+      },
+      {
+        "speaker": "B",
+        "en": "Damage? There were a few small marks from pictures. That's normal [[wear-and-tear|wear and tear]].",
+        "tr": "Hasar mı? Resimlerden kalma birkaç küçük iz vardı. Bu olağan yıpranma."
+      },
+      {
+        "speaker": "A",
+        "en": "The painter says the whole room needs painting.",
+        "tr": "Boyacı bütün odanın boyanması gerektiğini söylüyor."
+      },
+      {
+        "speaker": "B",
+        "en": "The room hadn't been painted in five years when I moved in. I have photos from my first day.",
+        "tr": "Taşındığımda oda beş yıldır boyanmamıştı. İlk günden fotoğraflarım var."
+      },
+      {
+        "speaker": "A",
+        "en": "Hmm. I'd like to see those.",
+        "tr": "Hımm. Onları görmek isterim."
+      },
+      {
+        "speaker": "B",
+        "en": "I'll email them today. I really want to [[deposit-back|get my deposit back]]. I always paid the rent on time.",
+        "tr": "Bugün e-postayla gönderirim. Depozitomu gerçekten geri almak istiyorum. Kirayı hep zamanında ödedim."
+      },
+      {
+        "speaker": "A",
+        "en": "That's true, you were a good tenant. Send the photos and I'll look again.",
+        "tr": "Doğru, iyi bir kiracıydın. Fotoğrafları gönder, tekrar bakarım."
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you. And could you send me your decision [[in-writing|in writing]], please?",
+        "tr": "Teşekkürler. Kararınızı yazılı olarak da gönderebilir misiniz lütfen?"
+      },
+      {
+        "speaker": "A",
+        "en": "Of course. You'll have it by Friday.",
+        "tr": "Elbette. Cumaya kadar elinde olur."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Ev sahibi depozitonun ne kadarını tutmak istiyor?",
+        "options": [
+          "Hepsini",
+          "Yarısını",
+          "Hiçbirini"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kiracı duvar izleri için ne diyor?",
+        "options": [
+          "Kendi hatası",
+          "Olağan yıpranma",
+          "Önceki kiracının hatası"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kiracının elindeki kanıt ne?",
+        "options": [
+          "Sözleşme",
+          "İlk günden fotoğraflar",
+          "Tanık"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-02",
+    "placeId": "drama",
+    "titleTr": "Ekildim!",
+    "level": "B1",
+    "speakers": {
+      "A": "Arkadaşın Zeynep",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hey, where were you yesterday? I waited at the cinema for forty minutes.",
+        "tr": "Selam, dün neredeydin? Sinemada kırk dakika bekledim."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh no. The film! I completely forgot. I'm so sorry.",
+        "tr": "Eyvah. Film! Tamamen unuttum. Çok özür dilerim."
+      },
+      {
+        "speaker": "B",
+        "en": "You [[stand-up|stood me up]]. I even bought your ticket.",
+        "tr": "Beni ektin. Senin biletini bile almıştım."
+      },
+      {
+        "speaker": "A",
+        "en": "I know, I'm terrible. My boss kept me late, and then my phone died.",
+        "tr": "Biliyorum, berbatım. Patronum beni geç saate kadar tuttu, sonra da telefonumun şarjı bitti."
+      },
+      {
+        "speaker": "B",
+        "en": "You could have messaged from your laptop.",
+        "tr": "Dizüstünden mesaj atabilirdin."
+      },
+      {
+        "speaker": "A",
+        "en": "You're right. No excuses.",
+        "tr": "Haklısın. Bahane yok."
+      },
+      {
+        "speaker": "B",
+        "en": "Well... you've had a hard month. I'll [[cut-some-slack|cut you some slack]].",
+        "tr": "Neyse... zor bir ay geçirdin. Sana biraz anlayış göstereceğim."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you. Let me [[make-it-up-to-you|make it up to you]]. Dinner on Saturday, my treat?",
+        "tr": "Teşekkürler. Telafi etmeme izin ver. Cumartesi yemek, benden?"
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. But if you're late, I'm ordering the most expensive thing on the menu.",
+        "tr": "Anlaştık. Ama geç kalırsan menüdeki en pahalı şeyi sipariş ederim."
+      },
+      {
+        "speaker": "A",
+        "en": "Fair enough!",
+        "tr": "Hak ettim!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sinemada ne kadar beklenmiş?",
+        "options": [
+          "On dakika",
+          "Kırk dakika",
+          "İki saat"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Zeynep'in bahanesi ne?",
+        "options": [
+          "Hastaydı",
+          "Patronu geç tuttu ve telefonunun şarjı bitti",
+          "Yanlış sinemaya gitti"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Zeynep nasıl telafi edecek?",
+        "options": [
+          "Bilet parasını ödeyerek",
+          "Cumartesi yemek ısmarlayarak",
+          "Hediye alarak"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-03",
+    "placeId": "drama",
+    "titleTr": "Ev arkadaşı ve bulaşıklar",
+    "level": "B1",
+    "speakers": {
+      "A": "Ev arkadaşın Jake",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Jake, can we talk for a minute? It's about the kitchen.",
+        "tr": "Jake, bir dakika konuşabilir miyiz? Mutfakla ilgili."
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. What's up?",
+        "tr": "Tabii. Ne oldu?"
+      },
+      {
+        "speaker": "B",
+        "en": "The dishes have been in the sink for three days. Honestly, it's [[get-on-my-nerves|getting on my nerves]].",
+        "tr": "Bulaşıklar üç gündür lavaboda. Açıkçası sinirimi bozmaya başladı."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, sorry. I've been really busy with exams.",
+        "tr": "Ah, pardon. Sınavlarla çok meşguldüm."
+      },
+      {
+        "speaker": "B",
+        "en": "I understand, but I'm [[fed-up|fed up]] with always cleaning up after everyone.",
+        "tr": "Anlıyorum ama herkesin arkasını toplamaktan bıktım."
+      },
+      {
+        "speaker": "A",
+        "en": "That's fair. I didn't realise you were doing it all.",
+        "tr": "Haklısın. Hepsini senin yaptığını fark etmemiştim."
+      },
+      {
+        "speaker": "B",
+        "en": "What if we [[take-turns|take turns]]? You do Monday to Wednesday, I do Thursday to Saturday.",
+        "tr": "Ya sırayla yapsak? Pazartesiden çarşambaya sen, perşembeden cumartesiye ben."
+      },
+      {
+        "speaker": "A",
+        "en": "And Sunday?",
+        "tr": "Peki pazar?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sunday we both cook less!",
+        "tr": "Pazar ikimiz de daha az yemek yaparız!"
+      },
+      {
+        "speaker": "A",
+        "en": "Ha, deal. I'll do the dishes right now.",
+        "tr": "Ha, anlaştık. Bulaşıkları hemen şimdi yıkıyorum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Bulaşıklar ne zamandır lavaboda?",
+        "options": [
+          "Bir gündür",
+          "Üç gündür",
+          "Bir haftadır"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Jake'in bahanesi ne?",
+        "options": [
+          "Hastaydı",
+          "Sınavlarla meşguldü",
+          "Tatildeydi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Vardıkları çözüm ne?",
+        "options": [
+          "Bulaşık makinesi almak",
+          "Sırayla yıkamak",
+          "Temizlikçi tutmak"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-04",
+    "placeId": "drama",
+    "titleTr": "Park yeri kavgası",
+    "level": "B2",
+    "speakers": {
+      "A": "Komşu Mr. Grant",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Excuse me, Mr. Grant. Is that your van in my parking space again?",
+        "tr": "Affedersiniz Bay Grant. Benim park yerimdeki yine sizin minibüsünüz mü?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, just for an hour. I'm unloading some furniture.",
+        "tr": "Evet, sadece bir saatliğine. Biraz mobilya indiriyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "It was there all weekend, too. I had to park three streets away.",
+        "tr": "Bütün hafta sonu da oradaydı. Üç sokak öteye park etmek zorunda kaldım."
+      },
+      {
+        "speaker": "A",
+        "en": "Well, you weren't using it on Saturday morning.",
+        "tr": "Şey, cumartesi sabahı sen kullanmıyordun."
+      },
+      {
+        "speaker": "B",
+        "en": "That's not really the point. It's my space. I've [[let-it-slide|let it slide]] before, but this is the third time this month.",
+        "tr": "Mesele bu değil. Orası benim yerim. Daha önce göz yumdum ama bu ay bu üçüncü kez."
+      },
+      {
+        "speaker": "A",
+        "en": "There's no need to get upset.",
+        "tr": "Sinirlenmeye gerek yok."
+      },
+      {
+        "speaker": "B",
+        "en": "I'm not upset. But yesterday you left a note telling me to \"learn to park\". That was [[out-of-line|out of line]].",
+        "tr": "Sinirli değilim. Ama dün bana \"park etmeyi öğren\" diye not bırakmışsınız. Bu haddini aşmaktı."
+      },
+      {
+        "speaker": "A",
+        "en": "Hmm. Maybe the note was a bit much.",
+        "tr": "Hımm. Belki not biraz fazlaydı."
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, the note was [[last-straw|the last straw]]. I'd just like us to [[sort-out|sort this out]] properly.",
+        "tr": "Açıkçası o not bardağı taşıran son damla oldu. Sadece bu işi düzgünce halletmek istiyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "All right. If I need the space again, I'll ask you first.",
+        "tr": "Peki. Yere tekrar ihtiyacım olursa önce sana sorarım."
+      },
+      {
+        "speaker": "B",
+        "en": "That's all I'm asking. Thanks.",
+        "tr": "Tek istediğim bu. Teşekkürler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Komşu park yerini ne için kullanıyor?",
+        "options": [
+          "Arabasını yıkamak için",
+          "Mobilya indirmek için",
+          "Misafirleri için"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Bu ay kaçıncı kez oluyor?",
+        "options": [
+          "İkinci",
+          "Üçüncü",
+          "Beşinci"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Bardağı taşıran son damla ne oldu?",
+        "options": [
+          "Minibüsün çarpması",
+          "\"Park etmeyi öğren\" notu",
+          "Gürültü"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sonunda komşu ne söz veriyor?",
+        "options": [
+          "Taşınacağını",
+          "Yere ihtiyacı olursa önce soracağını",
+          "Minibüsü satacağını"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-05",
+    "placeId": "drama",
+    "titleTr": "Arkadaş ortadan kayboldu",
+    "level": "B2",
+    "speakers": {
+      "A": "Kız kardeşin Elif",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Do you remember my friend Selin? She hasn't answered my messages in two months.",
+        "tr": "Arkadaşım Selin'i hatırlıyor musun? İki aydır mesajlarıma cevap vermiyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Two months? Did something happen between you?",
+        "tr": "İki ay mı? Aranızda bir şey mi oldu?"
+      },
+      {
+        "speaker": "B",
+        "en": "Nothing I know of. One day she was fine, and then she just [[ghost|ghosted]] me.",
+        "tr": "Bildiğim hiçbir şey yok. Bir gün iyiydi, sonra birden beni ghostladı."
+      },
+      {
+        "speaker": "A",
+        "en": "That hurts. Have you tried calling?",
+        "tr": "Bu acıtır. Aramayı denedin mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Twice. No answer. I keep thinking I did something wrong.",
+        "tr": "İki kez. Cevap yok. Sürekli yanlış bir şey yaptığımı düşünüyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Don't [[overthink|overthink]] it. Maybe she's going through something difficult.",
+        "tr": "Fazla kafana takma. Belki zor bir şey yaşıyordur."
+      },
+      {
+        "speaker": "B",
+        "en": "Maybe. Or maybe we're just [[drift-apart|drifting apart]]. She moved to another city last year.",
+        "tr": "Belki. Ya da belki zamanla uzaklaşıyoruz. Geçen yıl başka şehre taşındı."
+      },
+      {
+        "speaker": "A",
+        "en": "Give her [[benefit-of-the-doubt|the benefit of the doubt]]. Send one last message without any pressure.",
+        "tr": "Şüpheyi onun lehine yorumla. Hiç baskı yapmadan son bir mesaj gönder."
+      },
+      {
+        "speaker": "B",
+        "en": "Like what?",
+        "tr": "Mesela ne?"
+      },
+      {
+        "speaker": "A",
+        "en": "\"I miss you. No need to reply, just know I'm here if you need me.\"",
+        "tr": "\"Seni özledim. Cevap vermene gerek yok, sadece ihtiyacın olursa burada olduğumu bil.\""
+      },
+      {
+        "speaker": "B",
+        "en": "That's kind. And if she doesn't answer?",
+        "tr": "Bu çok nazik. Peki ya cevap vermezse?"
+      },
+      {
+        "speaker": "A",
+        "en": "Then you've done your part. The rest is up to her.",
+        "tr": "O zaman sen üzerine düşeni yapmış olursun. Gerisi ona kalmış."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Selin ne zamandır cevap vermiyor?",
+        "options": [
+          "İki haftadır",
+          "İki aydır",
+          "Bir yıldır"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Elif'e göre Selin neden cevap vermiyor olabilir?",
+        "options": [
+          "Kızgın olduğu için",
+          "Zor bir şey yaşıyor olabileceği için",
+          "Numarasını değiştirdiği için"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Elif ne öneriyor?",
+        "options": [
+          "Selin'in evine gitmeyi",
+          "Baskısız son bir mesaj göndermeyi",
+          "Onu engellemeyi"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-06",
+    "placeId": "drama",
+    "titleTr": "Ayrılık",
+    "level": "B2",
+    "speakers": {
+      "A": "Sevgilin Alex",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Can we talk? There's something I need to say.",
+        "tr": "Konuşabilir miyiz? Söylemem gereken bir şey var."
+      },
+      {
+        "speaker": "B",
+        "en": "That sounds serious. What's going on?",
+        "tr": "Ciddi görünüyor. Ne oluyor?"
+      },
+      {
+        "speaker": "A",
+        "en": "I've been thinking a lot, and I don't think this is working anymore.",
+        "tr": "Çok düşündüm ve bunun artık yürüdüğünü sanmıyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "Are you [[break-up|breaking up]] with me?",
+        "tr": "Benden ayrılıyor musun?"
+      },
+      {
+        "speaker": "A",
+        "en": "I think so. I'm sorry. [[not-you-its-me|It's not you, it's me]].",
+        "tr": "Sanırım evet. Üzgünüm. Sorun sende değil, bende."
+      },
+      {
+        "speaker": "B",
+        "en": "Please don't say that. Just tell me the truth.",
+        "tr": "Lütfen bunu söyleme. Sadece doğruyu söyle."
+      },
+      {
+        "speaker": "A",
+        "en": "OK. The truth is, we want different things. You want to stay here, and I want to move abroad.",
+        "tr": "Tamam. Doğrusu şu: farklı şeyler istiyoruz. Sen burada kalmak istiyorsun, ben yurt dışına taşınmak istiyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "We could have talked about it.",
+        "tr": "Bunu konuşabilirdik."
+      },
+      {
+        "speaker": "A",
+        "en": "We did, many times. We always ended up in the same place.",
+        "tr": "Konuştuk, defalarca. Hep aynı yere vardık."
+      },
+      {
+        "speaker": "B",
+        "en": "I guess you're right. It still hurts, though.",
+        "tr": "Sanırım haklısın. Yine de acıtıyor."
+      },
+      {
+        "speaker": "A",
+        "en": "I know. I really care about you. I just think it's better if we [[part-ways|part ways]] now, as friends.",
+        "tr": "Biliyorum. Seni gerçekten önemsiyorum. Sadece şimdi arkadaş olarak yollarımızı ayırmamızın daha iyi olduğunu düşünüyorum."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Alex neden ayrılmak istiyor?",
+        "options": [
+          "Başka birini sevdiği için",
+          "Farklı şeyler istedikleri için",
+          "Kavga ettikleri için"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Alex ne yapmak istiyor?",
+        "options": [
+          "Burada kalmak",
+          "Yurt dışına taşınmak",
+          "Evlenmek"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "\"It's not you, it's me\" cümlesine nasıl tepki veriliyor?",
+        "options": [
+          "Kabul ediliyor",
+          "Doğrunun söylenmesi isteniyor",
+          "Gülünüyor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-07",
+    "placeId": "drama",
+    "titleTr": "Aile tatili gerginliği",
+    "level": "B2",
+    "speakers": {
+      "A": "Ağabeyin Murat",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Mum says you're not coming to the family holiday this year. Is that because of me?",
+        "tr": "Annem bu yıl aile tatiline gelmeyeceğini söylüyor. Benim yüzümden mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly? A bit. You still haven't apologised for what you said at the wedding.",
+        "tr": "Açıkçası mı? Biraz. Düğünde söylediklerin için hâlâ özür dilemedin."
+      },
+      {
+        "speaker": "A",
+        "en": "The wedding? That was a year ago! You're still [[hold-a-grudge|holding a grudge]]?",
+        "tr": "Düğün mü? Bu bir yıl önceydi! Hâlâ kin mi tutuyorsun?"
+      },
+      {
+        "speaker": "B",
+        "en": "You called my job a joke in front of everyone.",
+        "tr": "Herkesin önünde işime şaka dedin."
+      },
+      {
+        "speaker": "A",
+        "en": "It was a joke! You're [[blow-out-of-proportion|blowing it out of proportion]].",
+        "tr": "Şakaydı! Büyütüyorsun."
+      },
+      {
+        "speaker": "B",
+        "en": "Maybe to you. To me, it felt like you don't respect what I do.",
+        "tr": "Sana göre belki. Bana işimi saymıyormuşsun gibi geldi."
+      },
+      {
+        "speaker": "A",
+        "en": "I... didn't realise it hurt that much.",
+        "tr": "Ben... bu kadar incittiğini fark etmemiştim."
+      },
+      {
+        "speaker": "B",
+        "en": "That's why I'm telling you now. I don't want this to ruin the holiday.",
+        "tr": "Bu yüzden şimdi söylüyorum. Bunun tatili mahvetmesini istemiyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "OK. I'm sorry. Really. It was a stupid thing to say.",
+        "tr": "Tamam. Özür dilerim. Gerçekten. Söylenecek aptalca bir şeydi."
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you. I'm glad we could [[clear-the-air|clear the air]].",
+        "tr": "Teşekkürler. Aradaki havayı temizleyebildiğimize sevindim."
+      },
+      {
+        "speaker": "A",
+        "en": "So... you're coming to the holiday?",
+        "tr": "Yani... tatile geliyor musun?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes. But you're cooking the first night.",
+        "tr": "Evet. Ama ilk akşam yemeği sen yapıyorsun."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sen neden tatile gelmek istemiyordun?",
+        "options": [
+          "Paran yoktu",
+          "Murat düğünde söyledikleri için özür dilememişti",
+          "İşin vardı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Murat düğünde ne yapmıştı?",
+        "options": [
+          "Geç kalmıştı",
+          "Herkesin önünde işine şaka demişti",
+          "Konuşma yapmamıştı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sonunda ne oluyor?",
+        "options": [
+          "Tatil iptal ediliyor",
+          "Murat özür diliyor ve tatile gidiyorsun",
+          "Annen araya giriyor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-08",
+    "placeId": "drama",
+    "titleTr": "Ev işleri ve kırgınlık",
+    "level": "C1",
+    "speakers": {
+      "A": "Partnerin Daniel",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Daniel, can I [[off-my-chest|get something off my chest]]? It's been bothering me for weeks.",
+        "tr": "Daniel, içimi dökebilir miyim? Haftalardır beni rahatsız ediyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Of course. What is it?",
+        "tr": "Elbette. Nedir?"
+      },
+      {
+        "speaker": "B",
+        "en": "I feel like you [[take-for-granted|take for granted]] everything I do at home. The cooking, the shopping, the bills.",
+        "tr": "Evde yaptığım her şeyi hazır bulduğunu hissediyorum. Yemek, alışveriş, faturalar."
+      },
+      {
+        "speaker": "A",
+        "en": "That's not true. I always say thank you.",
+        "tr": "Bu doğru değil. Her zaman teşekkür ederim."
+      },
+      {
+        "speaker": "B",
+        "en": "Saying thank you is nice, but I don't need thanks. I need help. I'm exhausted.",
+        "tr": "Teşekkür etmek güzel ama teşekküre değil yardıma ihtiyacım var. Bitkinim."
+      },
+      {
+        "speaker": "A",
+        "en": "I didn't know you felt this way. Why didn't you say something earlier?",
+        "tr": "Böyle hissettiğini bilmiyordum. Neden daha önce bir şey söylemedin?"
+      },
+      {
+        "speaker": "B",
+        "en": "Because whenever I mention it, you get defensive, and I end up [[walk-on-eggshells|walking on eggshells]].",
+        "tr": "Çünkü ne zaman bahsetsem savunmaya geçiyorsun ve ben de kendimi diken üstünde buluyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "That's fair. I do get defensive. I'm sorry.",
+        "tr": "Haklısın. Gerçekten savunmaya geçiyorum. Özür dilerim."
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you for hearing me. Can we make a plan together?",
+        "tr": "Beni dinlediğin için teşekkürler. Birlikte bir plan yapabilir miyiz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes. What if I take over the shopping and the bills completely?",
+        "tr": "Evet. Alışverişi ve faturaları tamamen ben üstlensem nasıl olur?"
+      },
+      {
+        "speaker": "B",
+        "en": "And we take turns cooking?",
+        "tr": "Yemeği de sırayla mı yaparız?"
+      },
+      {
+        "speaker": "A",
+        "en": "Deal. Let's [[meet-halfway|meet halfway]] on everything else and check in every Sunday.",
+        "tr": "Anlaştık. Geri kalan her şeyde orta yolu bulalım ve her pazar durumu konuşalım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sen neden rahatsızsın?",
+        "options": [
+          "Daniel çok geç geliyor",
+          "Evde yaptıkların hazır bulunuyor",
+          "Para tartışması"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Neden daha önce söylememiştin?",
+        "options": [
+          "Unutmuştun",
+          "Daniel savunmaya geçtiği için",
+          "Önemli bulmamıştın"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Daniel ne üstleniyor?",
+        "options": [
+          "Yemeği",
+          "Alışverişi ve faturaları",
+          "Temizliği"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-09",
+    "placeId": "drama",
+    "titleTr": "Kayınvalide araya girince",
+    "level": "C1",
+    "speakers": {
+      "A": "Eşin Ayşe",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "My mum called again. She thinks we should send our son to a private school.",
+        "tr": "Annem yine aradı. Oğlumuzu özel okula göndermemiz gerektiğini düşünüyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Again? We've already decided on the local school.",
+        "tr": "Yine mi? Mahalle okuluna çoktan karar verdik."
+      },
+      {
+        "speaker": "A",
+        "en": "I know, but she keeps [[butt-in|butting in]]. She even offered to pay.",
+        "tr": "Biliyorum ama sürekli araya giriyor. Ödemeyi bile teklif etti."
+      },
+      {
+        "speaker": "B",
+        "en": "That's generous, but it's our decision. Every time she visits, I have to [[bite-your-tongue|bite my tongue]].",
+        "tr": "Cömertçe ama bu bizim kararımız. Her ziyaretinde dilimi ısırmak zorunda kalıyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "I appreciate that. I know she can be a lot.",
+        "tr": "Bunun için teşekkür ederim. Bazen fazla olabildiğini biliyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "I don't want to fight with her. I just think we need to [[set-boundaries|set some boundaries]].",
+        "tr": "Onunla kavga etmek istemiyorum. Sadece bazı sınırlar koymamız gerektiğini düşünüyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Like what?",
+        "tr": "Mesela ne?"
+      },
+      {
+        "speaker": "B",
+        "en": "Big decisions about our son are ours. We can listen to her advice, but she has to respect our choice.",
+        "tr": "Oğlumuzla ilgili büyük kararlar bizim. Tavsiyesini dinleyebiliriz ama seçimimize saygı duymalı."
+      },
+      {
+        "speaker": "A",
+        "en": "You're right. And it should come from me, not you. She's my mother.",
+        "tr": "Haklısın. Ve bunu sen değil ben söylemeliyim. O benim annem."
+      },
+      {
+        "speaker": "B",
+        "en": "I think that would be much better.",
+        "tr": "Bence bu çok daha iyi olur."
+      },
+      {
+        "speaker": "A",
+        "en": "I'll call her tonight. Kindly, but clearly.",
+        "tr": "Bu akşam onu ararım. Nazikçe ama net bir şekilde."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kayınvalide neyi istiyor?",
+        "options": [
+          "Taşınmanızı",
+          "Torununun özel okula gitmesini",
+          "Daha sık ziyaret"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen ne öneriyorsun?",
+        "options": [
+          "Onunla hiç konuşmamayı",
+          "Sınır koymayı",
+          "Özel okulu kabul etmeyi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sonunda annesiyle kim konuşacak?",
+        "options": [
+          "Sen",
+          "Ayşe",
+          "İkiniz birlikte"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-10",
+    "placeId": "drama",
+    "titleTr": "Davet edilmemek",
+    "level": "C1",
+    "speakers": {
+      "A": "Eski iş arkadaşın Pınar",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "I heard you're upset that you weren't invited to my wedding.",
+        "tr": "Düğünüme davet edilmediğin için üzgün olduğunu duydum."
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, yes. Everyone from our old team was there except me. I felt [[left-out|left out]].",
+        "tr": "Açıkçası evet. Eski ekibimizden ben hariç herkes oradaydı. Dışlanmış hissettim."
+      },
+      {
+        "speaker": "A",
+        "en": "I'm really sorry. We had a strict limit of fifty guests, and it was an impossible choice.",
+        "tr": "Gerçekten çok üzgünüm. Elli misafirlik katı bir sınırımız vardı ve imkânsız bir seçimdi."
+      },
+      {
+        "speaker": "B",
+        "en": "But I thought we were close.",
+        "tr": "Ama yakın olduğumuzu düşünüyordum."
+      },
+      {
+        "speaker": "A",
+        "en": "We are! That's why I'm here. And I heard you've been giving me [[silent-treatment|the silent treatment]] at the gym.",
+        "tr": "Öyleyiz! Bu yüzden buradayım. Spor salonunda da benimle küs durduğunu duydum."
+      },
+      {
+        "speaker": "B",
+        "en": "I... wasn't sure what to say to you. Maybe I [[overreact|overreacted]].",
+        "tr": "Ben... sana ne diyeceğimi bilemedim. Belki aşırı tepki verdim."
+      },
+      {
+        "speaker": "A",
+        "en": "I understand why you were hurt. I should have called you before the invitations went out to explain.",
+        "tr": "Neden kırıldığını anlıyorum. Davetiyeler gitmeden önce seni arayıp açıklamalıydım."
+      },
+      {
+        "speaker": "B",
+        "en": "That would have helped a lot.",
+        "tr": "Bu çok işe yarardı."
+      },
+      {
+        "speaker": "A",
+        "en": "Can I invite you to dinner? I'll show you the photos, and you can tell me how badly the speeches went.",
+        "tr": "Seni yemeğe davet edebilir miyim? Sana fotoğrafları gösteririm, sen de konuşmaların ne kadar kötü geçtiğini söylersin."
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, I'd like that. [[no-hard-feelings|No hard feelings]].",
+        "tr": "Ha, çok isterim. Kırgınlık yok."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Neden kırılmıştın?",
+        "options": [
+          "Pınar borcunu ödemedi",
+          "Düğüne sadece sen davet edilmemiştin",
+          "Pınar işten ayrıldı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Pınar'ın açıklaması ne?",
+        "options": [
+          "Unutmuş",
+          "Elli kişilik katı bir misafir sınırı vardı",
+          "Adresini bilmiyormuş"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Pınar ne yapmalıydı?",
+        "options": [
+          "Seni de davet etmeliydi",
+          "Davetiyelerden önce arayıp açıklamalıydı",
+          "Düğünü ertelemeliydi"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-11",
+    "placeId": "drama",
+    "titleTr": "Arkadaşa borç",
+    "level": "C1",
+    "speakers": {
+      "A": "Arkadaşın Emre",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, sorry to [[put-on-the-spot|put you on the spot]], but could you lend me three hundred euros until next month?",
+        "tr": "Selam, seni zor durumda bıraktığım için kusura bakma ama gelecek aya kadar bana üç yüz avro borç verebilir misin?"
+      },
+      {
+        "speaker": "B",
+        "en": "Hmm. Can I be honest with you?",
+        "tr": "Hımm. Seninle dürüst olabilir miyim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Of course.",
+        "tr": "Tabii."
+      },
+      {
+        "speaker": "B",
+        "en": "Last year I lent you two hundred, and you never [[pay-back|paid me back]].",
+        "tr": "Geçen yıl sana iki yüz vermiştim ve hiç geri ödemedin."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh. I completely forgot about that. I thought it was fine.",
+        "tr": "Ah. Bunu tamamen unutmuşum. Sorun olmadığını düşünmüştüm."
+      },
+      {
+        "speaker": "B",
+        "en": "It's not about the money, really. [[its-the-principle|It's the principle]].",
+        "tr": "Mesele aslında para değil. Prensip meselesi."
+      },
+      {
+        "speaker": "A",
+        "en": "You're right. That was careless of me. I'll pay you back the two hundred first, this month.",
+        "tr": "Haklısın. Bu benim dikkatsizliğimdi. Önce iki yüzü bu ay geri öderim."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. I appreciate that.",
+        "tr": "Teşekkürler. Bunu takdir ediyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "And forget the new loan. I'll find another way.",
+        "tr": "Yeni borcu da unut. Başka bir yol bulurum."
+      },
+      {
+        "speaker": "B",
+        "en": "If it's really an emergency, let's talk again after that. I want to help, I just don't want money to come between us.",
+        "tr": "Gerçekten acil bir durumsa ondan sonra tekrar konuşalım. Yardım etmek istiyorum, sadece paranın aramıza girmesini istemiyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "That's fair. Thanks for being straight with me.",
+        "tr": "Haklısın. Benimle açık konuştuğun için teşekkürler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Emre ne kadar istiyor?",
+        "options": [
+          "İki yüz avro",
+          "Üç yüz avro",
+          "Bin avro"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Senin tereddüdünün sebebi ne?",
+        "options": [
+          "Paran yok",
+          "Geçen yılki iki yüz avro hiç geri ödenmedi",
+          "Emre'ye güvenmiyorsun"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Emre ne yapmaya karar veriyor?",
+        "options": [
+          "Yine de borç istiyor",
+          "Önce eski borcu ödüyor, yeni borcu istemiyor",
+          "Başka bir arkadaştan istiyor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-p1",
+    "kind": "podcast",
+    "placeId": "drama",
+    "titleTr": "Ev arkadaşıyla yaşamanın kuralları",
+    "level": "B2",
+    "speakers": {
+      "A": "Sunucu Lily",
+      "B": "Sunucu Sam"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi everyone, welcome to Real Life English. I'm Lily.",
+        "tr": "Herkese merhaba, Real Life English'e hoş geldiniz. Ben Lily."
+      },
+      {
+        "speaker": "B",
+        "en": "And I'm Sam. Today we're talking about something that causes a lot of drama: living with flatmates.",
+        "tr": "Ben de Sam. Bugün çok fazla drama yaratan bir şeyden bahsediyoruz: ev arkadaşlarıyla yaşamak."
+      },
+      {
+        "speaker": "A",
+        "en": "I've had eleven flatmates in my life. Some were wonderful, and some... less wonderful.",
+        "tr": "Hayatımda on bir ev arkadaşım oldu. Bazıları harikaydı, bazıları... o kadar da değil."
+      },
+      {
+        "speaker": "B",
+        "en": "What was the worst?",
+        "tr": "En kötüsü neydi?"
+      },
+      {
+        "speaker": "A",
+        "en": "A guy who ate my food and then said, \"I thought it was shared.\" Every week.",
+        "tr": "Yemeğimi yiyip sonra \"Ortak sanmıştım\" diyen biri. Her hafta."
+      },
+      {
+        "speaker": "B",
+        "en": "Classic! That would really [[get-on-my-nerves|get on my nerves]].",
+        "tr": "Klasik! Bu gerçekten sinirimi bozardı."
+      },
+      {
+        "speaker": "A",
+        "en": "It did. So, rule number one: agree on the basics before you move in.",
+        "tr": "Bozdu. O yüzden bir numaralı kural: taşınmadan önce temel konularda anlaşın."
+      },
+      {
+        "speaker": "B",
+        "en": "Like what?",
+        "tr": "Mesela ne?"
+      },
+      {
+        "speaker": "A",
+        "en": "Food, cleaning, guests, noise and bills. Ideally [[in-writing|in writing]].",
+        "tr": "Yemek, temizlik, misafirler, gürültü ve faturalar. İdeal olarak yazılı olarak."
+      },
+      {
+        "speaker": "B",
+        "en": "In writing? Isn't that a bit too formal for friends?",
+        "tr": "Yazılı mı? Arkadaşlar için biraz fazla resmî değil mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "It feels strange at first, but it saves friendships. A simple shared document is enough.",
+        "tr": "İlk başta tuhaf geliyor ama arkadaşlıkları kurtarıyor. Basit bir ortak belge yeter."
+      },
+      {
+        "speaker": "B",
+        "en": "OK. What about cleaning? That's where most fights start.",
+        "tr": "Tamam. Peki temizlik? Kavgaların çoğu orada başlıyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Make a rota and [[take-turns|take turns]]. Bathroom one week, kitchen the next.",
+        "tr": "Bir çizelge yapın ve sırayla yapın. Bir hafta banyo, sonraki hafta mutfak."
+      },
+      {
+        "speaker": "B",
+        "en": "And if someone doesn't do their part?",
+        "tr": "Peki biri üzerine düşeni yapmazsa?"
+      },
+      {
+        "speaker": "A",
+        "en": "Talk early. Don't wait until you're completely [[fed-up|fed up]], because then you'll explode.",
+        "tr": "Erken konuşun. Tamamen bıkana kadar beklemeyin, çünkü o zaman patlarsınız."
+      },
+      {
+        "speaker": "B",
+        "en": "That's so true. People wait for weeks and then have a huge fight about a cup.",
+        "tr": "Çok doğru. İnsanlar haftalarca bekleyip sonra bir bardak yüzünden büyük kavga ediyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. Small problems are easy to fix when they're small.",
+        "tr": "Aynen. Küçük sorunlar küçükken düzeltmesi kolaydır."
+      },
+      {
+        "speaker": "B",
+        "en": "What about guests? My last flatmate's boyfriend basically lived with us.",
+        "tr": "Peki misafirler? Son ev arkadaşımın sevgilisi resmen bizimle yaşıyordu."
+      },
+      {
+        "speaker": "A",
+        "en": "Ha, very common. Agree on a limit, like no more than two nights a week, and you have to [[set-boundaries|set boundaries]] early.",
+        "tr": "Ha, çok yaygın. Haftada en fazla iki gece gibi bir sınırda anlaşın ve sınırları erken koymanız gerekir."
+      },
+      {
+        "speaker": "B",
+        "en": "And noise?",
+        "tr": "Peki gürültü?"
+      },
+      {
+        "speaker": "A",
+        "en": "Quiet hours after eleven on weekdays. And headphones are your best friend.",
+        "tr": "Hafta içi saat on birden sonra sessiz saatler. Bir de kulaklık en iyi arkadaşınız."
+      },
+      {
+        "speaker": "B",
+        "en": "Any tips for bills?",
+        "tr": "Faturalar için tavsiyen var mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Use an app to split them. No one should have to chase money.",
+        "tr": "Bölüşmek için bir uygulama kullanın. Kimse para peşinde koşmak zorunda kalmamalı."
+      },
+      {
+        "speaker": "A",
+        "en": "And if things go really wrong, talk face to face, not by text. Messages sound much colder than you mean them.",
+        "tr": "Bir de işler gerçekten kötüye giderse mesajla değil yüz yüze konuşun. Mesajlar kastettiğinizden çok daha soğuk duyulur."
+      },
+      {
+        "speaker": "B",
+        "en": "That's a great point. I once had a whole argument by text with someone in the next room.",
+        "tr": "Harika bir nokta. Bir keresinde yan odadaki biriyle bütün bir tartışmayı mesajla yapmıştım."
+      },
+      {
+        "speaker": "B",
+        "en": "And finally, how do you stay friends?",
+        "tr": "Ve son olarak, nasıl arkadaş kalırsınız?"
+      },
+      {
+        "speaker": "A",
+        "en": "Do something fun together sometimes. Cook a meal, watch a film. You're not just sharing rent, you're sharing a life.",
+        "tr": "Ara sıra birlikte eğlenceli bir şey yapın. Yemek pişirin, film izleyin. Sadece kirayı değil, bir hayatı paylaşıyorsunuz."
+      },
+      {
+        "speaker": "B",
+        "en": "That's lovely. Thanks, Lily.",
+        "tr": "Çok güzel. Teşekkürler Lily."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks for listening, everyone!",
+        "tr": "Dinlediğiniz için herkese teşekkürler!"
+      },
+      {
+        "speaker": "B",
+        "en": "See you next week.",
+        "tr": "Gelecek hafta görüşürüz."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Lily'nin en kötü ev arkadaşı ne yapıyormuş?",
+        "options": [
+          "Gece geç saatte müzik açıyormuş",
+          "Yemeğini yiyip \"ortak sanmıştım\" diyormuş",
+          "Kirayı ödemiyormuş"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Lily kuralların nasıl olmasını öneriyor?",
+        "options": [
+          "Sözlü",
+          "Yazılı",
+          "Hiç kural olmamasını"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Bir sorun olduğunda ne yapılmalı?",
+        "options": [
+          "Tamamen bıkana kadar beklemek",
+          "Erken konuşmak",
+          "Ev sahibine şikâyet etmek"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Misafirler için önerilen sınır ne?",
+        "options": [
+          "Hiç misafir yok",
+          "Haftada en fazla iki gece",
+          "Sadece hafta sonları"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Faturalar için öneri ne?",
+        "options": [
+          "Bir kişinin ödemesi",
+          "Bölüşmek için uygulama kullanmak",
+          "Nakit ödemek"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-p2",
+    "kind": "podcast",
+    "placeId": "drama",
+    "titleTr": "Arkadaşlıklar neden biter?",
+    "level": "C1",
+    "speakers": {
+      "A": "Sunucu Lily",
+      "B": "Sunucu Sam"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Welcome to Real Life English. Today's topic is a little sad, but very common: why friendships end.",
+        "tr": "Real Life English'e hoş geldiniz. Bugünün konusu biraz hüzünlü ama çok yaygın: arkadaşlıklar neden biter."
+      },
+      {
+        "speaker": "B",
+        "en": "I think everyone has at least one friend they lost and never really understood why.",
+        "tr": "Bence herkesin en az bir kaybettiği ve nedenini hiç tam anlamadığı bir arkadaşı vardır."
+      },
+      {
+        "speaker": "A",
+        "en": "Absolutely. And interestingly, most friendships don't end with a big fight.",
+        "tr": "Kesinlikle. İlginç olan şu ki çoğu arkadaşlık büyük bir kavgayla bitmez."
+      },
+      {
+        "speaker": "B",
+        "en": "They just fade.",
+        "tr": "Sadece solup gider."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. People [[drift-apart|drift apart]]. Someone moves, changes jobs, has a baby, and suddenly you haven't spoken in a year.",
+        "tr": "Aynen. İnsanlar zamanla uzaklaşır. Biri taşınır, iş değiştirir, bebeği olur ve bir anda bir yıldır konuşmamışsınızdır."
+      },
+      {
+        "speaker": "B",
+        "en": "That's happened to me. No one did anything wrong. Life just got busy.",
+        "tr": "Benim de başıma geldi. Kimse yanlış bir şey yapmadı. Hayat sadece yoğunlaştı."
+      },
+      {
+        "speaker": "A",
+        "en": "Researchers say friendships need regular contact to survive. Even a short message every few weeks makes a difference.",
+        "tr": "Araştırmacılar arkadaşlıkların ayakta kalmak için düzenli temasa ihtiyaç duyduğunu söylüyor. Birkaç haftada bir kısa bir mesaj bile fark yaratıyor."
+      },
+      {
+        "speaker": "B",
+        "en": "What about the opposite: friends who suddenly disappear?",
+        "tr": "Peki tersi: aniden ortadan kaybolan arkadaşlar?"
+      },
+      {
+        "speaker": "A",
+        "en": "Ah, being [[ghost|ghosted]]. It's very painful, because you don't get an explanation.",
+        "tr": "Ah, ghostlanmak. Çok acı verici, çünkü bir açıklama almıyorsun."
+      },
+      {
+        "speaker": "B",
+        "en": "And your brain fills the silence with the worst possible stories.",
+        "tr": "Ve beynin sessizliği olabilecek en kötü hikâyelerle dolduruyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. That's why I always say: give them [[benefit-of-the-doubt|the benefit of the doubt]] at first. Often, the reason has nothing to do with you.",
+        "tr": "Aynen. Bu yüzden hep şunu derim: önce şüpheyi onların lehine yorumla. Çoğu zaman sebebin seninle hiçbir ilgisi yoktur."
+      },
+      {
+        "speaker": "B",
+        "en": "Like depression, or a crisis at home.",
+        "tr": "Depresyon ya da evde bir kriz gibi."
+      },
+      {
+        "speaker": "A",
+        "en": "Right. People sometimes disappear because they're ashamed, not because they're angry.",
+        "tr": "Doğru. İnsanlar bazen kızgın oldukları için değil, utandıkları için ortadan kaybolur."
+      },
+      {
+        "speaker": "B",
+        "en": "That changes how you see it.",
+        "tr": "Bu, olaya bakışını değiştiriyor."
+      },
+      {
+        "speaker": "A",
+        "en": "Then there are friendships that end because of one event that was never discussed.",
+        "tr": "Bir de hiç konuşulmamış tek bir olay yüzünden biten arkadaşlıklar var."
+      },
+      {
+        "speaker": "B",
+        "en": "And someone [[hold-a-grudge|holds a grudge]] for years.",
+        "tr": "Ve biri yıllarca kin tutar."
+      },
+      {
+        "speaker": "A",
+        "en": "Yes. Usually, a ten-minute honest conversation could have saved it.",
+        "tr": "Evet. Genelde on dakikalık dürüst bir konuşma onu kurtarabilirdi."
+      },
+      {
+        "speaker": "B",
+        "en": "So, what makes a friendship last?",
+        "tr": "Peki bir arkadaşlığı uzun ömürlü yapan ne?"
+      },
+      {
+        "speaker": "A",
+        "en": "Three things, I think. Regular contact, honesty when something is wrong, and being there when it matters.",
+        "tr": "Bence üç şey. Düzenli temas, bir şey ters gittiğinde dürüstlük ve önemli olduğunda orada olmak."
+      },
+      {
+        "speaker": "B",
+        "en": "[[be-there-for|Being there for]] people in hard times.",
+        "tr": "Zor zamanlarda insanların yanında olmak."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. People remember who showed up when things were bad.",
+        "tr": "Aynen. İnsanlar işler kötüyken kimin geldiğini hatırlar."
+      },
+      {
+        "speaker": "B",
+        "en": "And is it ever OK to end a friendship on purpose?",
+        "tr": "Peki bir arkadaşlığı bilerek bitirmek hiç doğru olur mu?"
+      },
+      {
+        "speaker": "A",
+        "en": "Definitely. If someone always makes you feel bad about yourself, that's not a friendship, it's a habit.",
+        "tr": "Kesinlikle. Biri sana sürekli kendini kötü hissettiriyorsa bu arkadaşlık değil, alışkanlıktır."
+      },
+      {
+        "speaker": "B",
+        "en": "Powerful. How should you do it, though?",
+        "tr": "Güçlü bir söz. Peki nasıl yapmalı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly and kindly, if you can. Don't ghost them. Do what you'd want someone to do for you.",
+        "tr": "Mümkünse dürüst ve nazikçe. Onları ghostlama. Birinin sana yapmasını isteyeceğin şeyi yap."
+      },
+      {
+        "speaker": "B",
+        "en": "And if you're the one who disappeared?",
+        "tr": "Peki ortadan kaybolan sensen?"
+      },
+      {
+        "speaker": "A",
+        "en": "Then reach out first. A simple \"I'm sorry I went quiet\" opens the door again.",
+        "tr": "O zaman ilk adımı sen at. Basit bir \"Sessizleştiğim için özür dilerim\" kapıyı yeniden açar."
+      },
+      {
+        "speaker": "B",
+        "en": "Great advice. So, listeners, maybe send a message to an old friend today.",
+        "tr": "Harika tavsiye. Yani dinleyiciler, belki bugün eski bir arkadaşınıza mesaj atın."
+      },
+      {
+        "speaker": "A",
+        "en": "Just \"I was thinking of you.\" That's enough.",
+        "tr": "Sadece \"Seni düşünüyordum.\" Bu yeter."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks for listening!",
+        "tr": "Dinlediğiniz için teşekkürler!"
+      },
+      {
+        "speaker": "A",
+        "en": "Take care, everyone.",
+        "tr": "Herkese iyi bakın kendinize."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Lily'ye göre çoğu arkadaşlık nasıl biter?",
+        "options": [
+          "Büyük bir kavgayla",
+          "Zamanla solup giderek",
+          "Para yüzünden"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Arkadaşlığın ayakta kalması için ne gerekir?",
+        "options": [
+          "Pahalı hediyeler",
+          "Düzenli temas",
+          "Aynı şehirde yaşamak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "İnsanlar bazen neden ortadan kaybolur?",
+        "options": [
+          "Kızgın oldukları için",
+          "Utandıkları ya da zor bir şey yaşadıkları için",
+          "Sıkıldıkları için"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Lily'ye göre uzun ömürlü arkadaşlığın üç unsuru ne?",
+        "options": [
+          "Para, zaman, hediye",
+          "Düzenli temas, dürüstlük, zor zamanda yanında olmak",
+          "Ortak hobiler, tatil, komşuluk"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Bir arkadaşlığı bitirmek gerekirse nasıl yapılmalı?",
+        "options": [
+          "Ghostlayarak",
+          "Dürüst ve nazikçe",
+          "Başkalarına söyleyerek"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-p3",
+    "kind": "podcast",
+    "placeId": "drama",
+    "titleTr": "Gerçekten nasıl özür dilenir?",
+    "level": "B2",
+    "speakers": {
+      "A": "Sunucu Lily",
+      "B": "Sunucu Sam"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Welcome to Real Life English. Today, Sam, we're talking about apologies.",
+        "tr": "Real Life English'e hoş geldiniz. Sam, bugün özürlerden bahsediyoruz."
+      },
+      {
+        "speaker": "B",
+        "en": "Something I'm very experienced at.",
+        "tr": "Benim çok deneyimli olduğum bir konu."
+      },
+      {
+        "speaker": "A",
+        "en": "Ha! Me too. But most of us apologise badly.",
+        "tr": "Ha! Ben de. Ama çoğumuz kötü özür dileriz."
+      },
+      {
+        "speaker": "B",
+        "en": "What's a bad apology?",
+        "tr": "Kötü bir özür nedir?"
+      },
+      {
+        "speaker": "A",
+        "en": "\"I'm sorry if you were offended.\"",
+        "tr": "\"Kırıldıysan özür dilerim.\""
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh. That one's terrible.",
+        "tr": "Öf. O berbat."
+      },
+      {
+        "speaker": "A",
+        "en": "Because it's not really an apology. It puts the problem on the other person's feelings.",
+        "tr": "Çünkü aslında özür değil. Sorunu karşı tarafın duygularına yüklüyor."
+      },
+      {
+        "speaker": "B",
+        "en": "What else?",
+        "tr": "Başka?"
+      },
+      {
+        "speaker": "A",
+        "en": "\"I'm sorry, but…\" Everything after the \"but\" cancels the apology.",
+        "tr": "\"Özür dilerim ama…\" \"Ama\"dan sonra gelen her şey özrü iptal eder."
+      },
+      {
+        "speaker": "B",
+        "en": "So what does a good apology look like?",
+        "tr": "Peki iyi bir özür neye benziyor?"
+      },
+      {
+        "speaker": "A",
+        "en": "It starts clearly. Something like, [[owe-an-apology|\"I owe you an apology.\"]]",
+        "tr": "Net başlar. \"Sana bir özür borçluyum\" gibi bir şey."
+      },
+      {
+        "speaker": "B",
+        "en": "Then you say exactly what you did wrong?",
+        "tr": "Sonra tam olarak neyi yanlış yaptığını mı söylüyorsun?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, specifically. \"I was late, and I didn't call you.\" Not \"Mistakes were made.\"",
+        "tr": "Evet, açıkça. \"Geç kaldım ve seni aramadım.\" \"Hatalar yapıldı\" değil."
+      },
+      {
+        "speaker": "B",
+        "en": "So you [[take-responsibility|take responsibility]].",
+        "tr": "Yani sorumluluğu üstleniyorsun."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. [[no-excuses|No excuses]]. You can explain later, but not in the apology itself.",
+        "tr": "Aynen. Bahane yok. Sonra açıklayabilirsin ama özrün içinde değil."
+      },
+      {
+        "speaker": "B",
+        "en": "That's harder than it sounds. I always want to explain myself.",
+        "tr": "Bu kulağa geldiğinden daha zor. Ben hep kendimi açıklamak istiyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "We all do. But when you explain too much, the other person hears, \"It wasn't really my fault.\"",
+        "tr": "Hepimiz öyleyiz. Ama çok açıklayınca karşındaki \"Aslında benim suçum değildi\" duyuyor."
+      },
+      {
+        "speaker": "B",
+        "en": "OK. What comes next?",
+        "tr": "Tamam. Sonra ne geliyor?"
+      },
+      {
+        "speaker": "A",
+        "en": "Show you understand how they felt. \"I know you felt embarrassed in front of everyone.\"",
+        "tr": "Nasıl hissettiklerini anladığını göster. \"Herkesin önünde utandığını biliyorum.\""
+      },
+      {
+        "speaker": "B",
+        "en": "And then?",
+        "tr": "Sonra?"
+      },
+      {
+        "speaker": "A",
+        "en": "Offer to fix it. \"Let me [[make-it-up-to-you|make it up to you]],\" or \"What can I do to help?\"",
+        "tr": "Düzeltmeyi teklif et. \"Telafi etmeme izin ver\" ya da \"Yardım etmek için ne yapabilirim?\""
+      },
+      {
+        "speaker": "B",
+        "en": "And finally, don't do it again!",
+        "tr": "Ve son olarak, bir daha yapma!"
+      },
+      {
+        "speaker": "A",
+        "en": "That's the most important part. An apology without change is just words.",
+        "tr": "En önemli kısım bu. Değişmeyen bir özür sadece kelimelerdir."
+      },
+      {
+        "speaker": "B",
+        "en": "What if the other person isn't ready to forgive?",
+        "tr": "Peki karşındaki affetmeye hazır değilse?"
+      },
+      {
+        "speaker": "A",
+        "en": "Give them time. You can't control their reaction, only your apology.",
+        "tr": "Ona zaman ver. Onun tepkisini kontrol edemezsin, sadece kendi özrünü."
+      },
+      {
+        "speaker": "B",
+        "en": "And if both people did something wrong?",
+        "tr": "Peki ikisi de yanlış bir şey yaptıysa?"
+      },
+      {
+        "speaker": "A",
+        "en": "Someone has to go first. Be the one who does. It often helps you [[clear-the-air|clear the air]] much faster.",
+        "tr": "Biri önce davranmalı. O kişi sen ol. Bu çoğu zaman havayı çok daha hızlı temizlemene yardım eder."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. So, the formula: say it clearly, name the mistake, no excuses, show understanding, offer to fix it, and change.",
+        "tr": "Harika. Yani formül: net söyle, hatayı adlandır, bahane yok, anlayış göster, düzeltmeyi teklif et ve değiş."
+      },
+      {
+        "speaker": "A",
+        "en": "Perfect summary. Thanks for listening, everyone!",
+        "tr": "Mükemmel özet. Dinlediğiniz için herkese teşekkürler!"
+      },
+      {
+        "speaker": "B",
+        "en": "And I'm sorry this episode ended so soon.",
+        "tr": "Ve bu bölüm bu kadar çabuk bittiği için özür dilerim."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "\"I'm sorry if you were offended\" neden kötü bir özür?",
+        "options": [
+          "Çok kısa",
+          "Sorunu karşı tarafın duygularına yüklüyor",
+          "Çok resmî"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "\"I'm sorry, but…\" ile ilgili sorun ne?",
+        "options": [
+          "Kaba duyulur",
+          "\"Ama\"dan sonrası özrü iptal eder",
+          "Dilbilgisi yanlış"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "İyi bir özürde açıklamalar ne zaman yapılmalı?",
+        "options": [
+          "Özrün başında",
+          "Sonra, özrün içinde değil",
+          "Hiçbir zaman"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Lily'ye göre en önemli kısım ne?",
+        "options": [
+          "Hediye vermek",
+          "Davranışı değiştirmek",
+          "Uzun konuşmak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "İki taraf da hatalıysa ne yapılmalı?",
+        "options": [
+          "Beklemek",
+          "Önce davranan sen olmalısın",
+          "Üçüncü bir kişiye sormak"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "drama-p4",
+    "kind": "podcast",
+    "placeId": "drama",
+    "titleTr": "Hayır demeyi öğrenmek",
+    "level": "C1",
+    "speakers": {
+      "A": "Sunucu Lily",
+      "B": "Sunucu Sam"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Welcome back to Real Life English. Sam, can I ask you a favour?",
+        "tr": "Real Life English'e tekrar hoş geldiniz. Sam, senden bir iyilik isteyebilir miyim?"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course! Anything!",
+        "tr": "Tabii! Her şey!"
+      },
+      {
+        "speaker": "A",
+        "en": "Ha, and that's exactly today's topic. Why is it so hard to say no?",
+        "tr": "Ha, bugünün konusu da tam olarak bu. Hayır demek neden bu kadar zor?"
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no, I walked right into that. Yes, I'm a classic [[people-pleaser|people-pleaser]].",
+        "tr": "Eyvah, tam tuzağa düştüm. Evet, ben herkesi memnun etmeye çalışan klasik biriyim."
+      },
+      {
+        "speaker": "A",
+        "en": "You're not alone. Many people say yes because they're afraid of disappointing others.",
+        "tr": "Yalnız değilsin. Birçok insan başkalarını hayal kırıklığına uğratmaktan korktuğu için evet der."
+      },
+      {
+        "speaker": "B",
+        "en": "Or because saying no feels rude.",
+        "tr": "Ya da hayır demek kaba geldiği için."
+      },
+      {
+        "speaker": "A",
+        "en": "Right. But here's the problem: every time you say yes to something you don't want, you say no to something you do want.",
+        "tr": "Doğru. Ama sorun şu: istemediğin bir şeye her evet dediğinde, istediğin bir şeye hayır demiş oluyorsun."
+      },
+      {
+        "speaker": "B",
+        "en": "Like your free time, or your sleep.",
+        "tr": "Boş zamanın ya da uykun gibi."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. And over time, people start to [[take-for-granted|take you for granted]].",
+        "tr": "Aynen. Ve zamanla insanlar seni hazır bulmaya başlar."
+      },
+      {
+        "speaker": "B",
+        "en": "That's true. At my old job, I always stayed late, and soon it was just expected.",
+        "tr": "Bu doğru. Eski işimde hep geç kalıyordum ve kısa sürede bu beklenen bir şey oldu."
+      },
+      {
+        "speaker": "A",
+        "en": "And you [[put-up-with|put up with]] it for how long?",
+        "tr": "Peki buna ne kadar katlandın?"
+      },
+      {
+        "speaker": "B",
+        "en": "Two years. Until I got sick from stress.",
+        "tr": "İki yıl. Stresten hastalanana kadar."
+      },
+      {
+        "speaker": "A",
+        "en": "That's what happens when we don't [[set-boundaries|set boundaries]]. So, how do you say no politely?",
+        "tr": "Sınır koymadığımızda olan bu. Peki kibarca nasıl hayır denir?"
+      },
+      {
+        "speaker": "B",
+        "en": "Tell us, please. I need this.",
+        "tr": "Lütfen anlat. Buna ihtiyacım var."
+      },
+      {
+        "speaker": "A",
+        "en": "First, you don't need a long explanation. \"I can't this time\" is a complete sentence.",
+        "tr": "Öncelikle uzun bir açıklamaya ihtiyacın yok. \"Bu sefer yapamam\" tam bir cümledir."
+      },
+      {
+        "speaker": "B",
+        "en": "Really? No reason at all?",
+        "tr": "Gerçekten mi? Hiç sebep göstermeden mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "You can give one if you want, but long excuses invite negotiation. \"But what if you did it on Sunday?\"",
+        "tr": "İstersen verebilirsin ama uzun bahaneler pazarlığa davetiye çıkarır. \"Ama pazar yapsan olmaz mı?\""
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, that's my mum exactly.",
+        "tr": "Ha, tam annem."
+      },
+      {
+        "speaker": "A",
+        "en": "Second, you can say no to the request but yes to the person. \"I can't help you move, but I can bring pizza.\"",
+        "tr": "İkincisi, isteğe hayır deyip kişiye evet diyebilirsin. \"Taşınmana yardım edemem ama pizza getirebilirim.\""
+      },
+      {
+        "speaker": "B",
+        "en": "I like that. It's kind but clear.",
+        "tr": "Bunu sevdim. Nazik ama net."
+      },
+      {
+        "speaker": "A",
+        "en": "Third, buy yourself time. \"Let me check my calendar and get back to you.\" It stops you from saying yes automatically.",
+        "tr": "Üçüncüsü, kendine zaman kazandır. \"Takvimime bakıp sana döneyim.\" Bu otomatik olarak evet demeni engeller."
+      },
+      {
+        "speaker": "B",
+        "en": "And what if someone tries to [[guilt-trip|guilt-trip]] you? \"After everything I've done for you…\"",
+        "tr": "Peki biri sana suçluluk duygusu yüklemeye çalışırsa? \"Senin için onca şey yaptıktan sonra…\""
+      },
+      {
+        "speaker": "A",
+        "en": "Stay calm and repeat your answer. You don't have to win the argument. You just have to not give in.",
+        "tr": "Sakin kal ve cevabını tekrarla. Tartışmayı kazanmak zorunda değilsin. Sadece pes etmemen gerekiyor."
+      },
+      {
+        "speaker": "B",
+        "en": "It sounds simple, but it's so hard in the moment.",
+        "tr": "Basit görünüyor ama o anda çok zor."
+      },
+      {
+        "speaker": "A",
+        "en": "And notice how you feel afterwards. Usually it's relief, not guilt.",
+        "tr": "Bir de sonrasında nasıl hissettiğine dikkat et. Genelde suçluluk değil, rahatlama olur."
+      },
+      {
+        "speaker": "B",
+        "en": "Relief. I like the sound of that.",
+        "tr": "Rahatlama. Kulağa hoş geliyor."
+      },
+      {
+        "speaker": "A",
+        "en": "It gets easier with practice. Start small, with people you trust.",
+        "tr": "Pratikle kolaylaşıyor. Güvendiğin insanlarla, küçük adımlarla başla."
+      },
+      {
+        "speaker": "B",
+        "en": "OK. Let me practise now. Lily, can you do the next episode alone?",
+        "tr": "Tamam. Şimdi pratik yapayım. Lily, sonraki bölümü tek başına yapabilir misin?"
+      },
+      {
+        "speaker": "A",
+        "en": "No.",
+        "tr": "Hayır."
+      },
+      {
+        "speaker": "B",
+        "en": "Ha! Perfect example. Thanks for listening, everyone.",
+        "tr": "Ha! Mükemmel örnek. Dinlediğiniz için herkese teşekkürler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sam kendini nasıl tanımlıyor?",
+        "options": [
+          "Kaba biri",
+          "Herkesi memnun etmeye çalışan biri",
+          "Çok meşgul biri"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Lily'ye göre istemediğin bir şeye evet dediğinde ne olur?",
+        "options": [
+          "Hiçbir şey",
+          "İstediğin bir şeye hayır demiş olursun",
+          "Daha mutlu olursun"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sam eski işinde neye iki yıl katlanmış?",
+        "options": [
+          "Düşük maaşa",
+          "Sürekli geç saate kadar kalmaya",
+          "Uzun yola"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Uzun bahanelerin sorunu ne?",
+        "options": [
+          "Zaman kaybı",
+          "Pazarlığa davetiye çıkarır",
+          "Yalan gibi durur"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Biri suçluluk duygusu yüklerse ne yapılmalı?",
+        "options": [
+          "Özür dileyip kabul etmek",
+          "Sakin kalıp cevabı tekrarlamak",
+          "Kavga etmek"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]
