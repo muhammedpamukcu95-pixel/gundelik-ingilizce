@@ -1,0 +1,508 @@
+[
+  {
+    "id": "does-this-go-to",
+    "kind": "pattern",
+    "text": "Does this bus go to …?",
+    "meaningTr": "Bu otobüs …'e gider mi?",
+    "noteTr": "Binmeden önce şoföre sormanın en kısa yolu. \"this train\", \"this line\" için de aynı kalıp.",
+    "example": {
+      "en": "Does this train go to the airport?",
+      "tr": "Bu tren havaalanına gider mi?"
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "how-many-stops",
+    "kind": "pattern",
+    "text": "How many stops is it?",
+    "meaningTr": "Kaç durak?",
+    "noteTr": "Ne zaman ineceğinizi bilmek için sorun.",
+    "example": {
+      "en": "How many stops is it to the city center?",
+      "tr": "Şehir merkezine kaç durak?"
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "get-off",
+    "kind": "phrasal_verb",
+    "text": "get off",
+    "meaningTr": "(araçtan) inmek",
+    "noteTr": "Otobüs, tren, metro için \"get off\", taksi/araba için \"get out of\" kullanılır. Binmek: \"get on\".",
+    "example": {
+      "en": "We need to get off at the next station.",
+      "tr": "Sonraki istasyonda inmemiz gerekiyor."
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "let-you-know",
+    "kind": "pattern",
+    "text": "I'll let you know",
+    "meaningTr": "Size haber veririm",
+    "noteTr": "Birine bilgi vereceğinizi söylemenin en yaygın yolu.",
+    "example": {
+      "en": "I'll let you know when I get home.",
+      "tr": "Eve varınca sana haber veririm."
+    },
+    "placeIds": [
+      "transit",
+      "work",
+      "social",
+      "phone"
+    ]
+  },
+  {
+    "id": "top-up",
+    "kind": "phrasal_verb",
+    "text": "top up",
+    "meaningTr": "(karta) para yüklemek",
+    "noteTr": "Ulaşım kartına ya da telefona bakiye yüklemek. ABD'de \"add money\" / \"reload\" da denir.",
+    "example": {
+      "en": "I need to top up my phone before the trip.",
+      "tr": "Yolculuktan önce telefonuma kontör yüklemem lazım."
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "tap-your-card",
+    "kind": "pattern",
+    "text": "tap your card",
+    "meaningTr": "kartı okutmak",
+    "noteTr": "Turnikede kartı okuyucuya dokundurmak.",
+    "example": {
+      "en": "Just tap your phone on the reader to pay.",
+      "tr": "Ödemek için telefonunuzu okuyucuya dokundurun yeter."
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "how-much-is-a",
+    "kind": "pattern",
+    "text": "How much is a …?",
+    "meaningTr": "Bir … ne kadar?",
+    "noteTr": "Fiyat sormanın temel kalıbı: \"How much is a ticket to …?\"",
+    "example": {
+      "en": "How much is a day pass?",
+      "tr": "Günlük bilet ne kadar?"
+    },
+    "placeIds": [
+      "transit",
+      "shopping",
+      "travel"
+    ]
+  },
+  {
+    "id": "transfer",
+    "kind": "pattern",
+    "text": "transfer / change (trains)",
+    "meaningTr": "aktarma yapmak",
+    "noteTr": "ABD'de \"transfer\", İngiltere'de \"change\" denir: \"Change at Victoria.\"",
+    "example": {
+      "en": "You have to transfer to the red line at Central.",
+      "tr": "Central'da kırmızı hatta aktarma yapmanız gerekiyor."
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "which-line",
+    "kind": "pattern",
+    "text": "Which line do I take?",
+    "meaningTr": "Hangi hatta binmeliyim?",
+    "noteTr": "Metroda doğru hattı sormak.",
+    "example": {
+      "en": "Which line do I take for the stadium?",
+      "tr": "Stadyum için hangi hatta binmeliyim?"
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "the-other-way",
+    "kind": "pattern",
+    "text": "going the other way",
+    "meaningTr": "ters yöne gitmek",
+    "noteTr": "Yanlış yöne giden araç için: \"This train is going the other way.\"",
+    "example": {
+      "en": "You're on the right line, but going the other way.",
+      "tr": "Doğru hattasınız ama ters yöne gidiyorsunuz."
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "where-to",
+    "kind": "pattern",
+    "text": "Where to?",
+    "meaningTr": "Nereye?",
+    "noteTr": "Taksi şoförünün ilk sorusu. Cevap: \"To the airport, please.\"",
+    "example": {
+      "en": "Hi, where to? — The central station, please.",
+      "tr": "Merhaba, nereye? — Merkez istasyonu lütfen."
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "drop-off",
+    "kind": "phrasal_verb",
+    "text": "drop (someone) off",
+    "meaningTr": "(birini bir yere) bırakmak",
+    "noteTr": "Taksiye: \"Can you drop me off here?\" Arkadaşa: \"I'll drop you off at home.\"",
+    "example": {
+      "en": "I can drop you off at the station on my way.",
+      "tr": "Yolumun üstünde seni istasyona bırakabilirim."
+    },
+    "placeIds": [
+      "transit",
+      "social"
+    ]
+  },
+  {
+    "id": "how-much-to",
+    "kind": "pattern",
+    "text": "How much is it to …?",
+    "meaningTr": "…'e ne kadar tutar?",
+    "noteTr": "Taksiye binmeden ücreti sormak.",
+    "example": {
+      "en": "How much is it to the old town?",
+      "tr": "Eski şehre ne kadar tutar?"
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "step-on-it",
+    "kind": "slang",
+    "text": "Step on it!",
+    "meaningTr": "Bas gaza! / Hızlı sür!",
+    "noteTr": "Acele ettiğinizde şoföre söylenir; şakacı ve gündelik. Kibar hali: \"Could you go a bit faster?\"",
+    "example": {
+      "en": "We're late, step on it!",
+      "tr": "Geç kaldık, bas gaza!"
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "stuck-in-traffic",
+    "kind": "pattern",
+    "text": "stuck in traffic",
+    "meaningTr": "trafiğe sıkışmak",
+    "noteTr": "Gecikme nedenini açıklamanın en yaygın yolu.",
+    "example": {
+      "en": "Sorry, I'm stuck in traffic, I'll be ten minutes late.",
+      "tr": "Kusura bakma, trafiğe sıkıştım, on dakika gecikeceğim."
+    },
+    "placeIds": [
+      "transit",
+      "work",
+      "phone"
+    ]
+  },
+  {
+    "id": "running-late",
+    "kind": "pattern",
+    "text": "I'm running late",
+    "meaningTr": "Geç kalıyorum",
+    "noteTr": "Henüz yoldayken geç kalacağınızı söylemek.",
+    "example": {
+      "en": "Start without me, I'm running late.",
+      "tr": "Bensiz başlayın, geç kalıyorum."
+    },
+    "placeIds": [
+      "transit",
+      "work",
+      "social",
+      "phone"
+    ]
+  },
+  {
+    "id": "in-a-hurry",
+    "kind": "pattern",
+    "text": "I'm in a hurry",
+    "meaningTr": "Acelem var",
+    "noteTr": "Acele ettiğinizi söylemek. \"No hurry\" = Acele yok.",
+    "example": {
+      "en": "Sorry, I can't talk now, I'm in a hurry.",
+      "tr": "Kusura bakma, şimdi konuşamam, acelem var."
+    },
+    "placeIds": [
+      "transit",
+      "social"
+    ]
+  },
+  {
+    "id": "would-you-like-to-sit",
+    "kind": "pattern",
+    "text": "Would you like to sit down?",
+    "meaningTr": "Oturmak ister misiniz?",
+    "noteTr": "Yaşlı, hamile ya da yorgun birine yer verirken kibar teklif.",
+    "example": {
+      "en": "Would you like to sit here? I'm getting off soon.",
+      "tr": "Buraya oturmak ister misiniz? Ben birazdan iniyorum."
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "this-is-my-stop",
+    "kind": "pattern",
+    "text": "This is my stop",
+    "meaningTr": "Benim durağım bu",
+    "noteTr": "Kalabalık araçta inmeye hazırlanırken söylenir.",
+    "example": {
+      "en": "Sorry, this is my stop, can I get past?",
+      "tr": "Pardon, benim durağım, geçebilir miyim?"
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "coming-through",
+    "kind": "pattern",
+    "text": "Excuse me, coming through",
+    "meaningTr": "Pardon, geçebilir miyim?",
+    "noteTr": "Kalabalıkta yol isterken çok yaygın, kibar ama doğal.",
+    "example": {
+      "en": "Excuse me, coming through, sorry!",
+      "tr": "Pardon, geçiyorum, kusura bakmayın!"
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "delayed",
+    "kind": "pattern",
+    "text": "… is delayed",
+    "meaningTr": "… rötarlı / gecikmeli",
+    "noteTr": "Tren, uçak ve otobüs anonslarında çok geçer. \"cancelled\" = iptal.",
+    "example": {
+      "en": "My flight is delayed by two hours.",
+      "tr": "Uçuşum iki saat rötarlı."
+    },
+    "placeIds": [
+      "transit",
+      "airport"
+    ]
+  },
+  {
+    "id": "missed-the",
+    "kind": "pattern",
+    "text": "I missed the …",
+    "meaningTr": "…'i kaçırdım",
+    "noteTr": "Otobüs, tren, uçak ya da toplantıyı kaçırmak.",
+    "example": {
+      "en": "I overslept and missed the bus.",
+      "tr": "Uyuyakaldım ve otobüsü kaçırdım."
+    },
+    "placeIds": [
+      "transit",
+      "airport",
+      "work"
+    ]
+  },
+  {
+    "id": "next-one",
+    "kind": "pattern",
+    "text": "When's the next one?",
+    "meaningTr": "Bir sonraki ne zaman?",
+    "noteTr": "Kaçırdığınız aracın bir sonrakini sormak.",
+    "example": {
+      "en": "The next one leaves in fifteen minutes.",
+      "tr": "Bir sonraki on beş dakika sonra kalkıyor."
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "rush-hour",
+    "kind": "pattern",
+    "text": "rush hour",
+    "meaningTr": "iş çıkış/giriş saati, trafiğin yoğun olduğu saat",
+    "noteTr": "Sabah ve akşam işe gidiş-geliş saatleri.",
+    "example": {
+      "en": "Avoid the subway during rush hour if you can.",
+      "tr": "Mümkünse yoğun saatte metroya binme."
+    },
+    "placeIds": [
+      "transit",
+      "work"
+    ]
+  },
+  {
+    "id": "packed",
+    "kind": "slang",
+    "text": "packed",
+    "meaningTr": "tıklım tıklım",
+    "noteTr": "\"very crowded\" yerine gündelik konuşmada çok kullanılır.",
+    "example": {
+      "en": "The restaurant was packed on Saturday night.",
+      "tr": "Restoran cumartesi akşamı tıklım tıklımdı."
+    },
+    "placeIds": [
+      "transit",
+      "social"
+    ]
+  },
+  {
+    "id": "like-sardines",
+    "kind": "idiom",
+    "text": "packed like sardines",
+    "meaningTr": "balık istifi",
+    "noteTr": "Çok kalabalık bir aracı anlatan klasik deyim.",
+    "example": {
+      "en": "Everyone was packed like sardines at the concert.",
+      "tr": "Konserde herkes balık istifiydi."
+    },
+    "placeIds": [
+      "transit"
+    ]
+  },
+  {
+    "id": "squeeze-in",
+    "kind": "phrasal_verb",
+    "text": "squeeze in",
+    "meaningTr": "sığışmak / araya sıkıştırmak",
+    "noteTr": "Dar bir yere sığmak ya da yoğun programa bir şey eklemek.",
+    "example": {
+      "en": "I can squeeze in a quick meeting at four.",
+      "tr": "Saat dörde kısa bir toplantı sıkıştırabilirim."
+    },
+    "placeIds": [
+      "transit",
+      "work"
+    ]
+  },
+  {
+    "id": "on-my-way",
+    "kind": "pattern",
+    "text": "I'm on my way",
+    "meaningTr": "Yoldayım / Geliyorum",
+    "noteTr": "Mesajda çok yaygın; kısaltması \"OMW\".",
+    "example": {
+      "en": "Don't worry, I'm on my way!",
+      "tr": "Merak etme, yoldayım!"
+    },
+    "placeIds": [
+      "transit",
+      "social",
+      "phone"
+    ]
+  },
+  {
+    "id": "pick-up",
+    "kind": "phrasal_verb",
+    "text": "pick (someone) up",
+    "meaningTr": "(birini) arabayla almak",
+    "noteTr": "Birini bulunduğu yerden almak. Bir şeyi almak için de kullanılır: \"pick up the kids\", \"pick up groceries\".",
+    "example": {
+      "en": "Can you pick me up from the airport?",
+      "tr": "Beni havaalanından alabilir misin?"
+    },
+    "placeIds": [
+      "transit",
+      "airport",
+      "social"
+    ]
+  },
+  {
+    "id": "be-there-in",
+    "kind": "pattern",
+    "text": "I'll be there in …",
+    "meaningTr": "…'e oradayım",
+    "noteTr": "Varış süresini söylemek: \"I'll be there in five.\"",
+    "example": {
+      "en": "Hang on, I'll be there in two minutes.",
+      "tr": "Bekle, iki dakikaya oradayım."
+    },
+    "placeIds": [
+      "transit",
+      "social",
+      "phone"
+    ]
+  },
+  {
+    "id": "left-my",
+    "kind": "pattern",
+    "text": "I left my … on the …",
+    "meaningTr": "…'imi …'de unuttum",
+    "noteTr": "Bir eşyayı bir yerde unuttuğunuzu söylemek. \"forgot\" değil \"left\" kullanılır.",
+    "example": {
+      "en": "I think I left my umbrella at the restaurant.",
+      "tr": "Sanırım şemsiyemi restoranda unuttum."
+    },
+    "placeIds": [
+      "transit",
+      "travel"
+    ]
+  },
+  {
+    "id": "lost-and-found",
+    "kind": "pattern",
+    "text": "lost and found",
+    "meaningTr": "kayıp eşya bürosu",
+    "noteTr": "ABD kullanımı; İngiltere'de \"lost property\".",
+    "example": {
+      "en": "Did you check the lost and found?",
+      "tr": "Kayıp eşya bürosuna baktın mı?"
+    },
+    "placeIds": [
+      "transit",
+      "airport",
+      "travel"
+    ]
+  },
+  {
+    "id": "get-back-to-you",
+    "kind": "pattern",
+    "text": "I'll get back to you",
+    "meaningTr": "Size dönüş yaparım",
+    "noteTr": "Cevabı sonra vereceğinizi söylemenin profesyonel ve yaygın yolu.",
+    "example": {
+      "en": "Let me check and get back to you tomorrow.",
+      "tr": "Kontrol edip yarın size dönüş yapayım."
+    },
+    "placeIds": [
+      "transit",
+      "work",
+      "phone"
+    ]
+  },
+  {
+    "id": "hand-in",
+    "kind": "phrasal_verb",
+    "text": "hand in / turn in",
+    "meaningTr": "teslim etmek",
+    "noteTr": "Bulunan eşyayı, ödevi ya da formu yetkiliye vermek.",
+    "example": {
+      "en": "Someone handed in your wallet this morning.",
+      "tr": "Bu sabah biri cüzdanınızı teslim etti."
+    },
+    "placeIds": [
+      "transit",
+      "work"
+    ]
+  }
+]

@@ -1,0 +1,155 @@
+# Otobüs, metro, taksi — ifadeler
+@ does-this-go-to | pattern | Does this bus go to …? | Bu otobüs …'e gider mi? | Binmeden önce şoföre sormanın en kısa yolu. "this train", "this line" için de aynı kalıp. | Does this train go to the airport? = Bu tren havaalanına gider mi?
+@ how-many-stops | pattern | How many stops is it? | Kaç durak? | Ne zaman ineceğinizi bilmek için sorun. | How many stops is it to the city center? = Şehir merkezine kaç durak?
+@ get-off | phrasal | get off | (araçtan) inmek | Otobüs, tren, metro için "get off", taksi/araba için "get out of" kullanılır. Binmek: "get on". | We need to get off at the next station. = Sonraki istasyonda inmemiz gerekiyor.
+@ let-you-know | pattern | I'll let you know | Size haber veririm | Birine bilgi vereceğinizi söylemenin en yaygın yolu. | I'll let you know when I get home. = Eve varınca sana haber veririm. | work, social, phone
+@ top-up | phrasal | top up | (karta) para yüklemek | Ulaşım kartına ya da telefona bakiye yüklemek. ABD'de "add money" / "reload" da denir. | I need to top up my phone before the trip. = Yolculuktan önce telefonuma kontör yüklemem lazım.
+@ tap-your-card | pattern | tap your card | kartı okutmak | Turnikede kartı okuyucuya dokundurmak. | Just tap your phone on the reader to pay. = Ödemek için telefonunuzu okuyucuya dokundurun yeter.
+@ how-much-is-a | pattern | How much is a …? | Bir … ne kadar? | Fiyat sormanın temel kalıbı: "How much is a ticket to …?" | How much is a day pass? = Günlük bilet ne kadar? | shopping, travel
+@ transfer | pattern | transfer / change (trains) | aktarma yapmak | ABD'de "transfer", İngiltere'de "change" denir: "Change at Victoria." | You have to transfer to the red line at Central. = Central'da kırmızı hatta aktarma yapmanız gerekiyor.
+@ which-line | pattern | Which line do I take? | Hangi hatta binmeliyim? | Metroda doğru hattı sormak. | Which line do I take for the stadium? = Stadyum için hangi hatta binmeliyim?
+@ the-other-way | pattern | going the other way | ters yöne gitmek | Yanlış yöne giden araç için: "This train is going the other way." | You're on the right line, but going the other way. = Doğru hattasınız ama ters yöne gidiyorsunuz.
+@ where-to | pattern | Where to? | Nereye? | Taksi şoförünün ilk sorusu. Cevap: "To the airport, please." | Hi, where to? — The central station, please. = Merhaba, nereye? — Merkez istasyonu lütfen.
+@ drop-off | phrasal | drop (someone) off | (birini bir yere) bırakmak | Taksiye: "Can you drop me off here?" Arkadaşa: "I'll drop you off at home." | I can drop you off at the station on my way. = Yolumun üstünde seni istasyona bırakabilirim. | social
+@ how-much-to | pattern | How much is it to …? | …'e ne kadar tutar? | Taksiye binmeden ücreti sormak. | How much is it to the old town? = Eski şehre ne kadar tutar?
+@ step-on-it | slang | Step on it! | Bas gaza! / Hızlı sür! | Acele ettiğinizde şoföre söylenir; şakacı ve gündelik. Kibar hali: "Could you go a bit faster?" | We're late, step on it! = Geç kaldık, bas gaza!
+@ stuck-in-traffic | pattern | stuck in traffic | trafiğe sıkışmak | Gecikme nedenini açıklamanın en yaygın yolu. | Sorry, I'm stuck in traffic, I'll be ten minutes late. = Kusura bakma, trafiğe sıkıştım, on dakika gecikeceğim. | work, phone
+@ running-late | pattern | I'm running late | Geç kalıyorum | Henüz yoldayken geç kalacağınızı söylemek. | Start without me, I'm running late. = Bensiz başlayın, geç kalıyorum. | work, social, phone
+@ in-a-hurry | pattern | I'm in a hurry | Acelem var | Acele ettiğinizi söylemek. "No hurry" = Acele yok. | Sorry, I can't talk now, I'm in a hurry. = Kusura bakma, şimdi konuşamam, acelem var. | social
+@ would-you-like-to-sit | pattern | Would you like to sit down? | Oturmak ister misiniz? | Yaşlı, hamile ya da yorgun birine yer verirken kibar teklif. | Would you like to sit here? I'm getting off soon. = Buraya oturmak ister misiniz? Ben birazdan iniyorum.
+@ this-is-my-stop | pattern | This is my stop | Benim durağım bu | Kalabalık araçta inmeye hazırlanırken söylenir. | Sorry, this is my stop, can I get past? = Pardon, benim durağım, geçebilir miyim?
+@ coming-through | pattern | Excuse me, coming through | Pardon, geçebilir miyim? | Kalabalıkta yol isterken çok yaygın, kibar ama doğal. | Excuse me, coming through, sorry! = Pardon, geçiyorum, kusura bakmayın!
+@ delayed | pattern | … is delayed | … rötarlı / gecikmeli | Tren, uçak ve otobüs anonslarında çok geçer. "cancelled" = iptal. | My flight is delayed by two hours. = Uçuşum iki saat rötarlı. | airport
+@ missed-the | pattern | I missed the … | …'i kaçırdım | Otobüs, tren, uçak ya da toplantıyı kaçırmak. | I overslept and missed the bus. = Uyuyakaldım ve otobüsü kaçırdım. | airport, work
+@ next-one | pattern | When's the next one? | Bir sonraki ne zaman? | Kaçırdığınız aracın bir sonrakini sormak. | The next one leaves in fifteen minutes. = Bir sonraki on beş dakika sonra kalkıyor.
+@ rush-hour | pattern | rush hour | iş çıkış/giriş saati, trafiğin yoğun olduğu saat | Sabah ve akşam işe gidiş-geliş saatleri. | Avoid the subway during rush hour if you can. = Mümkünse yoğun saatte metroya binme. | work
+@ packed | slang | packed | tıklım tıklım | "very crowded" yerine gündelik konuşmada çok kullanılır. | The restaurant was packed on Saturday night. = Restoran cumartesi akşamı tıklım tıklımdı. | social
+@ like-sardines | idiom | packed like sardines | balık istifi | Çok kalabalık bir aracı anlatan klasik deyim. | Everyone was packed like sardines at the concert. = Konserde herkes balık istifiydi.
+@ squeeze-in | phrasal | squeeze in | sığışmak / araya sıkıştırmak | Dar bir yere sığmak ya da yoğun programa bir şey eklemek. | I can squeeze in a quick meeting at four. = Saat dörde kısa bir toplantı sıkıştırabilirim. | work
+@ on-my-way | pattern | I'm on my way | Yoldayım / Geliyorum | Mesajda çok yaygın; kısaltması "OMW". | Don't worry, I'm on my way! = Merak etme, yoldayım! | social, phone
+@ pick-up | phrasal | pick (someone) up | (birini) arabayla almak | Birini bulunduğu yerden almak. Bir şeyi almak için de kullanılır: "pick up the kids", "pick up groceries". | Can you pick me up from the airport? = Beni havaalanından alabilir misin? | airport, social
+@ be-there-in | pattern | I'll be there in … | …'e oradayım | Varış süresini söylemek: "I'll be there in five." | Hang on, I'll be there in two minutes. = Bekle, iki dakikaya oradayım. | social, phone
+@ left-my | pattern | I left my … on the … | …'imi …'de unuttum | Bir eşyayı bir yerde unuttuğunuzu söylemek. "forgot" değil "left" kullanılır. | I think I left my umbrella at the restaurant. = Sanırım şemsiyemi restoranda unuttum. | travel
+@ lost-and-found | pattern | lost and found | kayıp eşya bürosu | ABD kullanımı; İngiltere'de "lost property". | Did you check the lost and found? = Kayıp eşya bürosuna baktın mı? | airport, travel
+@ get-back-to-you | pattern | I'll get back to you | Size dönüş yaparım | Cevabı sonra vereceğinizi söylemenin profesyonel ve yaygın yolu. | Let me check and get back to you tomorrow. = Kontrol edip yarın size dönüş yapayım. | work, phone
+@ hand-in | phrasal | hand in / turn in | teslim etmek | Bulunan eşyayı, ödevi ya da formu yetkiliye vermek. | Someone handed in your wallet this morning. = Bu sabah biri cüzdanınızı teslim etti. | work
+
+== transit-01 | A2 | Bu otobüs gider mi? | Şoför | Sen
+B: Hi, [[does-this-go-to|does this bus go to]] the university? = Merhaba, bu otobüs üniversiteye gider mi?
+A: Yes, it does. = Evet, gider.
+B: Great. [[how-many-stops|How many stops is it]]? = Harika. Kaç durak?
+A: About eight. It takes twenty minutes. = Sekiz kadar. Yirmi dakika sürüyor.
+B: Could you tell me when to [[get-off|get off]]? = Ne zaman inmem gerektiğini söyleyebilir misiniz?
+A: Sure, [[let-you-know|I'll let you know]]. Just sit near the front. = Tabii, size haber veririm. Öne yakın oturun yeter.
+B: Thank you so much. = Çok teşekkür ederim.
+? Otobüs üniversiteye gidiyor mu? | *Evet | Hayır | Sadece hafta sonu
+? Yolculuk ne kadar sürüyor? | On dakika | *Yirmi dakika | Bir saat
+? Şoför ne yapacak? | Bilet kesecek | *İnilecek yeri haber verecek | Otobüsü durduracak
+
+== transit-02 | A2 | Metro kartı | Gişe görevlisi | Sen
+B: Hi, I'd like to [[top-up|top up]] my card. = Merhaba, kartıma para yüklemek istiyorum.
+A: Sure. How much would you like to add? = Tabii. Ne kadar yüklemek istersiniz?
+B: Twenty dollars, please. And [[how-much-is-a|how much is a]] single ride? = Yirmi dolar lütfen. Bir de tek biniş ne kadar?
+A: Two seventy-five. = İki yetmiş beş.
+B: OK. Can I use the card on buses too? = Tamam. Kartı otobüslerde de kullanabilir miyim?
+A: Yes. Just [[tap-your-card|tap your card]] when you get on. = Evet. Binerken kartınızı okutmanız yeterli.
+B: Perfect, thanks. = Harika, teşekkürler.
+? Karta ne kadar yükleniyor? | On dolar | *Yirmi dolar | Elli dolar
+? Tek biniş ne kadar? | *İki yetmiş beş | Beş dolar | Bir dolar
+? Kart otobüste geçer mi? | *Evet | Hayır | Sadece geceleri
+
+== transit-03 | A2 | Aktarma | Metro görevlisi | Sen
+B: Excuse me, [[which-line|which line do I take]] to get to the zoo? = Affedersiniz, hayvanat bahçesine gitmek için hangi hatta binmeliyim?
+A: Take the blue line, then [[transfer|transfer]] to the green line at Park Street. = Mavi hatta binin, sonra Park Street'te yeşil hatta aktarma yapın.
+B: Blue, then green at Park Street. = Mavi, sonra Park Street'te yeşil.
+A: Right. But this train is [[the-other-way|going the other way]]. = Doğru. Ama bu tren ters yöne gidiyor.
+B: Oh! So I need the other platform? = Ah! Yani diğer perona mı geçmem gerekiyor?
+A: Yes, just go up the stairs and cross over. = Evet, merdivenlerden çıkıp karşıya geçin yeter.
+B: Thanks, you saved me a lot of time. = Teşekkürler, beni büyük zaman kaybından kurtardınız.
+? Önce hangi hatta binilecek? | Yeşil | *Mavi | Kırmızı
+? Aktarma nerede yapılacak? | Hayvanat bahçesinde | *Park Street'te | Merkezde
+? Neden diğer perona geçmek gerekiyor? | Tren arızalı | *Bu tren ters yöne gidiyor | Peron kapalı
+
+== transit-04 | B1 | Taksi | Taksi şoförü | Sen
+A: Hi there. [[where-to|Where to]]? = Merhaba. Nereye?
+B: The Grand Hotel, please. [[how-much-to|How much is it to]] get there? = Grand Otel lütfen. Oraya ne kadar tutar?
+A: Around twenty-five, depending on traffic. = Trafiğe bağlı olarak yirmi beş civarı.
+B: OK. Could you [[drop-off|drop me off]] at the side entrance? = Tamam. Beni yan girişte bırakabilir misiniz?
+A: Sure thing. = Tabii ki.
+B: Here's thirty. [[keep-the-change|Keep the change]]. = Buyrun otuz. Üstü kalsın.
+A: Thank you! Have a great stay. = Teşekkürler! İyi konaklamalar.
+? Yolculuk yaklaşık ne kadar tutacak? | On dolar | *Yirmi beş civarı | Elli dolar
+? Yolcu nerede inmek istiyor? | Ana girişte | *Yan girişte | Otoparkta
+? Yolcu ne kadar ödüyor? | Yirmi beş | *Otuz | Yirmi
+
+== transit-05 | B1 | Trafiğe sıkıştık | Taksi şoförü | Sen
+B: Excuse me, how long until we get to the station? = Affedersiniz, istasyona varmamıza ne kadar var?
+A: Hard to say. We're [[stuck-in-traffic|stuck in traffic]]. There's an accident ahead. = Söylemesi zor. Trafiğe sıkıştık. İleride kaza var.
+B: Oh no. [[in-a-hurry|I'm in a hurry]]. My train leaves at six. = Eyvah. Acelem var. Trenim altıda kalkıyor.
+A: I'll try another way. It's a bit longer, but faster. = Başka yoldan deneyeyim. Biraz daha uzun ama daha hızlı.
+B: Thanks. Sorry, I know it's not your fault. = Teşekkürler. Kusura bakmayın, sizin suçunuz olmadığını biliyorum.
+A: No worries. Call them and say you're [[running-late|running late]], just in case. = Dert etmeyin. Ne olur ne olmaz, arayıp geç kalacağınızı söyleyin.
+B: Good idea. Please [[step-on-it|step on it]] if you can! = İyi fikir. Mümkünse lütfen gaza basın!
+? Neden trafik var? | Yol çalışması | *Kaza | Maç
+? Yolcunun treni saat kaçta? | Beşte | *Altıda | Yedide
+? Şoför ne öneriyor? | Trenden vazgeçmeyi | *Başka yoldan gitmeyi | Yürümeyi
+
+== transit-06 | A2 | Otobüste yer vermek | Yaşlı yolcu | Sen
+B: Excuse me, [[would-you-like-to-sit|would you like to sit down]]? = Affedersiniz, oturmak ister misiniz?
+A: Oh, that's very kind. Are you sure? = Ah, çok naziksiniz. Emin misiniz?
+B: Of course. I'm getting off soon anyway. = Elbette. Zaten birazdan iniyorum.
+A: Thank you, dear. My knees aren't what they used to be. = Teşekkür ederim evladım. Dizlerim eskisi gibi değil.
+B: [[no-problem|No problem]]. Oh, [[this-is-my-stop|this is my stop]]. = Sorun değil. Ah, benim durağım bu.
+A: Have a lovely day! = Güzel bir gün geçir!
+B: You too! [[coming-through|Excuse me, coming through]]! = Size de! Pardon, geçebilir miyim!
+? Sen yolcuya ne teklif ediyorsun? | Çantasını taşımayı | *Yerini | Su
+? Yolcu neden oturmak istiyor? | Çok yorgun | *Dizleri ağrıyor | Uzun yolculuk yapacak
+? Sen neden yerini rahatça veriyorsun? | Hemen inmeyeceksin | *Zaten birazdan ineceksin | Ayakta durmayı seviyorsun
+
+== transit-07 | B1 | Tren rötarı | İstasyon görevlisi | Sen
+B: Hi, is the 8:15 to Boston on time? = Merhaba, 8:15 Boston treni zamanında mı?
+A: I'm afraid it's [[delayed|delayed]] by forty minutes. = Maalesef kırk dakika rötarlı.
+B: Forty minutes? I'll miss my meeting. = Kırk dakika mı? Toplantımı kaçıracağım.
+A: There's an express at 8:30, but it's more expensive. = 8:30'da bir ekspres var ama daha pahalı.
+B: And if I [[missed-the|miss that one]] too, [[next-one|when's the next one]]? = Peki onu da kaçırırsam, bir sonraki ne zaman?
+A: Every half hour, but they're all full during [[rush-hour|rush hour]]. = Yarım saatte bir, ama yoğun saatte hepsi dolu.
+B: OK, I'll take the express. Can I change my ticket here? = Tamam, ekspresi alayım. Biletimi burada değiştirebilir miyim?
+A: Yes, it's a ten-dollar difference. = Evet, on dolar fark var.
+? 8:15 treni ne kadar rötarlı? | On beş dakika | *Kırk dakika | Bir saat
+? Ekspres tren saat kaçta? | 8:15 | *8:30 | 9:00
+? Bilet değişikliği için ne kadar fark ödenecek? | Ücretsiz | *On dolar | Yirmi dolar
+
+== transit-08 | B1 | Kalabalık metro | Arkadaşın Mert | Sen
+A: Wow, look at this train. It's [[packed|packed]]. = Vay, şu trene bak. Tıklım tıklım.
+B: Of course, it's [[rush-hour|rush hour]]. Everyone's going home. = Tabii, yoğun saat. Herkes eve gidiyor.
+A: We'll be [[like-sardines|packed like sardines]]. Should we wait for the next one? = Balık istifi olacağız. Bir sonrakini mi bekleyelim?
+B: The next one will be just as bad. Let's [[squeeze-in|squeeze in]]. = Bir sonraki de aynı kötü olur. Hadi sığışalım.
+A: OK, but stay close to the door. We get off in two stops. = Tamam, ama kapıya yakın dur. İki durak sonra iniyoruz.
+B: Got it. Hold on to something! = Anladım. Bir yere tutun!
+? Tren neden bu kadar kalabalık? | Arıza var | *Yoğun saat | Maç var
+? Ne yapmaya karar veriyorlar? | Bir sonrakini beklemeye | *Trene sığışmaya | Taksiye binmeye
+? Kaç durak sonra inecekler? | Bir | *İki | Beş
+
+== transit-09 | A2 | Araç çağırmak | Sürücü (telefonda) | Sen
+A: Hi, this is Tom, your driver. I'm [[on-my-way|on my way]]. = Merhaba, ben sürücünüz Tom. Yoldayım.
+B: Hi Tom. Where are you now? = Merhaba Tom. Şu an neredesiniz?
+A: [[be-there-in|I'll be there in]] about four minutes. = Yaklaşık dört dakikaya oradayım.
+B: Great. Can you [[pick-up|pick me up]] in front of the bank? = Harika. Beni bankanın önünden alabilir misiniz?
+A: Sure. I'm in a white car. = Tabii. Beyaz bir arabadayım.
+B: OK, I'll be waiting outside. = Tamam, dışarıda bekliyor olacağım.
+A: See you soon. = Birazdan görüşürüz.
+? Sürücü ne zaman varacak? | Bir dakikaya | *Yaklaşık dört dakikaya | Yirmi dakikaya
+? Buluşma yeri neresi? | Otelin önü | *Bankanın önü | Metro çıkışı
+? Araba ne renk? | Siyah | *Beyaz | Kırmızı
+
+== transit-10 | B2 | Otobüste unutulan çanta | Kayıp eşya görevlisi | Sen
+B: Hi, [[left-my|I left my]] backpack on the number 12 bus this morning. = Merhaba, bu sabah 12 numaralı otobüste sırt çantamı unuttum.
+A: Sorry to hear that. What does it look like? = Üzüldüm. Nasıl bir şey?
+B: It's black, with a laptop inside. Has anyone [[hand-in|handed it in]]? = Siyah, içinde dizüstü bilgisayar var. Teslim eden oldu mu?
+A: Not yet, but things usually come to [[lost-and-found|lost and found]] at the end of the day. = Henüz değil, ama eşyalar genelde gün sonunda kayıp eşyaya gelir.
+B: OK. What should I do? = Tamam. Ne yapmalıyım?
+A: Leave your number, and [[get-back-to-you|I'll get back to you]] if it turns up. = Numaranızı bırakın, çıkarsa size dönüş yaparım.
+B: Thank you. Here's my number. Please call anytime. = Teşekkürler. Numaram bu. Lütfen istediğiniz zaman arayın.
+? Çanta hangi otobüste unutuldu? | 2 numara | *12 numara | 20 numara
+? Çantanın içinde ne var? | Cüzdan | *Dizüstü bilgisayar | Kitaplar
+? Eşyalar genelde ne zaman kayıp eşyaya gelir? | Hemen | *Gün sonunda | Bir hafta sonra

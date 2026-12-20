@@ -1,0 +1,762 @@
+[
+  {
+    "id": "transit-01",
+    "placeId": "transit",
+    "titleTr": "Bu otobüs gider mi?",
+    "level": "A2",
+    "speakers": {
+      "A": "Şoför",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, [[does-this-go-to|does this bus go to]] the university?",
+        "tr": "Merhaba, bu otobüs üniversiteye gider mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, it does.",
+        "tr": "Evet, gider."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. [[how-many-stops|How many stops is it]]?",
+        "tr": "Harika. Kaç durak?"
+      },
+      {
+        "speaker": "A",
+        "en": "About eight. It takes twenty minutes.",
+        "tr": "Sekiz kadar. Yirmi dakika sürüyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Could you tell me when to [[get-off|get off]]?",
+        "tr": "Ne zaman inmem gerektiğini söyleyebilir misiniz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure, [[let-you-know|I'll let you know]]. Just sit near the front.",
+        "tr": "Tabii, size haber veririm. Öne yakın oturun yeter."
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you so much.",
+        "tr": "Çok teşekkür ederim."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Otobüs üniversiteye gidiyor mu?",
+        "options": [
+          "Evet",
+          "Hayır",
+          "Sadece hafta sonu"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "promptTr": "Yolculuk ne kadar sürüyor?",
+        "options": [
+          "On dakika",
+          "Yirmi dakika",
+          "Bir saat"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Şoför ne yapacak?",
+        "options": [
+          "Bilet kesecek",
+          "İnilecek yeri haber verecek",
+          "Otobüsü durduracak"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "transit-02",
+    "placeId": "transit",
+    "titleTr": "Metro kartı",
+    "level": "A2",
+    "speakers": {
+      "A": "Gişe görevlisi",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, I'd like to [[top-up|top up]] my card.",
+        "tr": "Merhaba, kartıma para yüklemek istiyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. How much would you like to add?",
+        "tr": "Tabii. Ne kadar yüklemek istersiniz?"
+      },
+      {
+        "speaker": "B",
+        "en": "Twenty dollars, please. And [[how-much-is-a|how much is a]] single ride?",
+        "tr": "Yirmi dolar lütfen. Bir de tek biniş ne kadar?"
+      },
+      {
+        "speaker": "A",
+        "en": "Two seventy-five.",
+        "tr": "İki yetmiş beş."
+      },
+      {
+        "speaker": "B",
+        "en": "OK. Can I use the card on buses too?",
+        "tr": "Tamam. Kartı otobüslerde de kullanabilir miyim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes. Just [[tap-your-card|tap your card]] when you get on.",
+        "tr": "Evet. Binerken kartınızı okutmanız yeterli."
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect, thanks.",
+        "tr": "Harika, teşekkürler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Karta ne kadar yükleniyor?",
+        "options": [
+          "On dolar",
+          "Yirmi dolar",
+          "Elli dolar"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Tek biniş ne kadar?",
+        "options": [
+          "İki yetmiş beş",
+          "Beş dolar",
+          "Bir dolar"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "promptTr": "Kart otobüste geçer mi?",
+        "options": [
+          "Evet",
+          "Hayır",
+          "Sadece geceleri"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "transit-03",
+    "placeId": "transit",
+    "titleTr": "Aktarma",
+    "level": "A2",
+    "speakers": {
+      "A": "Metro görevlisi",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Excuse me, [[which-line|which line do I take]] to get to the zoo?",
+        "tr": "Affedersiniz, hayvanat bahçesine gitmek için hangi hatta binmeliyim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Take the blue line, then [[transfer|transfer]] to the green line at Park Street.",
+        "tr": "Mavi hatta binin, sonra Park Street'te yeşil hatta aktarma yapın."
+      },
+      {
+        "speaker": "B",
+        "en": "Blue, then green at Park Street.",
+        "tr": "Mavi, sonra Park Street'te yeşil."
+      },
+      {
+        "speaker": "A",
+        "en": "Right. But this train is [[the-other-way|going the other way]].",
+        "tr": "Doğru. Ama bu tren ters yöne gidiyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh! So I need the other platform?",
+        "tr": "Ah! Yani diğer perona mı geçmem gerekiyor?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, just go up the stairs and cross over.",
+        "tr": "Evet, merdivenlerden çıkıp karşıya geçin yeter."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks, you saved me a lot of time.",
+        "tr": "Teşekkürler, beni büyük zaman kaybından kurtardınız."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Önce hangi hatta binilecek?",
+        "options": [
+          "Yeşil",
+          "Mavi",
+          "Kırmızı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Aktarma nerede yapılacak?",
+        "options": [
+          "Hayvanat bahçesinde",
+          "Park Street'te",
+          "Merkezde"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Neden diğer perona geçmek gerekiyor?",
+        "options": [
+          "Tren arızalı",
+          "Bu tren ters yöne gidiyor",
+          "Peron kapalı"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "transit-04",
+    "placeId": "transit",
+    "titleTr": "Taksi",
+    "level": "B1",
+    "speakers": {
+      "A": "Taksi şoförü",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi there. [[where-to|Where to]]?",
+        "tr": "Merhaba. Nereye?"
+      },
+      {
+        "speaker": "B",
+        "en": "The Grand Hotel, please. [[how-much-to|How much is it to]] get there?",
+        "tr": "Grand Otel lütfen. Oraya ne kadar tutar?"
+      },
+      {
+        "speaker": "A",
+        "en": "Around twenty-five, depending on traffic.",
+        "tr": "Trafiğe bağlı olarak yirmi beş civarı."
+      },
+      {
+        "speaker": "B",
+        "en": "OK. Could you [[drop-off|drop me off]] at the side entrance?",
+        "tr": "Tamam. Beni yan girişte bırakabilir misiniz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure thing.",
+        "tr": "Tabii ki."
+      },
+      {
+        "speaker": "B",
+        "en": "Here's thirty. [[keep-the-change|Keep the change]].",
+        "tr": "Buyrun otuz. Üstü kalsın."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you! Have a great stay.",
+        "tr": "Teşekkürler! İyi konaklamalar."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Yolculuk yaklaşık ne kadar tutacak?",
+        "options": [
+          "On dolar",
+          "Yirmi beş civarı",
+          "Elli dolar"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Yolcu nerede inmek istiyor?",
+        "options": [
+          "Ana girişte",
+          "Yan girişte",
+          "Otoparkta"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Yolcu ne kadar ödüyor?",
+        "options": [
+          "Yirmi beş",
+          "Otuz",
+          "Yirmi"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "transit-05",
+    "placeId": "transit",
+    "titleTr": "Trafiğe sıkıştık",
+    "level": "B1",
+    "speakers": {
+      "A": "Taksi şoförü",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Excuse me, how long until we get to the station?",
+        "tr": "Affedersiniz, istasyona varmamıza ne kadar var?"
+      },
+      {
+        "speaker": "A",
+        "en": "Hard to say. We're [[stuck-in-traffic|stuck in traffic]]. There's an accident ahead.",
+        "tr": "Söylemesi zor. Trafiğe sıkıştık. İleride kaza var."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no. [[in-a-hurry|I'm in a hurry]]. My train leaves at six.",
+        "tr": "Eyvah. Acelem var. Trenim altıda kalkıyor."
+      },
+      {
+        "speaker": "A",
+        "en": "I'll try another way. It's a bit longer, but faster.",
+        "tr": "Başka yoldan deneyeyim. Biraz daha uzun ama daha hızlı."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. Sorry, I know it's not your fault.",
+        "tr": "Teşekkürler. Kusura bakmayın, sizin suçunuz olmadığını biliyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "No worries. Call them and say you're [[running-late|running late]], just in case.",
+        "tr": "Dert etmeyin. Ne olur ne olmaz, arayıp geç kalacağınızı söyleyin."
+      },
+      {
+        "speaker": "B",
+        "en": "Good idea. Please [[step-on-it|step on it]] if you can!",
+        "tr": "İyi fikir. Mümkünse lütfen gaza basın!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Neden trafik var?",
+        "options": [
+          "Yol çalışması",
+          "Kaza",
+          "Maç"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Yolcunun treni saat kaçta?",
+        "options": [
+          "Beşte",
+          "Altıda",
+          "Yedide"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Şoför ne öneriyor?",
+        "options": [
+          "Trenden vazgeçmeyi",
+          "Başka yoldan gitmeyi",
+          "Yürümeyi"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "transit-06",
+    "placeId": "transit",
+    "titleTr": "Otobüste yer vermek",
+    "level": "A2",
+    "speakers": {
+      "A": "Yaşlı yolcu",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Excuse me, [[would-you-like-to-sit|would you like to sit down]]?",
+        "tr": "Affedersiniz, oturmak ister misiniz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, that's very kind. Are you sure?",
+        "tr": "Ah, çok naziksiniz. Emin misiniz?"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course. I'm getting off soon anyway.",
+        "tr": "Elbette. Zaten birazdan iniyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you, dear. My knees aren't what they used to be.",
+        "tr": "Teşekkür ederim evladım. Dizlerim eskisi gibi değil."
+      },
+      {
+        "speaker": "B",
+        "en": "[[no-problem|No problem]]. Oh, [[this-is-my-stop|this is my stop]].",
+        "tr": "Sorun değil. Ah, benim durağım bu."
+      },
+      {
+        "speaker": "A",
+        "en": "Have a lovely day!",
+        "tr": "Güzel bir gün geçir!"
+      },
+      {
+        "speaker": "B",
+        "en": "You too! [[coming-through|Excuse me, coming through]]!",
+        "tr": "Size de! Pardon, geçebilir miyim!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sen yolcuya ne teklif ediyorsun?",
+        "options": [
+          "Çantasını taşımayı",
+          "Yerini",
+          "Su"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Yolcu neden oturmak istiyor?",
+        "options": [
+          "Çok yorgun",
+          "Dizleri ağrıyor",
+          "Uzun yolculuk yapacak"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen neden yerini rahatça veriyorsun?",
+        "options": [
+          "Hemen inmeyeceksin",
+          "Zaten birazdan ineceksin",
+          "Ayakta durmayı seviyorsun"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "transit-07",
+    "placeId": "transit",
+    "titleTr": "Tren rötarı",
+    "level": "B1",
+    "speakers": {
+      "A": "İstasyon görevlisi",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, is the 8:15 to Boston on time?",
+        "tr": "Merhaba, 8:15 Boston treni zamanında mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "I'm afraid it's [[delayed|delayed]] by forty minutes.",
+        "tr": "Maalesef kırk dakika rötarlı."
+      },
+      {
+        "speaker": "B",
+        "en": "Forty minutes? I'll miss my meeting.",
+        "tr": "Kırk dakika mı? Toplantımı kaçıracağım."
+      },
+      {
+        "speaker": "A",
+        "en": "There's an express at 8:30, but it's more expensive.",
+        "tr": "8:30'da bir ekspres var ama daha pahalı."
+      },
+      {
+        "speaker": "B",
+        "en": "And if I [[missed-the|miss that one]] too, [[next-one|when's the next one]]?",
+        "tr": "Peki onu da kaçırırsam, bir sonraki ne zaman?"
+      },
+      {
+        "speaker": "A",
+        "en": "Every half hour, but they're all full during [[rush-hour|rush hour]].",
+        "tr": "Yarım saatte bir, ama yoğun saatte hepsi dolu."
+      },
+      {
+        "speaker": "B",
+        "en": "OK, I'll take the express. Can I change my ticket here?",
+        "tr": "Tamam, ekspresi alayım. Biletimi burada değiştirebilir miyim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, it's a ten-dollar difference.",
+        "tr": "Evet, on dolar fark var."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "8:15 treni ne kadar rötarlı?",
+        "options": [
+          "On beş dakika",
+          "Kırk dakika",
+          "Bir saat"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ekspres tren saat kaçta?",
+        "options": [
+          "8:15",
+          "8:30",
+          "9:00"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Bilet değişikliği için ne kadar fark ödenecek?",
+        "options": [
+          "Ücretsiz",
+          "On dolar",
+          "Yirmi dolar"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "transit-08",
+    "placeId": "transit",
+    "titleTr": "Kalabalık metro",
+    "level": "B1",
+    "speakers": {
+      "A": "Arkadaşın Mert",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Wow, look at this train. It's [[packed|packed]].",
+        "tr": "Vay, şu trene bak. Tıklım tıklım."
+      },
+      {
+        "speaker": "B",
+        "en": "Of course, it's [[rush-hour|rush hour]]. Everyone's going home.",
+        "tr": "Tabii, yoğun saat. Herkes eve gidiyor."
+      },
+      {
+        "speaker": "A",
+        "en": "We'll be [[like-sardines|packed like sardines]]. Should we wait for the next one?",
+        "tr": "Balık istifi olacağız. Bir sonrakini mi bekleyelim?"
+      },
+      {
+        "speaker": "B",
+        "en": "The next one will be just as bad. Let's [[squeeze-in|squeeze in]].",
+        "tr": "Bir sonraki de aynı kötü olur. Hadi sığışalım."
+      },
+      {
+        "speaker": "A",
+        "en": "OK, but stay close to the door. We get off in two stops.",
+        "tr": "Tamam, ama kapıya yakın dur. İki durak sonra iniyoruz."
+      },
+      {
+        "speaker": "B",
+        "en": "Got it. Hold on to something!",
+        "tr": "Anladım. Bir yere tutun!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Tren neden bu kadar kalabalık?",
+        "options": [
+          "Arıza var",
+          "Yoğun saat",
+          "Maç var"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ne yapmaya karar veriyorlar?",
+        "options": [
+          "Bir sonrakini beklemeye",
+          "Trene sığışmaya",
+          "Taksiye binmeye"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kaç durak sonra inecekler?",
+        "options": [
+          "Bir",
+          "İki",
+          "Beş"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "transit-09",
+    "placeId": "transit",
+    "titleTr": "Araç çağırmak",
+    "level": "A2",
+    "speakers": {
+      "A": "Sürücü (telefonda)",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi, this is Tom, your driver. I'm [[on-my-way|on my way]].",
+        "tr": "Merhaba, ben sürücünüz Tom. Yoldayım."
+      },
+      {
+        "speaker": "B",
+        "en": "Hi Tom. Where are you now?",
+        "tr": "Merhaba Tom. Şu an neredesiniz?"
+      },
+      {
+        "speaker": "A",
+        "en": "[[be-there-in|I'll be there in]] about four minutes.",
+        "tr": "Yaklaşık dört dakikaya oradayım."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. Can you [[pick-up|pick me up]] in front of the bank?",
+        "tr": "Harika. Beni bankanın önünden alabilir misiniz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. I'm in a white car.",
+        "tr": "Tabii. Beyaz bir arabadayım."
+      },
+      {
+        "speaker": "B",
+        "en": "OK, I'll be waiting outside.",
+        "tr": "Tamam, dışarıda bekliyor olacağım."
+      },
+      {
+        "speaker": "A",
+        "en": "See you soon.",
+        "tr": "Birazdan görüşürüz."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sürücü ne zaman varacak?",
+        "options": [
+          "Bir dakikaya",
+          "Yaklaşık dört dakikaya",
+          "Yirmi dakikaya"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Buluşma yeri neresi?",
+        "options": [
+          "Otelin önü",
+          "Bankanın önü",
+          "Metro çıkışı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Araba ne renk?",
+        "options": [
+          "Siyah",
+          "Beyaz",
+          "Kırmızı"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "transit-10",
+    "placeId": "transit",
+    "titleTr": "Otobüste unutulan çanta",
+    "level": "B2",
+    "speakers": {
+      "A": "Kayıp eşya görevlisi",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, [[left-my|I left my]] backpack on the number 12 bus this morning.",
+        "tr": "Merhaba, bu sabah 12 numaralı otobüste sırt çantamı unuttum."
+      },
+      {
+        "speaker": "A",
+        "en": "Sorry to hear that. What does it look like?",
+        "tr": "Üzüldüm. Nasıl bir şey?"
+      },
+      {
+        "speaker": "B",
+        "en": "It's black, with a laptop inside. Has anyone [[hand-in|handed it in]]?",
+        "tr": "Siyah, içinde dizüstü bilgisayar var. Teslim eden oldu mu?"
+      },
+      {
+        "speaker": "A",
+        "en": "Not yet, but things usually come to [[lost-and-found|lost and found]] at the end of the day.",
+        "tr": "Henüz değil, ama eşyalar genelde gün sonunda kayıp eşyaya gelir."
+      },
+      {
+        "speaker": "B",
+        "en": "OK. What should I do?",
+        "tr": "Tamam. Ne yapmalıyım?"
+      },
+      {
+        "speaker": "A",
+        "en": "Leave your number, and [[get-back-to-you|I'll get back to you]] if it turns up.",
+        "tr": "Numaranızı bırakın, çıkarsa size dönüş yaparım."
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you. Here's my number. Please call anytime.",
+        "tr": "Teşekkürler. Numaram bu. Lütfen istediğiniz zaman arayın."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Çanta hangi otobüste unutuldu?",
+        "options": [
+          "2 numara",
+          "12 numara",
+          "20 numara"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Çantanın içinde ne var?",
+        "options": [
+          "Cüzdan",
+          "Dizüstü bilgisayar",
+          "Kitaplar"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Eşyalar genelde ne zaman kayıp eşyaya gelir?",
+        "options": [
+          "Hemen",
+          "Gün sonunda",
+          "Bir hafta sonra"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]

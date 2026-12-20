@@ -1,0 +1,178 @@
+# Kafe ve restoran — ifadeler
+@ what-can-i-get-you | pattern | What can I get you? | Ne alırsınız? / Size ne vereyim? | Kafe ve barlarda çalışanların en sık sorduğu soru. "What would you like?" ile aynı anlamda ama daha samimi. | Hey, what can I get you guys tonight? = Selam, bu akşam size ne getireyim?
+@ can-i-get | pattern | Can I get …? | … alabilir miyim? | ABD'de sipariş verirken en yaygın kalıp. "I want …" kaba duyulabilir; "Can I get …" ya da daha kibar "Could I get …" kullanın. | Can I get some water, please? = Biraz su alabilir miyim lütfen? | shopping
+@ for-here-or-to-go | pattern | For here or to go? | Burada mı, götürmek için mi? | ABD kullanımı. İngiltere'de "Eat in or take away?" denir. | Is that for here or to go? = Burada mı yiyeceksiniz, paket mi?
+@ could-you-make-it | pattern | Could you make it …? | … yapabilir misiniz? | Siparişte değişiklik istemenin kibar yolu: "Could you make it decaf / iced / extra hot?" | Could you make it iced instead? = Bunun yerine buzlu yapabilir misiniz?
+@ no-problem | pattern | No problem | Sorun değil / Tabii | Bir ricaya ya da teşekküre karşılık. Benzerleri: "No worries", "Sure thing". | Thanks for waiting! — No problem at all. = Beklediğiniz için teşekkürler! — Hiç sorun değil. | work, social, phone
+@ anything-else | pattern | Anything else? | Başka bir şey? | Kasada siparişin bitip bitmediğini sorar. "Will that be all?" biraz daha resmîdir. | Anything else I can help you with? = Yardımcı olabileceğim başka bir şey var mı? | shopping
+@ thats-it | pattern | That's it | Bu kadar / Hepsi bu | "Anything else?" sorusuna en doğal cevap. "That's all" da olur. | That's it for today, see you tomorrow. = Bugünlük bu kadar, yarın görüşürüz. | shopping
+@ name-for-the-order | pattern | Can I get a name for the order? | Sipariş için bir isim alabilir miyim? | Kahve zincirlerinde bardağa isim yazmak için sorulur. Kısa cevap verin: "It's …" | Can I get a name for that? = Bunun için bir isim alabilir miyim?
+@ in-a-sec | slang | in a sec | Birazdan / hemen | "in a second"ın kısası, gündelik konuşmada çok sık. Resmî yazışmada kullanmayın. | I'll be there in a sec! = Hemen geliyorum! | social
+@ are-you-ready-to-order | pattern | Are you ready to order? | Sipariş vermeye hazır mısınız? | Restoranda garsonun klasik sorusu. Hazır değilseniz: "Could we have a few more minutes?" | Are you guys ready to order, or do you need a minute? = Sipariş vermeye hazır mısınız, yoksa biraz daha zaman ister misiniz?
+@ ill-have | pattern | I'll have … | … alayım | Restoranda sipariş vermenin en doğal yolu. "I'll have the soup, please." | I'll have what she's having. = Onun aldığından alayım.
+@ what-do-you-recommend | pattern | What do you recommend? | Ne önerirsiniz? | Menüde kararsız kaldığınızda garsona sorun. Daha gündelik hali: "What's good here?" | What do you recommend for dessert? = Tatlı olarak ne önerirsiniz?
+@ on-the-side | pattern | on the side | ayrı olarak / yanında (ayrı tabakta) | Sosu ya da garnitürü yemeğin üstüne değil, ayrı istemek için: "dressing on the side". | Can I get the sauce on the side? = Sosu ayrı alabilir miyim?
+@ coming-right-up | pattern | Coming right up! | Hemen geliyor! | Garson ya da barmenin siparişi aldığını gösteren neşeli cevap. | Two coffees? Coming right up! = İki kahve mi? Hemen geliyor!
+@ the-check | pattern | Could we get the check? | Hesabı alabilir miyiz? | ABD'de "check", İngiltere'de "bill" denir. El işaretiyle de istenebilir ama söylemek daha kibar. | Excuse me, could I get the check when you get a chance? = Affedersiniz, fırsat bulduğunuzda hesabı alabilir miyim?
+@ split-the-bill | pattern | split the bill | hesabı bölüşmek | Arkadaşlarla hesabı paylaşmak. Garsona: "Can we split it?" ya da "Separate checks, please." | Let's just split the bill three ways. = Hesabı üçe bölelim gitsin.
+@ its-on-me | idiom | It's on me | Benden / Ben ısmarlıyorum | Hesabı sizin ödeyeceğinizi söylemenin samimi yolu. Benzeri: "My treat." | Put your wallet away, it's on me tonight. = Cüzdanını kaldır, bu akşam benden.
+@ keep-the-change | pattern | Keep the change | Üstü kalsın | Nakit öderken bahşiş bırakmanın kısa yolu. | Here's twenty, keep the change. = Buyrun yirmi, üstü kalsın. | transit
+@ table-for-two | pattern | Table for two? | İki kişilik masa mı? | Restoran girişinde görevlinin sorusu. Siz de söyleyebilirsiniz: "Hi, a table for two, please." | Could we get a table for four by the window? = Pencere kenarında dört kişilik bir masa alabilir miyiz?
+@ theres-a-wait | pattern | There's a wait | Beklemek gerekiyor / Sıra var | Restoran doluysa söylenir: "There's about a twenty-minute wait." | Sorry, there's a wait of about half an hour. = Kusura bakmayın, yarım saat kadar bekleme var.
+@ put-you-down | phrasal | put (someone) down | (birini listeye) yazmak | Bekleme listesine ya da rezervasyona isim yazmak: "I'll put you down for 8 o'clock." | Can you put me down for two people at seven? = Beni saat yedi için iki kişi olarak yazabilir misiniz?
+@ grab-a-drink | slang | grab a drink | bir şeyler içmek | "grab" gündelik dilde "hızlıca almak/yapmak" demek: grab a bite, grab a coffee. | Want to grab a drink after work? = İşten sonra bir şeyler içelim mi? | social
+@ mix-up | pattern | a mix-up | karışıklık / yanlışlık | Siparişte ya da rezervasyonda bir hata olduğunu kibarca söylemek için: "I think there's been a mix-up." | Sorry, there was a mix-up with your booking. = Üzgünüz, rezervasyonunuzda bir karışıklık olmuş. | travel
+@ i-ordered | pattern | I ordered …, not … | … değil, … sipariş etmiştim | Yanlış gelen siparişi düzeltmenin net ve kibar yolu. | I think I ordered the small one, not the large. = Sanırım büyüğü değil küçüğü sipariş etmiştim.
+@ sorry-about-that | pattern | Sorry about that | Kusura bakmayın / Pardon | Küçük bir hata için hızlı özür. Daha resmîsi: "I apologize for that." | Sorry about that, I'll fix it right away. = Kusura bakmayın, hemen düzeltiyorum. | work, shopping
+@ on-the-house | idiom | on the house | müesseseden / ikram | Restoranın ücret almadan verdiği şey. | The desserts are on the house tonight. = Bu akşam tatlılar müesseseden.
+@ allergic-to | pattern | I'm allergic to … | … alerjim var | Alerjiyi açıkça söyleyin; garson mutfağa iletir. | My son is allergic to peanuts. = Oğlumun yer fıstığı alerjisi var. | health
+@ leave-out | phrasal | leave out | çıkarmak / koymamak | Yemekten bir malzemeyi çıkartmak için: "Could you leave out the onions?" | You can leave out the cheese if you want. = İstersen peyniri koymayabilirsin.
+@ double-check | pattern | double-check | iki kez kontrol etmek / teyit etmek | Emin olmak için tekrar kontrol etmek. Hem işte hem restoranda çok kullanılır. | Let me double-check the address before we leave. = Çıkmadan önce adresi bir daha kontrol edeyim. | work, airport
+@ grab-a-coffee | slang | grab a coffee | bir kahve içmek | Arkadaşa kısa buluşma teklif etmenin samimi yolu. | Let's grab a coffee sometime next week. = Haftaya bir ara kahve içelim. | social, work
+@ im-starving | slang | I'm starving | Açlıktan ölüyorum | Abartılı ama çok yaygın; sadece "çok açım" demek. | I skipped lunch, so I'm starving. = Öğle yemeğini atladım, açlıktan ölüyorum. | social
+@ my-treat | pattern | my treat | benden / ben ısmarlıyorum | "It's on me" ile aynı. "This one's my treat." | Dinner's my treat, you paid last time. = Yemek benden, geçen sefer sen ödemiştin. | social
+@ catch-up | phrasal | catch up | hasret gidermek / sohbet edip güncellenmek | Bir süredir görmediğiniz biriyle haberleşmek: "We should catch up!" | It was great to catch up with you yesterday. = Dün seninle sohbet edip hasret gidermek harikaydı. | social, work
+@ is-this-seat-taken | pattern | Is this seat taken? | Burası dolu mu? | Kafe, otobüs ya da toplantıda boş görünen bir yere oturmadan önce sorun. | Hi, sorry, is this seat taken or free? = Merhaba, pardon, bu koltuk dolu mu boş mu? | transit
+@ go-ahead | pattern | Go ahead | Buyrun / Tabii, devam edin | Birine izin verirken kullanılır: "Can I sit here? — Sure, go ahead." | If you have a question, go ahead and ask. = Sorunuz varsa buyrun sorun. | work, social
+@ whats-the-password | pattern | What's the Wi-Fi password? | Wi-Fi şifresi ne? | Kafede internet şifresini sormanın en kısa yolu. | Sorry, what's the Wi-Fi password again? = Pardon, Wi-Fi şifresi neydi? | travel
+@ make-it-a-combo | pattern | make it a combo | menü yapmak | Fast food'da sandviçe patates ve içecek ekleyip menü yapmak. İngiltere'de "make it a meal". | Do you want to make it a combo for two dollars more? = İki dolar fazlasına menü yapmak ister misiniz?
+@ free-refills | pattern | free refills | bedava doldurma | ABD'de birçok yerde içecekler ücretsiz yeniden doldurulur. "Can I get a refill?" | Do you do free refills on coffee? = Kahvede bedava doldurma var mı?
+@ hold-the | slang | hold the … | … koymayın | Siparişte malzeme çıkarmanın gündelik yolu: "A burger, hold the pickles." | One hot dog, hold the onions. = Bir sosisli, soğansız olsun.
+@ how-is-everything | pattern | How is everything? | Her şey yolunda mı? / Nasıl, beğendiniz mi? | Garson yemek sırasında masaya uğrayıp sorar. Kısa cevap: "Great, thanks!" | How is everything tasting so far? = Şimdiye kadar yemekleri beğendiniz mi?
+@ to-die-for | idiom | to die for | harika / bayılmalık | Bir şeyin çok güzel olduğunu söylemenin abartılı yolu. | Their chocolate cake is to die for. = Çikolatalı pastaları bayılmalık.
+@ on-the-salty-side | pattern | a bit on the … side | biraz … (fazla) | Eleştiriyi yumuşatmanın kibar yolu: "a bit on the expensive side" (biraz pahalı). | The hotel was a bit on the expensive side. = Otel biraz pahalıydı. | travel, shopping
+@ im-stuffed | slang | I'm stuffed | Patladım / Çok doydum | Tatlı teklifini geri çevirirken sık kullanılır. | No dessert for me, I'm stuffed. = Bana tatlı yok, çok doydum. | social
+@ box-this-up | phrasal | box (something) up | paket yapmak | Restoranda artan yemeği götürmek için: "Could you box this up for me?" | Could I get a box for the leftovers? = Artanlar için bir kutu alabilir miyim?
+
+== cafe-01 | A2 | Götürmek için kahve | Barista | Sen
+A: Hi there! [[what-can-i-get-you|What can I get you]]? = Merhaba! Ne alırsınız?
+B: Hi. [[can-i-get|Can I get]] a medium latte, please? = Merhaba. Orta boy bir latte alabilir miyim lütfen?
+A: Sure. [[for-here-or-to-go|For here or to go]]? = Tabii. Burada mı, götürmek için mi?
+B: To go, please. And [[could-you-make-it|could you make it]] with oat milk? = Götürmek için lütfen. Bir de yulaf sütüyle yapabilir misiniz?
+A: [[no-problem|No problem]]. [[anything-else|Anything else]]? = Sorun değil. Başka bir şey?
+B: [[thats-it|That's it]], thanks. = Bu kadar, teşekkürler.
+A: That'll be five fifty. [[name-for-the-order|Can I get a name for the order]]? = 5,50 tutuyor. Sipariş için bir isim alabilir miyim?
+B: It's Deniz. D-E-N-I-Z. = Deniz. D-E-N-İ-Z.
+A: Great. It'll be ready [[in-a-sec|in a sec]]. = Harika. Birazdan hazır olur.
+? Deniz kahvesini nerede içecek? | Kafede oturup | *Yanında götürecek | Eve sipariş verdi
+? Kahve hangi sütle yapılacak? | Normal süt | *Yulaf sütü | Badem sütü
+? Kahve ne zaman hazır olacak? | *Birazdan | Yarım saat sonra | Yarın
+
+== cafe-02 | A2 | Restoranda sipariş | Garson | Sen
+A: Hi, I'm Mike. [[are-you-ready-to-order|Are you ready to order]]? = Merhaba, ben Mike. Sipariş vermeye hazır mısınız?
+B: Almost. [[what-do-you-recommend|What do you recommend]]? = Neredeyse. Ne önerirsiniz?
+A: The grilled chicken is really popular. It comes with fries or a salad. = Izgara tavuk çok tutuluyor. Yanında patates kızartması ya da salata geliyor.
+B: OK, [[ill-have|I'll have]] the chicken with a salad. = Tamam, tavuğu salatayla alayım.
+A: Any dressing for the salad? = Salataya sos ister misiniz?
+B: Ranch, but [[on-the-side|on the side]], please. = Ranch olsun, ama ayrı lütfen.
+A: Sure. And to drink? = Tabii. İçecek olarak?
+B: Just water, thanks. = Sadece su, teşekkürler.
+A: [[coming-right-up|Coming right up]]! = Hemen geliyor!
+? Garson ne önerdi? | Balık | *Izgara tavuk | Makarna
+? Sos nasıl gelecek? | Salatanın üstünde | *Ayrı | Hiç gelmeyecek
+? Ne içecek sipariş edildi? | Kola | Kahve | *Su
+
+== cafe-03 | A2 | Hesabı istemek | Arkadaşın Emre | Sen
+A: That was delicious. Shall we ask for the bill? = Çok lezzetliydi. Hesabı isteyelim mi?
+B: Sure. Excuse me! [[the-check|Could we get the check]], please? = Olur. Affedersiniz! Hesabı alabilir miyiz lütfen?
+A: Do you want to [[split-the-bill|split the bill]]? = Hesabı bölüşelim mi?
+B: No way, [[its-on-me|it's on me]]. You paid last time. = Yok artık, benden. Geçen sefer sen ödedin.
+A: Are you sure? Thanks a lot! = Emin misin? Çok sağ ol!
+B: [[no-problem|No problem]]. Here's sixty dollars. = Sorun değil. Al, altmış dolar.
+A: The waiter's coming back with the change. = Garson para üstüyle geri geliyor.
+B: Oh, [[keep-the-change|keep the change]], thanks! = Ah, üstü kalsın, teşekkürler!
+? Hesabı kim ödüyor? | Emre | *Sen | Yarı yarıya
+? Neden o ödüyor? | Doğum günü olduğu için | *Geçen sefer Emre ödediği için | Kartı olduğu için
+? Para üstüne ne oluyor? | Geri alınıyor | *Garsona bahşiş kalıyor | Emre'ye veriliyor
+
+== cafe-04 | B1 | Masa beklemek | Karşılayan görevli | Sen
+A: Good evening! Do you have a reservation? = İyi akşamlar! Rezervasyonunuz var mı?
+B: No, we don't. Just a [[table-for-two|table for two]], please. = Hayır, yok. Sadece iki kişilik bir masa lütfen.
+A: I'm afraid [[theres-a-wait|there's a wait]] of about twenty minutes. = Maalesef yaklaşık yirmi dakika bekleme var.
+B: That's fine. Can you [[put-you-down|put us down]]? = Sorun değil. Bizi listeye yazabilir misiniz?
+A: Of course. What's the name? = Tabii. İsim nedir?
+B: Arda. A-R-D-A. = Arda. A-R-D-A.
+A: Got it. You're welcome to [[grab-a-drink|grab a drink]] at the bar while you wait. = Tamamdır. Beklerken barda bir şeyler içebilirsiniz.
+B: Great, we'll do that. = Harika, öyle yapalım.
+A: I'll come and find you when your table's ready. = Masanız hazır olunca gelip sizi bulurum.
+? Kaç kişilik masa isteniyor? | *İki | Dört | Altı
+? Ne kadar beklemeleri gerekiyor? | Beş dakika | *Yaklaşık yirmi dakika | Bir saat
+? Beklerken ne yapabilirler? | *Barda bir şey içmek | Dışarıda yürümek | Sipariş vermek
+
+== cafe-05 | B1 | Yanlış gelen sipariş | Garson | Sen
+B: Excuse me, I think there's been [[mix-up|a mix-up]]. = Affedersiniz, sanırım bir karışıklık olmuş.
+A: Oh no, what's wrong? = Eyvah, sorun nedir?
+B: [[i-ordered|I ordered]] the veggie burger, not the beef one. = Dana burger değil, sebzeli burger sipariş etmiştim.
+A: I'm so [[sorry-about-that|sorry about that]]. I'll take it back right away. = Çok özür dilerim. Hemen geri götürüyorum.
+B: Thanks. How long will it take? = Teşekkürler. Ne kadar sürer?
+A: About ten minutes. And your drink is [[on-the-house|on the house]] today. = Yaklaşık on dakika. Bugün içeceğiniz de bizden.
+B: Oh, that's very kind of you. = Ah, çok naziksiniz.
+A: Again, sorry for the trouble. = Tekrar, rahatsızlık için özür dileriz.
+? Hangi burger sipariş edilmişti? | Dana burger | *Sebzeli burger | Tavuk burger
+? Yeni burger ne zaman gelecek? | Hemen | *Yaklaşık on dakikada | Yarım saatte
+? Restoran özür olarak ne yapıyor? | Tatlı ikram ediyor | *İçeceği ücretsiz yapıyor | İndirim kuponu veriyor
+
+== cafe-06 | B1 | Alerji | Garson | Sen
+B: Before I order, I should mention that [[allergic-to|I'm allergic to]] nuts. = Sipariş vermeden önce söylemeliyim, fındık-fıstık alerjim var.
+A: Thanks for telling me. Which dish were you thinking of? = Söylediğiniz için teşekkürler. Hangi yemeği düşünüyordunuz?
+B: The Thai noodles. Do they have peanuts in them? = Tay usulü erişte. İçinde yer fıstığı var mı?
+A: They do, but the chef can [[leave-out|leave them out]]. = Var, ama şef çıkarabilir.
+B: What about the sauce? = Peki ya sos?
+A: Let me [[double-check|double-check]] with the kitchen to be safe. = Emin olmak için mutfakla bir kontrol edeyim.
+B: Thank you, I really appreciate it. = Teşekkürler, gerçekten minnettarım.
+A: [[no-problem|No problem]]. I'll be right back. = Sorun değil. Hemen dönüyorum.
+? Müşterinin neye alerjisi var? | Süte | *Kuruyemişe | Glutene
+? Garson sos için ne yapacak? | Sosu çıkaracak | *Mutfağa soracak | Başka sos getirecek
+? Erişteden ne çıkarılacak? | Sebzeler | *Yer fıstıkları | Et
+
+== cafe-07 | B1 | Arkadaşla kahve | Arkadaşın Selin | Sen
+A: Hey! It's been ages. Thanks for meeting me. = Selam! Görüşmeyeli asırlar oldu. Buluştuğun için sağ ol.
+B: Of course! I've wanted to [[grab-a-coffee|grab a coffee]] with you for weeks. = Ne demek! Haftalardır seninle bir kahve içmek istiyordum.
+A: Do you want something to eat too? [[im-starving|I'm starving]]. = Bir şey de yemek ister misin? Açlıktan ölüyorum.
+B: Sure, let's get a couple of muffins. They're [[my-treat|my treat]]. = Olur, birkaç muffin alalım. Benden.
+A: You're the best. So, how's the new job? = Sen bir tanesin. Eee, yeni iş nasıl?
+B: Busy, but good. There's so much to tell you. = Yoğun ama iyi. Sana anlatacak çok şey var.
+A: Me too. We really need to [[catch-up|catch up]] more often. = Benim de. Gerçekten daha sık görüşüp hasret gidermeliyiz.
+B: Definitely. Let's make it a monthly thing. = Kesinlikle. Bunu her ay yapalım.
+? Selin neden yemek istiyor? | Canı tatlı çektiği için | *Çok aç olduğu için | Doğum günü olduğu için
+? Muffinleri kim ödüyor? | Selin | *Sen | Kafe ikram ediyor
+? Ne sıklıkla görüşmeye karar veriyorlar? | Her hafta | *Her ay | Her yıl
+
+== cafe-08 | A2 | Kafede yer ve internet | Kafedeki kişi | Sen
+B: Excuse me, [[is-this-seat-taken|is this seat taken]]? = Affedersiniz, burası dolu mu?
+A: No, [[go-ahead|go ahead]]. = Hayır, buyrun.
+B: Thanks. Do you know if there's an outlet around here? = Teşekkürler. Buralarda priz var mı biliyor musunuz?
+A: Yeah, there's one under the table, on the left. = Evet, masanın altında, solda bir tane var.
+B: Perfect. And do you know [[whats-the-password|what the Wi-Fi password is]]? = Harika. Peki Wi-Fi şifresinin ne olduğunu biliyor musunuz?
+A: It's on the receipt. Here, you can look at mine. = Fişte yazıyor. Alın, benimkine bakabilirsiniz.
+B: That's really nice of you, thanks. = Çok naziksiniz, teşekkürler.
+A: [[no-problem|No problem]]. The internet is a bit slow, though. = Sorun değil. Ama internet biraz yavaş.
+? Priz nerede? | Kapının yanında | *Masanın altında, solda | Kasanın arkasında
+? Wi-Fi şifresi nerede yazıyor? | Duvarda | *Fişte | Menüde
+? İnternet nasılmış? | Çok hızlı | *Biraz yavaş | Hiç çalışmıyor
+
+== cafe-09 | A2 | Fast food | Kasiyer | Sen
+A: Hi, welcome! What can I get started for you? = Merhaba, hoş geldiniz! Ne hazırlayalım?
+B: [[can-i-get|Can I get]] a cheeseburger, [[hold-the|hold the]] pickles? = Turşusuz bir cheeseburger alabilir miyim?
+A: Sure. Do you want to [[make-it-a-combo|make it a combo]]? It comes with fries and a drink. = Tabii. Menü yapmak ister misiniz? Patates ve içecekle geliyor.
+B: Yes, please. A medium combo. = Evet, lütfen. Orta boy menü.
+A: What would you like to drink? = İçecek ne olsun?
+B: A lemonade. Do you have [[free-refills|free refills]]? = Limonata. Bedava doldurma var mı?
+A: Yes, the drink machine is right over there. = Evet, içecek makinesi hemen şurada.
+B: Great. [[thats-it|That's it]], thanks. = Harika. Bu kadar, teşekkürler.
+? Burgerde ne olmayacak? | Peynir | *Turşu | Soğan
+? Menüde neler var? | *Patates ve içecek | Salata ve tatlı | Sadece içecek
+? İçeceği tekrar doldurmak için ne yapılmalı? | Para ödemek | *Makineye gitmek | Kasaya sormak
+
+== cafe-10 | B2 | Yemek nasıldı? | Garson | Sen
+A: [[how-is-everything|How is everything]] tonight? = Bu akşam her şey yolunda mı?
+B: Honestly, the pasta is [[to-die-for|to die for]]. = Açıkçası makarna bayılmalık.
+A: I'm so glad to hear that. And the soup? = Bunu duyduğuma çok sevindim. Ya çorba?
+B: It's nice, but maybe [[on-the-salty-side|a bit on the salty side]]. = Güzel, ama belki biraz tuzlu.
+A: Thanks for letting me know, I'll pass that on to the chef. Can I tempt you with dessert? = Bildirdiğiniz için teşekkürler, şefe iletirim. Size bir tatlı önerebilir miyim?
+B: Oh, I couldn't. [[im-stuffed|I'm stuffed]]. = Ah, yiyemem. Çok doydum.
+A: No worries. Would you like me to [[box-this-up|box up]] the rest of your pasta? = Dert değil. Kalan makarnanızı paket yapmamı ister misiniz?
+B: Yes, please. It'll be my lunch tomorrow. = Evet, lütfen. Yarın öğle yemeğim olur.
+? Müşteri makarna hakkında ne düşünüyor? | Fazla baharatlı | *Harika | Soğuk
+? Çorbanın sorunu ne? | Az pişmiş | *Biraz tuzlu | Çok acı
+? Kalan makarnaya ne olacak? | Çöpe atılacak | *Paket yapılacak | Garson yiyecek

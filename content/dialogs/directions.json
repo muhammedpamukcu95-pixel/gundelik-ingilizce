@@ -1,0 +1,792 @@
+[
+  {
+    "id": "directions-01",
+    "placeId": "directions",
+    "titleTr": "Müzeye nasıl gidilir?",
+    "level": "A2",
+    "speakers": {
+      "A": "Yoldan geçen",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Excuse me, [[how-do-i-get-to|how do I get to]] the art museum?",
+        "tr": "Affedersiniz, sanat müzesine nasıl gidebilirim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. [[go-straight|Go straight]] down this street.",
+        "tr": "Tabii. Bu sokaktan düz gidin."
+      },
+      {
+        "speaker": "B",
+        "en": "OK, straight. And then?",
+        "tr": "Tamam, düz. Sonra?"
+      },
+      {
+        "speaker": "A",
+        "en": "At the bank, [[take-a-left|take a left]].",
+        "tr": "Bankanın oradan sola dönün."
+      },
+      {
+        "speaker": "B",
+        "en": "Left at the bank. Got it.",
+        "tr": "Bankadan sola. Anladım."
+      },
+      {
+        "speaker": "A",
+        "en": "The museum is about a minute later, [[on-your-right|on your right]].",
+        "tr": "Müze yaklaşık bir dakika sonra, sağınızda."
+      },
+      {
+        "speaker": "B",
+        "en": "Is it a big building?",
+        "tr": "Büyük bir bina mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Huge, with glass walls. [[you-cant-miss-it|You can't miss it]].",
+        "tr": "Kocaman, cam duvarlı. Gözden kaçıramazsınız."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Bankadan sonra hangi yöne dönülecek?",
+        "options": [
+          "Sağa",
+          "Sola",
+          "Geri"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Müze hangi tarafta?",
+        "options": [
+          "Solda",
+          "Sağda",
+          "Karşıda"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Müzenin binası nasıl?",
+        "options": [
+          "Küçük ve eski",
+          "Büyük, cam duvarlı",
+          "Kırmızı tuğla"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "directions-02",
+    "placeId": "directions",
+    "titleTr": "Uzak mı?",
+    "level": "A2",
+    "speakers": {
+      "A": "Otel resepsiyonisti",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, I want to visit the old market. [[is-it-far|Is it far from here]]?",
+        "tr": "Merhaba, eski çarşıyı gezmek istiyorum. Buradan uzak mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Not at all. [[its-a-ten-minute-walk|It's a ten-minute walk]].",
+        "tr": "Hiç değil. Yürüyerek on dakika."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. Which way do I go?",
+        "tr": "Harika. Hangi yöne gideyim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Turn right outside the hotel and walk [[a-couple-of|a couple of]] blocks.",
+        "tr": "Otelden çıkınca sağa dönün ve iki üç blok yürüyün."
+      },
+      {
+        "speaker": "B",
+        "en": "And then?",
+        "tr": "Sonra?"
+      },
+      {
+        "speaker": "A",
+        "en": "The entrance is just [[around-the-corner|around the corner]] from the big church.",
+        "tr": "Giriş, büyük kilisenin köşesini dönünce."
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect, thank you so much.",
+        "tr": "Harika, çok teşekkürler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Çarşı otelden ne kadar uzakta?",
+        "options": [
+          "Arabayla on dakika",
+          "Yürüyerek on dakika",
+          "Bir saat"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Otelden çıkınca hangi yöne dönülecek?",
+        "options": [
+          "Sağa",
+          "Sola",
+          "Düz"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "promptTr": "Çarşının girişi neye yakın?",
+        "options": [
+          "Otele",
+          "Büyük kiliseye",
+          "İstasyona"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "directions-03",
+    "placeId": "directions",
+    "titleTr": "Ben de buralı değilim",
+    "level": "A2",
+    "speakers": {
+      "A": "Turist",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Excuse me, [[do-you-know-where|do you know where]] the central station is?",
+        "tr": "Affedersiniz, merkez istasyonu nerede biliyor musunuz?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sorry, [[im-not-from-around-here|I'm not from around here]].",
+        "tr": "Kusura bakmayın, buralı değilim."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, OK. Do you know if there's a bus?",
+        "tr": "Ah, tamam. Otobüs var mı biliyor musunuz?"
+      },
+      {
+        "speaker": "B",
+        "en": "I'm not sure. [[your-best-bet|Your best bet is]] to ask at the information desk.",
+        "tr": "Emin değilim. En iyisi danışmaya sormanız."
+      },
+      {
+        "speaker": "A",
+        "en": "Where's that?",
+        "tr": "O nerede?"
+      },
+      {
+        "speaker": "B",
+        "en": "Inside the shopping center, [[next-to|next to]] the main entrance.",
+        "tr": "Alışveriş merkezinin içinde, ana girişin yanında."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks anyway!",
+        "tr": "Yine de teşekkürler!"
+      },
+      {
+        "speaker": "B",
+        "en": "[[no-problem|No problem]]. Good luck!",
+        "tr": "Sorun değil. İyi şanslar!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Turist neyi arıyor?",
+        "options": [
+          "Otelini",
+          "Merkez istasyonu",
+          "Bir restoranı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen ne öneriyorsun?",
+        "options": [
+          "Taksi çağırmayı",
+          "Danışmaya sormayı",
+          "Haritaya bakmayı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Danışma nerede?",
+        "options": [
+          "İstasyonda",
+          "AVM'nin ana girişinin yanında",
+          "Otelde"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "directions-04",
+    "placeId": "directions",
+    "titleTr": "Kayboldum",
+    "level": "B1",
+    "speakers": {
+      "A": "Esnaf",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, sorry to bother you. [[im-lost|I think I'm lost]].",
+        "tr": "Merhaba, rahatsız ettiğim için kusura bakmayın. Sanırım kayboldum."
+      },
+      {
+        "speaker": "A",
+        "en": "No worries. Where are you trying to go?",
+        "tr": "Dert etmeyin. Nereye gitmeye çalışıyorsunuz?"
+      },
+      {
+        "speaker": "B",
+        "en": "The Riverside Hotel. I followed the map but I [[end-up|ended up]] here.",
+        "tr": "Riverside Oteli'ne. Haritayı takip ettim ama kendimi burada buldum."
+      },
+      {
+        "speaker": "A",
+        "en": "Ah, you went the wrong way. You need to [[turn-around|turn around]].",
+        "tr": "Ah, yanlış yöne gitmişsiniz. Geri dönmeniz gerekiyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no. And then which way?",
+        "tr": "Eyvah. Sonra hangi yöne?"
+      },
+      {
+        "speaker": "A",
+        "en": "[[head-towards|Head toward]] the river. The hotel is right on the water.",
+        "tr": "Nehre doğru gidin. Otel tam suyun kenarında."
+      },
+      {
+        "speaker": "B",
+        "en": "How long will it take?",
+        "tr": "Ne kadar sürer?"
+      },
+      {
+        "speaker": "A",
+        "en": "Fifteen minutes, maybe less.",
+        "tr": "On beş dakika, belki daha az."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Sen nereye gitmeye çalışıyorsun?",
+        "options": [
+          "İstasyona",
+          "Riverside Oteli'ne",
+          "Nehre"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Neden kayboldun?",
+        "options": [
+          "Haritan yoktu",
+          "Yanlış yöne gittin",
+          "Otobüsü kaçırdın"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Otel nerede?",
+        "options": [
+          "Dağın tepesinde",
+          "Nehrin kenarında",
+          "Şehir merkezinde"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "directions-05",
+    "placeId": "directions",
+    "titleTr": "Haritada göster",
+    "level": "A2",
+    "speakers": {
+      "A": "Kafe çalışanı",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, [[im-looking-for|I'm looking for]] a bookstore called Page One.",
+        "tr": "Merhaba, Page One adında bir kitapçı arıyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, I know it. It's [[across-from|across from]] the city library.",
+        "tr": "Ah, biliyorum. Şehir kütüphanesinin karşısında."
+      },
+      {
+        "speaker": "B",
+        "en": "Sorry, I don't know where the library is. [[could-you-show-me|Could you show me on the map]]?",
+        "tr": "Pardon, kütüphanenin yerini bilmiyorum. Haritada gösterebilir misiniz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure, give me your phone. Here, we're here, and the library is here.",
+        "tr": "Tabii, telefonunuzu verin. Bakın, biz buradayız, kütüphane de burada."
+      },
+      {
+        "speaker": "B",
+        "en": "And the bookstore is [[next-to|next to]] that café?",
+        "tr": "Kitapçı da şu kafenin yanında mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. It has a green door.",
+        "tr": "Aynen. Yeşil bir kapısı var."
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you, that's really helpful.",
+        "tr": "Teşekkürler, çok işime yaradı."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kitapçı neyin karşısında?",
+        "options": [
+          "Postanenin",
+          "Şehir kütüphanesinin",
+          "Parkın"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Çalışan yeri nasıl gösteriyor?",
+        "options": [
+          "Kâğıda çizerek",
+          "Telefondaki haritada",
+          "Elleriyle işaret ederek"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kitapçının kapısı ne renk?",
+        "options": [
+          "Kırmızı",
+          "Mavi",
+          "Yeşil"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": "directions-06",
+    "placeId": "directions",
+    "titleTr": "Kestirme yol",
+    "level": "B1",
+    "speakers": {
+      "A": "Arkadaşın Can",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "The concert starts in twenty minutes. Are we going to make it?",
+        "tr": "Konser yirmi dakikaya başlıyor. Yetişecek miyiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "If we [[cut-through|cut through]] the park, we'll save time.",
+        "tr": "Parkın içinden kestirirsek zaman kazanırız."
+      },
+      {
+        "speaker": "A",
+        "en": "Good idea. How far is it from the other side?",
+        "tr": "İyi fikir. Öbür taraftan ne kadar uzak?"
+      },
+      {
+        "speaker": "B",
+        "en": "Ten minutes, [[give-or-take|give or take]].",
+        "tr": "Aşağı yukarı on dakika."
+      },
+      {
+        "speaker": "A",
+        "en": "And we don't have to walk [[all-the-way|all the way]] around?",
+        "tr": "Ve tüm yolu dolaşmak zorunda kalmıyoruz, değil mi?"
+      },
+      {
+        "speaker": "B",
+        "en": "No. The concert hall is [[a-stones-throw|a stone's throw]] from the park gate.",
+        "tr": "Hayır. Konser salonu park kapısına çok yakın."
+      },
+      {
+        "speaker": "A",
+        "en": "Perfect. Let's go!",
+        "tr": "Harika. Hadi gidelim!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Konser ne zaman başlıyor?",
+        "options": [
+          "On dakikaya",
+          "Yirmi dakikaya",
+          "Bir saate"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Zaman kazanmak için ne yapıyorlar?",
+        "options": [
+          "Taksiye biniyorlar",
+          "Parkın içinden geçiyorlar",
+          "Koşuyorlar"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Konser salonu park kapısına uzak mı?",
+        "options": [
+          "Hayır, çok yakın",
+          "Evet, çok uzak",
+          "Bilmiyorlar"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "directions-07",
+    "placeId": "directions",
+    "titleTr": "Bir turiste tarif vermek",
+    "level": "B1",
+    "speakers": {
+      "A": "Turist",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Excuse me, is there a post office around here?",
+        "tr": "Affedersiniz, buralarda postane var mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes. Walk down this road and turn left [[at-the-lights|at the lights]].",
+        "tr": "Evet. Bu yoldan aşağı yürüyün ve ışıklardan sola dönün."
+      },
+      {
+        "speaker": "A",
+        "en": "Left at the lights. OK.",
+        "tr": "Işıklardan sola. Tamam."
+      },
+      {
+        "speaker": "B",
+        "en": "Then [[keep-going|keep going]] for about two minutes.",
+        "tr": "Sonra yaklaşık iki dakika devam edin."
+      },
+      {
+        "speaker": "A",
+        "en": "Is it easy to find?",
+        "tr": "Bulması kolay mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes. You'll [[go-past|go past]] a big supermarket, and the post office is right after it.",
+        "tr": "Evet. Büyük bir süpermarketin önünden geçeceksiniz, postane hemen ondan sonra."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you very much!",
+        "tr": "Çok teşekkür ederim!"
+      },
+      {
+        "speaker": "B",
+        "en": "You're welcome. [[you-cant-miss-it|You can't miss it]].",
+        "tr": "Rica ederim. Gözden kaçıramazsınız."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Turist ne arıyor?",
+        "options": [
+          "Süpermarket",
+          "Postane",
+          "Banka"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Nereden sola dönülecek?",
+        "options": [
+          "Süpermarketten",
+          "Trafik ışıklarından",
+          "Köprüden"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Postane neyin hemen arkasında?",
+        "options": [
+          "Büyük bir süpermarketin",
+          "Bir okulun",
+          "Bir kilisenin"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "directions-08",
+    "placeId": "directions",
+    "titleTr": "Yakında ATM",
+    "level": "A2",
+    "speakers": {
+      "A": "Yoldan geçen",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Sorry, [[is-there-a-near-here|is there an ATM near here]]?",
+        "tr": "Pardon, buralarda ATM var mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, there's one [[just-down-the-street|just down the street]].",
+        "tr": "Evet, sokağın biraz ilerisinde bir tane var."
+      },
+      {
+        "speaker": "B",
+        "en": "Which side?",
+        "tr": "Hangi tarafta?"
+      },
+      {
+        "speaker": "A",
+        "en": "On the left, [[across-from|across from]] the flower shop.",
+        "tr": "Solda, çiçekçinin karşısında."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. Do you know if it takes foreign cards?",
+        "tr": "Harika. Yabancı kartları kabul ediyor mu biliyor musunuz?"
+      },
+      {
+        "speaker": "A",
+        "en": "I think so, but there might be a fee.",
+        "tr": "Sanırım ediyor, ama ücret kesebilir."
+      },
+      {
+        "speaker": "B",
+        "en": "OK, thanks for your help.",
+        "tr": "Tamam, yardımınız için teşekkürler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "ATM nerede?",
+        "options": [
+          "Sokağın biraz ilerisinde",
+          "Başka bir mahallede",
+          "Bankanın içinde"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "promptTr": "ATM neyin karşısında?",
+        "options": [
+          "Fırının",
+          "Çiçekçinin",
+          "Eczanenin"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Yabancı kartla ilgili ne söyleniyor?",
+        "options": [
+          "Hiç kabul etmiyor",
+          "Kabul ediyor ama ücret olabilir",
+          "Ücretsiz"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "directions-09",
+    "placeId": "directions",
+    "titleTr": "Şarj bitti, yol kayıp",
+    "level": "B2",
+    "speakers": {
+      "A": "Arkadaşın Ece",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Can you check the map? [[my-phone-died|My phone died]] an hour ago.",
+        "tr": "Haritaya bakabilir misin? Telefonumun şarjı bir saat önce bitti."
+      },
+      {
+        "speaker": "B",
+        "en": "I'm trying, but there's no signal. We're [[in-the-middle-of-nowhere|in the middle of nowhere]].",
+        "tr": "Deniyorum ama çekmiyor. Dağın başındayız."
+      },
+      {
+        "speaker": "A",
+        "en": "Great. So how do we [[figure-out|figure out]] where we are?",
+        "tr": "Ne güzel. Peki nerede olduğumuzu nasıl çözeceğiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "I think we should just [[the-way-we-came|go back the way we came]].",
+        "tr": "Bence geldiğimiz yoldan geri dönelim."
+      },
+      {
+        "speaker": "A",
+        "en": "You remember the way?",
+        "tr": "Yolu hatırlıyor musun?"
+      },
+      {
+        "speaker": "B",
+        "en": "More or less. We passed a gas station about [[a-couple-of|a couple of]] miles back.",
+        "tr": "Aşağı yukarı. İki üç mil geride bir benzinlikten geçmiştik."
+      },
+      {
+        "speaker": "A",
+        "en": "OK. They'll know how to get to the town from there.",
+        "tr": "Tamam. Oradakiler kasabaya nasıl gidileceğini bilir."
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. And maybe they'll let us charge your phone.",
+        "tr": "Aynen. Belki telefonunu şarj etmemize de izin verirler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Ece neden haritaya bakamıyor?",
+        "options": [
+          "Haritası yok",
+          "Telefonunun şarjı bitti",
+          "Gözlüğü yok"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Neden sen de haritayı açamıyorsun?",
+        "options": [
+          "Telefon çekmiyor",
+          "Uygulama yok",
+          "Pil bitti"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "promptTr": "Ne yapmaya karar veriyorlar?",
+        "options": [
+          "Orada beklemeye",
+          "Geldikleri yoldan dönmeye",
+          "Otostop çekmeye"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "directions-10",
+    "placeId": "directions",
+    "titleTr": "Yürüyelim mi, taksi mi?",
+    "level": "B1",
+    "speakers": {
+      "A": "Otel resepsiyonisti",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Is the castle [[within-walking-distance|within walking distance]]?",
+        "tr": "Kale yürüme mesafesinde mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Technically yes, it's about thirty minutes. But [[i-wouldnt-recommend|I wouldn't recommend]] walking.",
+        "tr": "Teknik olarak evet, yaklaşık otuz dakika. Ama yürümenizi önermem."
+      },
+      {
+        "speaker": "B",
+        "en": "Why not?",
+        "tr": "Neden?"
+      },
+      {
+        "speaker": "A",
+        "en": "It's uphill [[all-the-way|all the way]], and it's very hot today.",
+        "tr": "Yol baştan sona yokuş ve bugün çok sıcak."
+      },
+      {
+        "speaker": "B",
+        "en": "I see. How much is a taxi?",
+        "tr": "Anlıyorum. Taksi ne kadar?"
+      },
+      {
+        "speaker": "A",
+        "en": "About fifteen euros.",
+        "tr": "Yaklaşık on beş avro."
+      },
+      {
+        "speaker": "B",
+        "en": "Hmm. [[is-it-worth|Is it worth]] visiting?",
+        "tr": "Hımm. Gezmeye değer mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Absolutely. The view from the top is amazing.",
+        "tr": "Kesinlikle. Tepeden manzara muhteşem."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kaleye yürüyerek ne kadar sürer?",
+        "options": [
+          "On dakika",
+          "Otuz dakika",
+          "Bir saat"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Resepsiyonist neden yürümeyi önermiyor?",
+        "options": [
+          "Yol tehlikeli",
+          "Yokuş ve hava çok sıcak",
+          "Kale kapalı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kale gezmeye değer mi?",
+        "options": [
+          "Hayır",
+          "Evet, manzarası harika",
+          "Bilmiyor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]
