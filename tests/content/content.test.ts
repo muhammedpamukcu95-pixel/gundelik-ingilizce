@@ -15,12 +15,20 @@ describe('shipped content', () => {
 
 import { readFileSync, readdirSync } from 'node:fs';
 // @ts-expect-error plain JS module
-import { parseContentText } from '../../scripts/content-format.mjs';
+import { parseContentText, parseReadingsText, parseWordsText } from '../../scripts/content-format.mjs';
 
 describe('content sources', () => {
-  const files = readdirSync('content/src').filter((f) => f.endsWith('.txt'));
+  const files = readdirSync('content/src').filter((f) => f.endsWith('.txt') && f !== 'words.txt');
   it('exist for every place', () => {
     expect(files.map((f) => f.replace('.txt', '')).sort()).toEqual(loadContent().places.map((p) => p.id).sort());
+  });
+  it('readings and words match the generated JSON', () => {
+    const rdir = 'content/src/readings';
+    for (const f of readdirSync(rdir).filter((x) => x.endsWith('.txt'))) {
+      const id = f.replace('.txt', '');
+      expect(JSON.parse(readFileSync(`content/readings/${id}.json`, 'utf8'))).toEqual(parseReadingsText(readFileSync(`${rdir}/${f}`, 'utf8'), id));
+    }
+    expect(JSON.parse(readFileSync('content/words.json', 'utf8'))).toEqual(parseWordsText(readFileSync('content/src/words.txt', 'utf8')));
   });
   it.each(files)('%s matches the generated JSON (run npm run content)', (f) => {
     const id = f.replace('.txt', '');
@@ -31,8 +39,16 @@ describe('content sources', () => {
 });
 
 describe('content size', () => {
-  it('has about ten dialogs per place', () => {
+  it('has ten dialogs per everyday place', () => {
     const c = loadContent();
-    for (const p of c.places) expect(c.dialogs.filter((d) => d.placeId === p.id).length, p.id).toBeGreaterThanOrEqual(10);
+    for (const p of c.places.filter((x) => x.group !== 'advanced')) expect(c.dialogs.filter((d) => d.placeId === p.id).length, p.id).toBeGreaterThanOrEqual(10);
+  });
+  it('has 11 dialogs, 4 podcasts and 4 readings per advanced topic', () => {
+    const c = loadContent();
+    for (const p of c.places.filter((x) => x.group === 'advanced')) {
+      expect(c.dialogs.filter((d) => d.placeId === p.id && d.kind !== 'podcast').length, p.id).toBe(11);
+      expect(c.dialogs.filter((d) => d.placeId === p.id && d.kind === 'podcast').length, p.id).toBe(4);
+      expect(c.readings.filter((r) => r.placeId === p.id).length, p.id).toBe(4);
+    }
   });
 });

@@ -1,9 +1,10 @@
 import { phraseIdsOf, plainText } from './markup';
 import type { ContentBundle } from './types';
+import { lookupWord, tokenize } from './words';
 
 const PROFANITY = ['fuck', 'fucking', 'shit', 'bitch', 'asshole', 'dick', 'cunt', 'bastard', 'damn', 'goddamn', 'motherfucker', 'bullshit', 'piss'];
 const profane = (s: string) => PROFANITY.some((w) => new RegExp(`\\b${w}\\b`, 'i').test(s));
-const LEVELS = ['A2', 'B1', 'B2'];
+const LEVELS = ['A2', 'B1', 'B2', 'C1'];
 const KINDS = ['idiom', 'slang', 'phrasal_verb', 'pattern'];
 
 /** Returns a list of problems (empty = valid). Messages are for the developer. */
@@ -29,9 +30,11 @@ export function validateContent(b: ContentBundle): string[] {
     const at = `dialog ${d.id}`;
     if (!places.has(d.placeId)) errors.push(`${at}: unknown place "${d.placeId}"`);
     if (!LEVELS.includes(d.level)) errors.push(`${at}: bad level "${d.level}"`);
-    if (d.lines.length < 6 || d.lines.length > 12) errors.push(`${at}: needs 6–12 lines, has ${d.lines.length}`);
+    const podcast = d.kind === 'podcast';
+    const [minL, maxL, minP] = podcast ? [30, 70, 5] : [6, 16, 3];
+    if (d.lines.length < minL || d.lines.length > maxL) errors.push(`${at}: needs ${minL}–${maxL} lines, has ${d.lines.length}`);
     const ids = phraseIdsOf(d);
-    if (ids.length < 3) errors.push(`${at}: needs at least 3 distinct phrases, has ${ids.length}`);
+    if (ids.length < minP) errors.push(`${at}: needs at least ${minP} distinct phrases, has ${ids.length}`);
     for (const id of ids) if (!phrases.has(id)) errors.push(`${at}: unknown phrase "${id}"`);
     d.lines.forEach((l, i) => {
       if (l.speaker !== 'A' && l.speaker !== 'B') errors.push(`${at} line ${i + 1}: bad speaker "${l.speaker}"`);
@@ -54,6 +57,32 @@ export function validateContent(b: ContentBundle): string[] {
     else if (dialogLines.has(p.example.en.trim().toLowerCase())) errors.push(`${at}: example copies a dialog line`);
     for (const pl of p.placeIds) if (!places.has(pl)) errors.push(`${at}: unknown place "${pl}"`);
     if (profane(p.text) || profane(p.example?.en ?? '')) errors.push(`${at}: profanity`);
+  }
+
+  dup('reading', b.readings.map((r) => r.id));
+  const owner = new Map<string, string>();
+  for (const w of b.words) {
+    for (const f of [w.lemma, ...w.forms].map((x) => x.toLowerCase())) {
+      if (owner.has(f) && owner.get(f) !== w.lemma) errors.push(`word form "${f}" belongs to "${owner.get(f)}" and "${w.lemma}"`);
+      owner.set(f, w.lemma);
+    }
+    if (!w.everyday?.trim()) errors.push(`word ${w.lemma}: missing everyday meaning`);
+  }
+  for (const r of b.readings) {
+    const at = `reading ${r.id}`;
+    if (!places.has(r.placeId)) errors.push(`${at}: unknown place "${r.placeId}"`);
+    if (!LEVELS.includes(r.level)) errors.push(`${at}: bad level "${r.level}"`);
+    if (r.paragraphs.length < 2) errors.push(`${at}: needs at least 2 paragraphs`);
+    if (r.questions.length < 2) errors.push(`${at}: needs at least 2 questions`);
+    r.questions.forEach((q, i) => {
+      if (q.answerIndex < 0 || q.answerIndex >= q.options.length) errors.push(`${at} question ${i + 1}: answerIndex out of range`);
+    });
+    const missing = new Set<string>();
+    for (const p of r.paragraphs) {
+      if (profane(p)) errors.push(`${at}: profanity`);
+      for (const t of tokenize(p)) if (!lookupWord(t, b.words, r.names)) missing.add(t.toLowerCase().replace(/’/g, "'"));
+    }
+    for (const m of missing) errors.push(`${at}: unknown word "${m}"`);
   }
 
   for (const s of b.practice) {

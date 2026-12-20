@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error plain JS module
-import { parseContentText } from '../../scripts/content-format.mjs';
+import { parseContentText, parseReadingsText, parseWordsText } from '../../scripts/content-format.mjs';
 
 const SAMPLE = `
 # comment lines and blank lines are ignored
@@ -41,5 +41,38 @@ describe('parseContentText', () => {
     expect(() => parseContentText('== x | A2 | t | a | b\nA: no translation here', 'cafe')).toThrow(/line 2/);
     expect(() => parseContentText('@ a | pattern | b', 'cafe')).toThrow(/line 1/);
     expect(() => parseContentText('? Soru | a | b', 'cafe')).toThrow(/line 1/);
+  });
+});
+
+describe('podcasts', () => {
+  it('reads a podcast header', () => {
+    const { dialogs } = parseContentText('=P career-p1 | C1 | Maaş pazarlığı | Host Amy | Host Ben\nA: Hi = Selam', 'career');
+    expect(dialogs[0]).toMatchObject({ id: 'career-p1', kind: 'podcast', level: 'C1', speakers: { A: 'Host Amy', B: 'Host Ben' } });
+  });
+});
+
+describe('parseReadingsText', () => {
+  it('reads readings with source, names, paragraphs and questions', () => {
+    const text = `== read-1 | B2 | Kızıl Saçlılar | The Red-Headed League | adapted | Arthur Conan Doyle | 1891 | Kamu malı eserden uyarlama
+N: Holmes, Watson
+P: First paragraph.
+P: Second paragraph.
+? Soru? | a | *b`;
+    expect(parseReadingsText(text, 'culture')).toEqual([{
+      id: 'read-1', placeId: 'culture', level: 'B2', titleTr: 'Kızıl Saçlılar', titleEn: 'The Red-Headed League',
+      source: { kind: 'adapted', author: 'Arthur Conan Doyle', year: '1891', note: 'Kamu malı eserden uyarlama' },
+      names: ['Holmes', 'Watson'], paragraphs: ['First paragraph.', 'Second paragraph.'],
+      questions: [{ promptTr: 'Soru?', options: ['a', 'b'], answerIndex: 1 }],
+    }]);
+  });
+});
+
+describe('parseWordsText', () => {
+  it('reads words; "-" means none', () => {
+    const text = '@ run | fiil | runs, ran, running | koşmak | yönetmek (bir şirketi) | Bilişim: çalıştırmak | She runs a café. = Bir kafe işletiyor.\n@ odd | sıfat | - | tuhaf | - | Matematik: tek (sayı) | -';
+    expect(parseWordsText(text)).toEqual([
+      { lemma: 'run', pos: 'fiil', forms: ['runs', 'ran', 'running'], everyday: 'koşmak', formal: 'yönetmek (bir şirketi)', technical: 'Bilişim: çalıştırmak', example: { en: 'She runs a café.', tr: 'Bir kafe işletiyor.' } },
+      { lemma: 'odd', pos: 'sıfat', forms: [], everyday: 'tuhaf', formal: null, technical: 'Matematik: tek (sayı)', example: null },
+    ]);
   });
 });

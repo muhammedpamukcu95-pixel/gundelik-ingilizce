@@ -1,7 +1,7 @@
-export type Level = 'A2' | 'B1' | 'B2';
+export type Level = 'A2' | 'B1' | 'B2' | 'C1';
 export type PhraseKind = 'idiom' | 'slang' | 'phrasal_verb' | 'pattern';
 
-export interface Place { id: string; titleTr: string; icon: string; order: number }
+export interface Place { id: string; titleTr: string; icon: string; order: number; group?: 'everyday' | 'advanced' }
 
 export interface Phrase {
   id: string;
@@ -20,6 +20,8 @@ export interface Question { promptTr: string; options: string[]; answerIndex: nu
 
 export interface Dialog {
   id: string;
+  /** 'podcast' = long two-host episode (listen + questions only). Default 'dialog'. */
+  kind?: 'dialog' | 'podcast';
   placeId: string;
   titleTr: string;
   level: Level;
@@ -36,11 +38,38 @@ export interface PracticeSentence {
   source: { tatoebaId: number; author: string; license: 'CC BY 2.0 FR' | 'CC0' };
 }
 
+export interface Reading {
+  id: string;
+  placeId: string;
+  level: Level;
+  titleTr: string;
+  titleEn: string;
+  source: { kind: 'adapted' | 'original'; author: string; year: string; note: string };
+  /** Proper names in the text (shown as "özel isim"). */
+  names: string[];
+  paragraphs: string[];
+  questions: Question[];
+}
+
+export interface Word {
+  lemma: string;
+  /** Turkish part of speech: isim, fiil, sıfat, zarf, … */
+  pos: string;
+  forms: string[];
+  everyday: string;
+  formal: string | null;
+  /** "Alan: anlam", e.g. "Bilişim: çalıştırmak" */
+  technical: string | null;
+  example: { en: string; tr: string } | null;
+}
+
 export interface ContentBundle {
   places: Place[];
   phrases: Phrase[];
   dialogs: Dialog[];
   practice: PracticeSentence[];
+  readings: Reading[];
+  words: Word[];
 }
 
 export const KIND_TR: Record<PhraseKind, string> = {
