@@ -77,3 +77,6 @@ button.phrase { all: unset; background: var(--phrase); border-radius: 6px; paddi
 .flash { text-align: left; }
 .settings label { margin: 6px 0; gap: 8px; }
 fieldset label { margin-right: 12px; }
+.install { border-color: var(--accent); }
+.install ol { padding-left: 1.2rem; }
+.kbd { border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; white-space: nowrap; }

@@ -3,6 +3,7 @@ import { loadContent } from '../content';
 import { openStore, type Settings, type Store } from '../storage/db';
 import { AppProvider } from './AppContext';
 import { getRecognizer } from './recognizer';
+import { requestPersistence } from './persist';
 import { useRoute, type Route } from './router';
 import { Home } from '../screens/Home';
 import { Place } from '../screens/Place';
@@ -32,6 +33,7 @@ export function App() {
   const [error, setError] = useState('');
 
   useEffect(() => {
+    requestPersistence();
     openStore()
       .then(async (store) => setReady({ store, settings: await store.getSettings() }))
       .catch(() => setError('Veriler açılamadı. Gizli sekmede ya da depolama kapalıyken uygulama ilerlemenizi kaydedemez.'));

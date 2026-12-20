@@ -3,6 +3,7 @@ import { toHash } from '../app/router';
 import { localDay } from '../progress/day';
 import { dueCards } from '../progress/srs';
 import { STEPS } from '../storage/db';
+import { InstallGuide } from '../app/InstallGuide';
 
 export function Home() {
   const { content, store } = useApp();
@@ -18,6 +19,7 @@ export function Home() {
         <h1>Gündelik İngilizce</h1>
         <span class="streak">{`🔥 ${data?.streak.current ?? 0} gün`}</span>
       </div>
+      <InstallGuide />
       {data && data.due > 0 ? (
         <a class="button primary block" href={toHash({ name: 'review' })}>{`Tekrar: ${data.due} kalıp ▶`}</a>
       ) : (
