@@ -113,7 +113,7 @@
 @ meeting | isim | meetings | toplantı | görüşme | - | -
 @ message | isim | messages | mesaj | ileti | - | -
 @ mind | isim | minds | akıl, zihin | - | - | -
-@ misunderstand | fiil | misunderstands, misunderstood, misunderstanding | yanlış anlamak | - | - | -
+@ misunderstand | fiil | misunderstands, misunderstood | yanlış anlamak | - | - | -
 @ modern | sıfat | - | modern, günümüz | çağdaş | - | -
 @ money | isim | - | para | - | - | -
 @ morning | isim | mornings | sabah | - | - | -
@@ -246,3 +246,163 @@
 @ year | isim | years | yıl | - | - | -
 @ young | sıfat | younger | genç | - | - | -
 @ let | fiil | lets, letting | izin vermek, bırakmak | müsaade etmek | Bilişim: let (değişken tanımlama) | Let me know. = Bana haber ver.
+# — Fikir tartışma okumaları
+@ afraid | sıfat | - | korkmuş, korkan | endişeli | - | I'm afraid of dogs. = Köpeklerden korkarım.
+@ age | isim | ages | yaş; çağ, dönem | - | Tarih: çağ (the age of mass media) | -
+@ agree | fiil | agrees, agreed, agreeing | katılmak, aynı fikirde olmak; kabul etmek | mutabık olmak | - | -
+@ air | isim | - | hava | - | - | -
+@ almost | zarf | - | neredeyse | - | - | -
+@ along | edat | - | boyunca; (come along) gelip çıkmak | - | - | -
+@ angry | sıfat | angrier | kızgın | öfkeli | - | -
+@ answer | isim | answers, answered, answering | cevap; cevaplamak | yanıt | - | -
+@ attack | isim | attacks, attacked, attacking | saldırı; saldırmak | - | Tıp: kriz (heart attack: kalp krizi) | -
+@ attention | isim | - | dikkat | ilgi | - | pay attention = dikkat etmek
+@ balanced | sıfat | balance | dengeli | tarafsız | - | -
+@ belief | isim | beliefs | inanç | kanaat | - | -
+@ believe | fiil | believes, believed, believing | inanmak | - | - | -
+@ bias | isim | biases | önyargı, taraflılık | yanlılık | Psikoloji/İstatistik: yanlılık (bias) | -
+@ big | sıfat | bigger, biggest | büyük | - | - | -
+@ blow | fiil | blows, blew, blown, blowing | esmek; üflemek | - | - | -
+@ body | isim | bodies | vücut, beden | - | - | -
+@ brain | isim | brains | beyin | akıl | Tıp: beyin | -
+@ bubble | isim | bubbles | baloncuk; (internette) yankı odası | - | Ekonomi: balon (fiyat balonu) | -
+@ calm | sıfat | calmer, calmly | sakin | soğukkanlı | - | -
+@ case | isim | cases | durum; dava, mesele | - | Hukuk: dava; Tıp: vaka | in which case = bu durumda
+@ challenge | fiil | challenges, challenged, challenging | sorgulamak, itiraz etmek; meydan okumak; (isim) zorluk | - | - | -
+@ chance | isim | chances | şans, fırsat | olasılık | - | -
+@ check | fiil | checks, checked, checking | kontrol etmek | doğrulamak | - | -
+@ cloud | isim | clouds | bulut | - | Bilişim: bulut (cloud storage) | -
+@ coat | isim | coats | palto, mont | - | - | -
+@ cold | sıfat | colder | soğuk | - | Tıp: soğuk algınlığı (a cold) | -
+@ comment | isim | comments | yorum | görüş | - | -
+@ common | sıfat | - | ortak; yaygın | - | - | common ground = ortak nokta
+@ compare | fiil | compares, compared, comparing | karşılaştırmak | - | - | -
+@ completely | zarf | complete | tamamen | - | - | -
+@ confirmation | isim | - | doğrulama, onay | teyit | Psikoloji: doğrulama yanlılığı (confirmation bias) | -
+@ confirm | fiil | confirms, confirmed, confirming | doğrulamak, onaylamak | teyit etmek | - | -
+@ consider | fiil | considers, considered, considering | düşünmek, göz önüne almak | değerlendirmek | - | -
+@ contain | fiil | contains, contained, containing | içermek | - | - | -
+@ correct | fiil | corrects, corrected, correcting | düzeltmek; (sıfat) doğru | - | - | -
+@ dead | sıfat | - | ölü; işlevsiz | - | - | -
+@ debate | isim | debates, debated, debating | tartışma, münazara | - | Siyaset: meclis tartışması | -
+@ defensive | sıfat | - | savunmacı, alıngan | - | Spor/Askeri: savunma amaçlı | -
+@ disagreement | isim | disagreements | anlaşmazlık | görüş ayrılığı | - | -
+@ disagree | fiil | disagrees, disagreed, disagreeing | katılmamak | - | - | -
+@ discussion | isim | discussions | tartışma, görüşme | müzakere | - | -
+@ dogma | isim | dogmas | dogma, sorgulanmayan inanç | - | Din: dogma | -
+@ doubt | fiil | doubts, doubted, doubting | şüphe etmek; şüphe | - | - | -
+@ emotional | sıfat | - | duygusal | - | - | -
+@ emotion | isim | emotions | duygu | his | - | -
+@ english | sıfat | - | İngiliz; İngilizce | - | - | -
+@ especially | zarf | - | özellikle | - | - | -
+@ essay | isim | essays | deneme (yazı); kompozisyon | makale | Edebiyat: deneme | -
+@ evidence | isim | - | kanıt | delil | Hukuk: delil | -
+@ expensive | sıfat | - | pahalı | masraflı | - | -
+@ fake | sıfat | - | sahte | - | - | fake news = sahte haber
+@ fall | fiil | falls, fell, fallen, falling | düşmek; (fall for) kanmak | - | - | Don't fall for it! = Kanma!
+@ false | sıfat | - | yanlış, sahte | asılsız | Mantık: yanlış | -
+@ family | isim | families | aile | - | - | -
+@ fast | sıfat | faster, fastest | hızlı | - | - | -
+@ feel | fiil | feels, felt, feeling | hissetmek | - | - | -
+@ field | isim | fields | tarla, çayır; alan | - | Bilim: alan (field of study) | -
+@ fight | isim | fights, fought, fighting | kavga; kavga etmek | mücadele | - | -
+@ finish | fiil | finishes, finished, finishing | bitirmek | tamamlamak | - | -
+@ force | isim | forces, forced, forcing | güç, zor; zorlamak | - | Fizik: kuvvet | -
+@ free | sıfat | - | özgür; bedava | serbest | - | free speech = ifade özgürlüğü
+@ freedom | isim | - | özgürlük | hürriyet | - | -
+@ friend | isim | friends | arkadaş | - | - | -
+@ give | fiil | gives, gave, given, giving | vermek; (give up) vazgeçmek | - | - | -
+@ gentle | sıfat | gently | nazik, yumuşak | - | - | -
+@ ground | isim | - | zemin, yer | - | - | -
+@ headline | isim | headlines | manşet, başlık | - | - | -
+@ hold | fiil | holds, held, holding | tutmak | - | - | -
+@ imagine | fiil | imagines, imagined, imagining | hayal etmek, tahmin etmek | - | - | -
+@ information | isim | - | bilgi | - | - | -
+@ last | sıfat | - | son; geçen | - | - | at last = sonunda
+@ late | zarf | later, latest | geç; (later) sonra | - | - | -
+@ listen | fiil | listens, listened, listening | dinlemek | - | - | -
+@ little | sıfat | - | küçük; az | - | - | a little later = biraz sonra
+@ living | sıfat | live, lives, lived | yaşayan, canlı | - | - | -
+@ look | fiil | looks, looked, looking | bakmak; görünmek | - | - | look for = aramak
+@ mass | sıfat | - | kitle, toplu | - | Fizik: kütle | mass media = kitle iletişim araçları
+@ mean | fiil | means, meant, meaning | demek, kastetmek | anlamına gelmek | - | -
+@ media | isim | - | medya | basın-yayın | - | -
+@ misinformation | isim | - | yanlış bilgi | dezenformasyon | - | -
+@ miss | fiil | misses, missed, missing | kaçırmak; özlemek | - | - | -
+@ mistake | isim | mistakes | hata | yanlışlık | - | -
+@ misunderstanding | isim | misunderstandings | yanlış anlama | - | - | -
+@ north | sıfat | - | kuzey | - | Coğrafya: kuzey | -
+@ observe | fiil | observes, observed, observing | gözlemlemek; belirtmek | - | Bilim: gözlem yapmak | -
+@ online | zarf | - | internette, çevrimiçi | - | - | -
+@ opinion | isim | opinions | fikir, görüş | kanaat | - | -
+@ opposing | sıfat | oppose | karşıt | - | - | -
+@ original | sıfat | - | özgün; asıl | - | - | -
+@ perhaps | zarf | - | belki | - | - | -
+@ person | isim | persons | kişi | şahıs | - | -
+@ persuasion | isim | persuade | ikna | - | - | -
+@ philosopher | isim | philosophers | filozof | düşünür | - | -
+@ plan | isim | plans, planned, planning | plan; planlamak | - | - | -
+@ platform | isim | platforms | platform | - | Bilişim: platform; Ulaşım: peron | -
+@ possibility | isim | possibilities | olasılık | ihtimal | - | -
+@ powerful | sıfat | - | güçlü | etkili | - | -
+@ prepare | fiil | prepares, prepared, preparing | hazırlamak, hazırlanmak | - | - | -
+@ prevent | fiil | prevents, prevented, preventing | önlemek | engellemek | - | -
+@ problem | isim | problems | sorun | - | Matematik: problem | -
+@ psychologist | isim | psychologists | psikolog | - | - | -
+@ rather | zarf | - | daha çok; (rather than) yerine | - | - | -
+@ react | fiil | reacts, reacted, reacting | tepki vermek | - | Kimya: tepkimeye girmek | -
+@ reality | isim | - | gerçek, gerçeklik | - | - | in reality = aslında
+@ reason | isim | reasons | sebep, neden | gerekçe | - | -
+@ relevant | sıfat | - | ilgili, güncel; geçerli | - | - | -
+@ reliable | sıfat | - | güvenilir | - | - | -
+@ remain | fiil | remains, remained, remaining | kalmak, olmaya devam etmek | - | - | -
+@ respect | isim | - | saygı | - | - | -
+@ rest | fiil | rests, rested, resting | dinlenmek; (isim) geri kalan | - | - | -
+@ right | isim | rights | hak; (sıfat) doğru, sağ | - | Hukuk: hak | -
+@ road | isim | roads | yol | - | - | -
+@ roar | fiil | roars, roared, roaring | kükremek, gürlemek | - | - | -
+@ seek | fiil | seeks, sought, seeking | aramak, peşinde olmak | - | - | -
+@ seem | fiil | seems, seemed, seeming | gibi görünmek | - | - | -
+@ settle | fiil | settles, settled, settling | (meseleyi) çözmek, karara bağlamak; yerleşmek | - | Hukuk: uzlaşmak | -
+@ shade | isim | - | gölge | - | - | -
+@ share | fiil | shares, shared, sharing | paylaşmak | - | Ekonomi: hisse (isim) | -
+@ shine | fiil | shines, shone, shining | parlamak | - | - | -
+@ show | fiil | shows, showed, shown, showing | göstermek; (isim) gösteri | - | - | -
+@ side | isim | sides | taraf; yan | - | - | -
+@ silence | fiil | silences, silenced, silencing | susturmak; (isim) sessizlik | - | - | -
+@ society | isim | societies | toplum | cemiyet | - | -
+@ soon | zarf | - | yakında, kısa sürede | - | - | -
+@ source | isim | sources | kaynak | - | - | -
+@ speak | fiil | speaks, spoke, spoken, speaking | konuşmak | - | - | -
+@ speech | isim | speeches | konuşma; söz | nutuk | - | free speech = ifade özgürlüğü
+@ spread | fiil | spreads, spreading | yayılmak, yaymak | - | - | -
+@ stop | fiil | stops, stopped, stopping | durmak, bırakmak | - | - | -
+@ strong | sıfat | stronger, strongest | güçlü | - | - | -
+@ sun | isim | - | güneş | - | Astronomi: Güneş | -
+@ support | fiil | supports, supported, supporting | desteklemek | - | - | -
+@ take | fiil | takes, took, taken, taking | almak; (take off) çıkarmak | - | - | -
+@ talk | fiil | talks, talked, talking | konuşmak | - | - | -
+@ thousand | sayı | thousands | bin | - | - | -
+@ three | sayı | - | üç | - | - | -
+@ tight | sıfat | tighter, tightly | sıkı, dar | - | - | -
+@ traveller | isim | travellers, traveler, travelers | yolcu, gezgin | - | - | -
+@ tree | isim | trees | ağaç | - | Bilişim: ağaç (veri yapısı) | -
+@ true | sıfat | - | doğru, gerçek | - | - | -
+@ truth | isim | truths | gerçek, hakikat | - | - | -
+@ turn | isim | turns, turned, turning | sıra; (fiil) dönmek, dönüşmek | - | - | It's your turn. = Sıra sende.
+@ two | sayı | - | iki | - | - | -
+@ uneducated | sıfat | - | eğitimsiz | - | - | -
+@ useful | sıfat | - | faydalı, işe yarar | - | - | -
+@ valuable | sıfat | - | değerli | - | - | -
+@ version | isim | versions | versiyon, sürüm | - | Bilişim: sürüm | -
+@ view | isim | views | görüş; manzara | - | - | -
+@ warm | sıfat | warmer | sıcak, ılık | - | - | -
+@ weakness | isim | weaknesses | zayıflık | - | - | -
+@ wear | fiil | wears, wore, worn, wearing | giymek, takmak | - | - | -
+@ whenever | bağlaç | - | ne zaman … -se, her … -dığında | - | - | -
+@ whether | bağlaç | - | -ip -mediği | - | - | -
+@ whole | sıfat | - | bütün, tüm | - | - | -
+@ win | fiil | wins, won, winning | kazanmak | - | - | -
+@ wind | isim | winds | rüzgâr | - | - | -
+@ word | isim | words | kelime, söz | - | - | -
+@ wrong | sıfat | - | yanlış | - | - | -

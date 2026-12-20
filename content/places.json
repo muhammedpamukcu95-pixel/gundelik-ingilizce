@@ -65,5 +65,12 @@
     "icon": "📈",
     "order": 11,
     "group": "advanced"
+  },
+  {
+    "id": "debate",
+    "titleTr": "Fikir tartışma",
+    "icon": "💬",
+    "order": 12,
+    "group": "advanced"
   }
 ]
