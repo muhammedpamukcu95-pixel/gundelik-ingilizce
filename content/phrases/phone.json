@@ -1,0 +1,475 @@
+[
+  {
+    "id": "this-is-calling",
+    "kind": "pattern",
+    "text": "Hi, this is … (calling)",
+    "meaningTr": "Merhaba, ben … (arıyorum)",
+    "noteTr": "Telefonda kendinizi tanıtmanın doğru yolu. \"I am …\" değil, \"This is …\" denir.",
+    "example": {
+      "en": "Hi, this is Ahmet calling from ABC Company.",
+      "tr": "Merhaba, ben ABC Şirketi'nden Ahmet, arıyorum."
+    },
+    "placeIds": [
+      "phone",
+      "work"
+    ]
+  },
+  {
+    "id": "may-i-speak-to",
+    "kind": "pattern",
+    "text": "May I speak to …?",
+    "meaningTr": "… ile görüşebilir miyim?",
+    "noteTr": "Telefonda birini istemenin kibar yolu. Daha gündelik: \"Is … there?\"",
+    "example": {
+      "en": "Could I speak to someone in sales, please?",
+      "tr": "Satıştan biriyle görüşebilir miyim lütfen?"
+    },
+    "placeIds": [
+      "phone",
+      "work"
+    ]
+  },
+  {
+    "id": "hold-on",
+    "kind": "phrasal_verb",
+    "text": "hold on",
+    "meaningTr": "bekleyin / hatta kalın",
+    "noteTr": "\"Wait\" demenin telefonda en yaygın yolu: \"Hold on a second.\"",
+    "example": {
+      "en": "Hold on, let me get a pen.",
+      "tr": "Bekle, bir kalem alayım."
+    },
+    "placeIds": [
+      "phone",
+      "social"
+    ]
+  },
+  {
+    "id": "put-you-through",
+    "kind": "phrasal_verb",
+    "text": "put (someone) through",
+    "meaningTr": "(telefonu) bağlamak",
+    "noteTr": "Santralin aramayı ilgili kişiye aktarması.",
+    "example": {
+      "en": "Please hold while I put you through.",
+      "tr": "Sizi bağlarken lütfen hatta kalın."
+    },
+    "placeIds": [
+      "phone",
+      "work"
+    ]
+  },
+  {
+    "id": "not-available",
+    "kind": "pattern",
+    "text": "… isn't available right now",
+    "meaningTr": "… şu an müsait değil",
+    "noteTr": "Aranan kişi meşgul ya da yoksa söylenir.",
+    "example": {
+      "en": "I'm sorry, the doctor isn't available right now.",
+      "tr": "Üzgünüm, doktor şu an müsait değil."
+    },
+    "placeIds": [
+      "phone",
+      "work",
+      "health"
+    ]
+  },
+  {
+    "id": "take-a-message",
+    "kind": "pattern",
+    "text": "Can I take a message?",
+    "meaningTr": "Mesajınızı alabilir miyim?",
+    "noteTr": "Aranan kişi yokken sekreter ya da iş arkadaşı sorar.",
+    "example": {
+      "en": "She's in a meeting. Can I take a message?",
+      "tr": "Toplantıda. Mesajınızı alabilir miyim?"
+    },
+    "placeIds": [
+      "phone",
+      "work"
+    ]
+  },
+  {
+    "id": "call-back",
+    "kind": "phrasal_verb",
+    "text": "call back",
+    "meaningTr": "geri aramak",
+    "noteTr": "\"return a call\" ile aynı. \"Can you call me back?\"",
+    "example": {
+      "en": "I'll call you back in five minutes.",
+      "tr": "Seni beş dakika sonra geri arayacağım."
+    },
+    "placeIds": [
+      "phone",
+      "work",
+      "social"
+    ]
+  },
+  {
+    "id": "spell-that",
+    "kind": "pattern",
+    "text": "Could you spell that, please?",
+    "meaningTr": "Hecelerin misiniz lütfen?",
+    "noteTr": "İsim ya da e-postayı harf harf söyletmek için.",
+    "example": {
+      "en": "Sorry, could you spell your last name?",
+      "tr": "Pardon, soyadınızı heceler misiniz?"
+    },
+    "placeIds": [
+      "phone",
+      "travel",
+      "health"
+    ]
+  },
+  {
+    "id": "make-an-appointment",
+    "kind": "pattern",
+    "text": "I'd like to make an appointment",
+    "meaningTr": "Randevu almak istiyorum",
+    "noteTr": "Kuaför, doktor, banka için standart cümle.",
+    "example": {
+      "en": "I'd like to make an appointment with Dr. Lee.",
+      "tr": "Dr. Lee'den randevu almak istiyorum."
+    },
+    "placeIds": [
+      "phone",
+      "health"
+    ]
+  },
+  {
+    "id": "anything-available",
+    "kind": "pattern",
+    "text": "Do you have anything available on …?",
+    "meaningTr": "… için boş yeriniz var mı?",
+    "noteTr": "Randevu için uygun saat sormak.",
+    "example": {
+      "en": "Do you have anything available later this week?",
+      "tr": "Bu hafta daha ileri bir gün için boş yeriniz var mı?"
+    },
+    "placeIds": [
+      "phone",
+      "health",
+      "cafe"
+    ]
+  },
+  {
+    "id": "see-you-then",
+    "kind": "pattern",
+    "text": "See you then!",
+    "meaningTr": "O zaman görüşürüz!",
+    "noteTr": "Randevu ya da buluşma ayarlandıktan sonra kapanış.",
+    "example": {
+      "en": "Great, Friday at eight. See you then!",
+      "tr": "Harika, cuma saat sekiz. O zaman görüşürüz!"
+    },
+    "placeIds": [
+      "phone",
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "reschedule",
+    "kind": "pattern",
+    "text": "reschedule",
+    "meaningTr": "(randevuyu) başka zamana almak",
+    "noteTr": "Randevunun tarihini değiştirmek. \"cancel\" = iptal etmek.",
+    "example": {
+      "en": "I need to reschedule my dentist appointment.",
+      "tr": "Diş randevumu başka bir zamana almam gerekiyor."
+    },
+    "placeIds": [
+      "phone",
+      "health",
+      "work"
+    ]
+  },
+  {
+    "id": "something-came-up",
+    "kind": "idiom",
+    "text": "Something came up",
+    "meaningTr": "Bir şey çıktı / Bir işim çıktı",
+    "noteTr": "Planı bozmanın kibar ve belirsiz bahanesi.",
+    "example": {
+      "en": "Sorry, something came up and I can't come tonight.",
+      "tr": "Kusura bakma, bir işim çıktı, bu akşam gelemiyorum."
+    },
+    "placeIds": [
+      "phone",
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "wrong-number",
+    "kind": "pattern",
+    "text": "You have the wrong number",
+    "meaningTr": "Yanlış numara",
+    "noteTr": "Yanlış aranınca söylenir. Siz yanlış aradıysanız: \"Sorry, wrong number.\"",
+    "example": {
+      "en": "Sorry, I think I dialed the wrong number.",
+      "tr": "Kusura bakmayın, sanırım yanlış numarayı çevirdim."
+    },
+    "placeIds": [
+      "phone"
+    ]
+  },
+  {
+    "id": "sorry-to-bother-you",
+    "kind": "pattern",
+    "text": "Sorry to bother you",
+    "meaningTr": "Rahatsız ettiğim için kusura bakmayın",
+    "noteTr": "Birini aradığınızda ya da durdurduğunuzda kibar açılış.",
+    "example": {
+      "en": "Sorry to bother you, but do you have a minute?",
+      "tr": "Rahatsız ettiğim için kusura bakma ama bir dakikan var mı?"
+    },
+    "placeIds": [
+      "phone",
+      "work",
+      "social"
+    ]
+  },
+  {
+    "id": "no-worries",
+    "kind": "slang",
+    "text": "No worries",
+    "meaningTr": "Dert değil / Sorun yok",
+    "noteTr": "\"No problem\" ile aynı, daha rahat. Özür ya da teşekküre cevap.",
+    "example": {
+      "en": "Sorry I'm late! — No worries, we just got here.",
+      "tr": "Kusura bakma geç kaldım! — Dert değil, biz de yeni geldik."
+    },
+    "placeIds": [
+      "phone",
+      "social",
+      "cafe"
+    ]
+  },
+  {
+    "id": "speak-up",
+    "kind": "phrasal_verb",
+    "text": "speak up",
+    "meaningTr": "daha yüksek sesle konuşmak",
+    "noteTr": "Karşı tarafı duyamadığınızda: \"Could you speak up a little?\"",
+    "example": {
+      "en": "Could you speak up? It's really loud here.",
+      "tr": "Biraz daha yüksek konuşabilir misin? Burası çok gürültülü."
+    },
+    "placeIds": [
+      "phone",
+      "social"
+    ]
+  },
+  {
+    "id": "lost-you",
+    "kind": "pattern",
+    "text": "I lost you for a second",
+    "meaningTr": "Seni bir an kaybettim",
+    "noteTr": "Telefonda ses kesildiğinde.",
+    "example": {
+      "en": "Sorry, I lost you there. What did you say?",
+      "tr": "Pardon, bir an seni kaybettim. Ne dedin?"
+    },
+    "placeIds": [
+      "phone"
+    ]
+  },
+  {
+    "id": "bad-connection",
+    "kind": "pattern",
+    "text": "bad connection",
+    "meaningTr": "kötü bağlantı",
+    "noteTr": "Hat kötü olduğunda: \"We have a bad connection.\"",
+    "example": {
+      "en": "The connection is bad, let me call you back.",
+      "tr": "Bağlantı kötü, seni geri arayayım."
+    },
+    "placeIds": [
+      "phone",
+      "work"
+    ]
+  },
+  {
+    "id": "track-my-order",
+    "kind": "pattern",
+    "text": "track my order",
+    "meaningTr": "siparişimi takip etmek",
+    "noteTr": "Kargonun nerede olduğunu öğrenmek.",
+    "example": {
+      "en": "Can I track my order online?",
+      "tr": "Siparişimi internetten takip edebilir miyim?"
+    },
+    "placeIds": [
+      "phone",
+      "shopping"
+    ]
+  },
+  {
+    "id": "out-for-delivery",
+    "kind": "pattern",
+    "text": "out for delivery",
+    "meaningTr": "dağıtımda",
+    "noteTr": "Kargonun kuryede olduğunu, o gün geleceğini gösterir.",
+    "example": {
+      "en": "Your package is out for delivery today.",
+      "tr": "Paketiniz bugün dağıtımda."
+    },
+    "placeIds": [
+      "phone",
+      "shopping"
+    ]
+  },
+  {
+    "id": "reference-number",
+    "kind": "pattern",
+    "text": "reference number",
+    "meaningTr": "takip / referans numarası",
+    "noteTr": "Sipariş, şikâyet ya da rezervasyon için verilen numara.",
+    "example": {
+      "en": "Do you have a reference number for your complaint?",
+      "tr": "Şikâyetiniz için bir referans numaranız var mı?"
+    },
+    "placeIds": [
+      "phone",
+      "travel",
+      "shopping"
+    ]
+  },
+  {
+    "id": "leave-a-message",
+    "kind": "pattern",
+    "text": "leave a message",
+    "meaningTr": "mesaj bırakmak",
+    "noteTr": "Telesekretere ya da birine mesaj bırakmak.",
+    "example": {
+      "en": "I called you twice and left a message.",
+      "tr": "Seni iki kez aradım ve mesaj bıraktım."
+    },
+    "placeIds": [
+      "phone"
+    ]
+  },
+  {
+    "id": "after-the-beep",
+    "kind": "pattern",
+    "text": "after the beep",
+    "meaningTr": "sinyal sesinden sonra",
+    "noteTr": "Telesekreterin klasik cümlesi. \"beep\" = bip sesi.",
+    "example": {
+      "en": "Please leave your name and number after the beep.",
+      "tr": "Lütfen sinyal sesinden sonra adınızı ve numaranızı bırakın."
+    },
+    "placeIds": [
+      "phone"
+    ]
+  },
+  {
+    "id": "give-me-a-call",
+    "kind": "pattern",
+    "text": "Give me a call",
+    "meaningTr": "Beni ara",
+    "noteTr": "\"Call me\" demenin samimi ve yaygın yolu.",
+    "example": {
+      "en": "Give me a call if you're free tonight.",
+      "tr": "Bu akşam boşsan beni ara."
+    },
+    "placeIds": [
+      "phone",
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "book-a-table",
+    "kind": "pattern",
+    "text": "book a table",
+    "meaningTr": "masa ayırtmak",
+    "noteTr": "Restoranda rezervasyon. ABD'de \"make a reservation\" da çok yaygın.",
+    "example": {
+      "en": "We booked a table for eight at the Italian place.",
+      "tr": "İtalyan restoranında saat sekize masa ayırttık."
+    },
+    "placeIds": [
+      "phone",
+      "cafe"
+    ]
+  },
+  {
+    "id": "party-of",
+    "kind": "pattern",
+    "text": "a party of …",
+    "meaningTr": "… kişilik grup",
+    "noteTr": "Restoranda grup büyüklüğü: \"a party of six\".",
+    "example": {
+      "en": "Can you seat a party of ten tonight?",
+      "tr": "Bu akşam on kişilik bir grubu ağırlayabilir misiniz?"
+    },
+    "placeIds": [
+      "phone",
+      "cafe"
+    ]
+  },
+  {
+    "id": "looking-forward",
+    "kind": "pattern",
+    "text": "We're looking forward to it",
+    "meaningTr": "Dört gözle bekliyoruz",
+    "noteTr": "Bir şeyi sabırsızlıkla beklediğinizi söylemek. Ardından -ing: \"looking forward to seeing you\".",
+    "example": {
+      "en": "I'm really looking forward to the trip.",
+      "tr": "Yolculuğu dört gözle bekliyorum."
+    },
+    "placeIds": [
+      "phone",
+      "work",
+      "social"
+    ]
+  },
+  {
+    "id": "on-hold",
+    "kind": "pattern",
+    "text": "put (someone) on hold",
+    "meaningTr": "(birini) hatta bekletmek",
+    "noteTr": "Müşteri hizmetlerinde: \"Can I put you on hold?\"",
+    "example": {
+      "en": "I was on hold for forty minutes!",
+      "tr": "Kırk dakika hatta bekledim!"
+    },
+    "placeIds": [
+      "phone",
+      "work"
+    ]
+  },
+  {
+    "id": "bear-with-me",
+    "kind": "idiom",
+    "text": "Bear with me",
+    "meaningTr": "Bir saniye sabredin",
+    "noteTr": "Birinden biraz sabır istemenin kibar yolu.",
+    "example": {
+      "en": "Bear with me, the computer is a bit slow today.",
+      "tr": "Biraz sabredin, bilgisayar bugün biraz yavaş."
+    },
+    "placeIds": [
+      "phone",
+      "work"
+    ]
+  },
+  {
+    "id": "get-to-the-bottom-of",
+    "kind": "idiom",
+    "text": "get to the bottom of (something)",
+    "meaningTr": "(bir şeyin) aslını öğrenmek / kökünü çözmek",
+    "noteTr": "Bir sorunun gerçek nedenini bulmak.",
+    "example": {
+      "en": "Don't worry, we'll get to the bottom of this.",
+      "tr": "Merak etmeyin, bu işin aslını öğreneceğiz."
+    },
+    "placeIds": [
+      "phone",
+      "work"
+    ]
+  }
+]

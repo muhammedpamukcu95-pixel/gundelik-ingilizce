@@ -1,0 +1,155 @@
+# Telefon ve randevu — ifadeler
+@ this-is-calling | pattern | Hi, this is … (calling) | Merhaba, ben … (arıyorum) | Telefonda kendinizi tanıtmanın doğru yolu. "I am …" değil, "This is …" denir. | Hi, this is Ahmet calling from ABC Company. = Merhaba, ben ABC Şirketi'nden Ahmet, arıyorum. | work
+@ may-i-speak-to | pattern | May I speak to …? | … ile görüşebilir miyim? | Telefonda birini istemenin kibar yolu. Daha gündelik: "Is … there?" | Could I speak to someone in sales, please? = Satıştan biriyle görüşebilir miyim lütfen? | work
+@ hold-on | phrasal | hold on | bekleyin / hatta kalın | "Wait" demenin telefonda en yaygın yolu: "Hold on a second." | Hold on, let me get a pen. = Bekle, bir kalem alayım. | social
+@ put-you-through | phrasal | put (someone) through | (telefonu) bağlamak | Santralin aramayı ilgili kişiye aktarması. | Please hold while I put you through. = Sizi bağlarken lütfen hatta kalın. | work
+@ not-available | pattern | … isn't available right now | … şu an müsait değil | Aranan kişi meşgul ya da yoksa söylenir. | I'm sorry, the doctor isn't available right now. = Üzgünüm, doktor şu an müsait değil. | work, health
+@ take-a-message | pattern | Can I take a message? | Mesajınızı alabilir miyim? | Aranan kişi yokken sekreter ya da iş arkadaşı sorar. | She's in a meeting. Can I take a message? = Toplantıda. Mesajınızı alabilir miyim? | work
+@ call-back | phrasal | call back | geri aramak | "return a call" ile aynı. "Can you call me back?" | I'll call you back in five minutes. = Seni beş dakika sonra geri arayacağım. | work, social
+@ spell-that | pattern | Could you spell that, please? | Hecelerin misiniz lütfen? | İsim ya da e-postayı harf harf söyletmek için. | Sorry, could you spell your last name? = Pardon, soyadınızı heceler misiniz? | travel, health
+@ make-an-appointment | pattern | I'd like to make an appointment | Randevu almak istiyorum | Kuaför, doktor, banka için standart cümle. | I'd like to make an appointment with Dr. Lee. = Dr. Lee'den randevu almak istiyorum. | health
+@ anything-available | pattern | Do you have anything available on …? | … için boş yeriniz var mı? | Randevu için uygun saat sormak. | Do you have anything available later this week? = Bu hafta daha ileri bir gün için boş yeriniz var mı? | health, cafe
+@ see-you-then | pattern | See you then! | O zaman görüşürüz! | Randevu ya da buluşma ayarlandıktan sonra kapanış. | Great, Friday at eight. See you then! = Harika, cuma saat sekiz. O zaman görüşürüz! | social, work
+@ reschedule | pattern | reschedule | (randevuyu) başka zamana almak | Randevunun tarihini değiştirmek. "cancel" = iptal etmek. | I need to reschedule my dentist appointment. = Diş randevumu başka bir zamana almam gerekiyor. | health, work
+@ something-came-up | idiom | Something came up | Bir şey çıktı / Bir işim çıktı | Planı bozmanın kibar ve belirsiz bahanesi. | Sorry, something came up and I can't come tonight. = Kusura bakma, bir işim çıktı, bu akşam gelemiyorum. | social, work
+@ wrong-number | pattern | You have the wrong number | Yanlış numara | Yanlış aranınca söylenir. Siz yanlış aradıysanız: "Sorry, wrong number." | Sorry, I think I dialed the wrong number. = Kusura bakmayın, sanırım yanlış numarayı çevirdim.
+@ sorry-to-bother-you | pattern | Sorry to bother you | Rahatsız ettiğim için kusura bakmayın | Birini aradığınızda ya da durdurduğunuzda kibar açılış. | Sorry to bother you, but do you have a minute? = Rahatsız ettiğim için kusura bakma ama bir dakikan var mı? | work, social
+@ no-worries | slang | No worries | Dert değil / Sorun yok | "No problem" ile aynı, daha rahat. Özür ya da teşekküre cevap. | Sorry I'm late! — No worries, we just got here. = Kusura bakma geç kaldım! — Dert değil, biz de yeni geldik. | social, cafe
+@ speak-up | phrasal | speak up | daha yüksek sesle konuşmak | Karşı tarafı duyamadığınızda: "Could you speak up a little?" | Could you speak up? It's really loud here. = Biraz daha yüksek konuşabilir misin? Burası çok gürültülü. | social
+@ lost-you | pattern | I lost you for a second | Seni bir an kaybettim | Telefonda ses kesildiğinde. | Sorry, I lost you there. What did you say? = Pardon, bir an seni kaybettim. Ne dedin?
+@ bad-connection | pattern | bad connection | kötü bağlantı | Hat kötü olduğunda: "We have a bad connection." | The connection is bad, let me call you back. = Bağlantı kötü, seni geri arayayım. | work
+@ track-my-order | pattern | track my order | siparişimi takip etmek | Kargonun nerede olduğunu öğrenmek. | Can I track my order online? = Siparişimi internetten takip edebilir miyim? | shopping
+@ out-for-delivery | pattern | out for delivery | dağıtımda | Kargonun kuryede olduğunu, o gün geleceğini gösterir. | Your package is out for delivery today. = Paketiniz bugün dağıtımda. | shopping
+@ reference-number | pattern | reference number | takip / referans numarası | Sipariş, şikâyet ya da rezervasyon için verilen numara. | Do you have a reference number for your complaint? = Şikâyetiniz için bir referans numaranız var mı? | travel, shopping
+@ leave-a-message | pattern | leave a message | mesaj bırakmak | Telesekretere ya da birine mesaj bırakmak. | I called you twice and left a message. = Seni iki kez aradım ve mesaj bıraktım.
+@ after-the-beep | pattern | after the beep | sinyal sesinden sonra | Telesekreterin klasik cümlesi. "beep" = bip sesi. | Please leave your name and number after the beep. = Lütfen sinyal sesinden sonra adınızı ve numaranızı bırakın.
+@ give-me-a-call | pattern | Give me a call | Beni ara | "Call me" demenin samimi ve yaygın yolu. | Give me a call if you're free tonight. = Bu akşam boşsan beni ara. | social, work
+@ book-a-table | pattern | book a table | masa ayırtmak | Restoranda rezervasyon. ABD'de "make a reservation" da çok yaygın. | We booked a table for eight at the Italian place. = İtalyan restoranında saat sekize masa ayırttık. | cafe
+@ party-of | pattern | a party of … | … kişilik grup | Restoranda grup büyüklüğü: "a party of six". | Can you seat a party of ten tonight? = Bu akşam on kişilik bir grubu ağırlayabilir misiniz? | cafe
+@ looking-forward | pattern | We're looking forward to it | Dört gözle bekliyoruz | Bir şeyi sabırsızlıkla beklediğinizi söylemek. Ardından -ing: "looking forward to seeing you". | I'm really looking forward to the trip. = Yolculuğu dört gözle bekliyorum. | work, social
+@ on-hold | pattern | put (someone) on hold | (birini) hatta bekletmek | Müşteri hizmetlerinde: "Can I put you on hold?" | I was on hold for forty minutes! = Kırk dakika hatta bekledim! | work
+@ bear-with-me | idiom | Bear with me | Bir saniye sabredin | Birinden biraz sabır istemenin kibar yolu. | Bear with me, the computer is a bit slow today. = Biraz sabredin, bilgisayar bugün biraz yavaş. | work
+@ get-to-the-bottom-of | idiom | get to the bottom of (something) | (bir şeyin) aslını öğrenmek / kökünü çözmek | Bir sorunun gerçek nedenini bulmak. | Don't worry, we'll get to the bottom of this. = Merak etmeyin, bu işin aslını öğreneceğiz. | work
+
+== phone-01 | A2 | Birini aramak | Santral görevlisi | Sen
+A: Good morning, Bright Solutions. How can I help you? = Günaydın, Bright Solutions. Nasıl yardımcı olabilirim?
+B: Hi, [[this-is-calling|this is]] Deniz Kaya. [[may-i-speak-to|May I speak to]] Mr. Brown? = Merhaba, ben Deniz Kaya. Bay Brown ile görüşebilir miyim?
+A: Sure. [[hold-on|Hold on]] a moment, please. = Tabii. Bir dakika bekleyin lütfen.
+B: Thank you. = Teşekkürler.
+A: I'll [[put-you-through|put you through]] now. = Şimdi sizi bağlıyorum.
+A: Hello, Brown speaking. = Alo, Brown konuşuyor.
+B: Hi, Mr. Brown. I'm calling about the job interview. = Merhaba Bay Brown. İş görüşmesi için arıyorum.
+? Aranan şirket hangisi? | Brown Solutions | *Bright Solutions | Kaya Company
+? Kiminle görüşmek isteniyor? | Santralle | *Bay Brown'la | İnsan kaynaklarıyla
+? Arama ne hakkında? | Bir sipariş | *İş görüşmesi | Bir şikâyet
+
+== phone-02 | A2 | Mesaj bırakmak | Sekreter | Sen
+B: Hi, could I speak to Ms. Garcia, please? = Merhaba, Bayan Garcia ile görüşebilir miyim lütfen?
+A: I'm sorry, she [[not-available|isn't available right now]]. [[take-a-message|Can I take a message]]? = Üzgünüm, şu an müsait değil. Mesajınızı alabilir miyim?
+B: Yes, please. Can you ask her to [[call-back|call me back]]? = Evet, lütfen. Beni geri aramasını söyleyebilir misiniz?
+A: Of course. What's your name? = Tabii. Adınız nedir?
+B: It's Özge Arslan. = Özge Arslan.
+A: [[spell-that|Could you spell that, please]]? = Heceler misiniz lütfen?
+B: O-Z-G-E, A-R-S-L-A-N. My number is 555-0182. = O-Z-G-E, A-R-S-L-A-N. Numaram 555-0182.
+A: Got it. I'll make sure she gets the message. = Tamamdır. Mesajı aldığından emin olacağım.
+? Bayan Garcia neden telefona gelemiyor? | Tatilde | *Şu an müsait değil | İşten ayrılmış
+? Sen ne istiyorsun? | E-posta atmasını | *Seni geri aramasını | Toplantı ayarlamasını
+? Sekreter neden heceletiyor? | Telefon cızırtılı | *İsmi doğru yazmak için | Kural bu
+
+== phone-03 | B1 | Kuaför randevusu | Kuaför resepsiyonu | Sen
+A: Hello, Style Studio. = Alo, Style Studio.
+B: Hi, [[make-an-appointment|I'd like to make an appointment]] for a haircut. = Merhaba, saç kesimi için randevu almak istiyorum.
+A: Sure. When were you thinking? = Tabii. Ne zaman düşünüyordunuz?
+B: [[anything-available|Do you have anything available on]] Saturday? = Cumartesi boş yeriniz var mı?
+A: Saturday is full, sorry. How about Friday at five? [[does-that-work|Does that work for you]]? = Cumartesi dolu, kusura bakmayın. Cuma saat beş nasıl? Size uyar mı?
+B: Yes, five is perfect. = Evet, beş mükemmel.
+A: Great. Can I have your name and phone number? = Harika. Adınızı ve telefon numaranızı alabilir miyim?
+B: It's Can, 555-0147. [[see-you-then|See you then]]! = Can, 555-0147. O zaman görüşürüz!
+? Randevu ne için? | Sakal tıraşı | *Saç kesimi | Boya
+? Cumartesi neden olmuyor? | Kuaför kapalı | *Cumartesi dolu | Müşteri çalışıyor
+? Randevu ne zaman? | Cumartesi beşte | *Cuma beşte | Cuma beş buçukta
+
+== phone-04 | B1 | Randevu değiştirmek | Diş kliniği resepsiyonu | Sen
+B: Hi, this is Ali Demir. I have an appointment tomorrow at ten. = Merhaba, ben Ali Demir. Yarın saat onda randevum var.
+A: Yes, I see it. How can I help? = Evet, görüyorum. Nasıl yardımcı olabilirim?
+B: I'm sorry, [[something-came-up|something came up]] at work. Can I [[reschedule|reschedule]]? = Kusura bakmayın, iş yerinde bir şey çıktı. Randevumu başka zamana alabilir miyim?
+A: No problem. We have Thursday at two or Monday at nine. = Sorun değil. Perşembe saat iki ya da pazartesi saat dokuz var.
+B: Monday at nine [[works-for-me|works for me]]. = Pazartesi dokuz bana uyar.
+A: Done. You'll get a text reminder the day before. = Tamamdır. Bir gün önce hatırlatma mesajı alacaksınız.
+B: Perfect. Sorry again for the short notice. = Harika. Son dakika haber verdiğim için tekrar kusura bakmayın.
+? İlk randevu ne zamandı? | Bugün onda | *Yarın onda | Pazartesi dokuzda
+? Neden değiştirilmesi gerekiyor? | Hasta | *İşte bir şey çıktı | Tatile gidiyor
+? Yeni randevu ne zaman? | Perşembe ikide | *Pazartesi dokuzda | Cuma onda
+
+== phone-05 | A2 | Yanlış numara | Bilinmeyen kişi | Sen
+A: Hello? Is this Jenny's Pizza? = Alo? Jenny's Pizza mı?
+B: No, I'm sorry. You have the [[wrong-number|wrong number]]. = Hayır, kusura bakmayın. Yanlış numara.
+A: Oh! Is this 555-0199? = Ah! Burası 555-0199 değil mi?
+B: No, it's 555-0198. = Hayır, 555-0198.
+A: Oh, I'm so sorry. [[sorry-to-bother-you|Sorry to bother you]]. = Ah, çok özür dilerim. Rahatsız ettiğim için kusura bakmayın.
+B: [[no-worries|No worries]]. Enjoy your pizza! = Dert değil. Afiyet olsun!
+? Arayan kişi nereyi arıyordu? | Bir hastaneyi | *Bir pizzacıyı | Bir taksiyi
+? Numaradaki fark ne? | İlk rakam | *Son rakam | Alan kodu
+? Sen nasıl tepki veriyorsun? | Kızıyorsun | *Anlayışla karşılıyorsun | Telefonu kapatıyorsun
+
+== phone-06 | B1 | Kötü bağlantı | Arkadaşın Kerem | Sen
+A: Hey, are you coming to... the party... tonight? = Selam, bu akşamki... partiye... geliyor musun?
+B: Sorry, [[lost-you|I lost you for a second]]. What did you say? = Pardon, bir an seni kaybettim. Ne dedin?
+A: The party! Tonight! Are you coming? = Parti! Bu akşam! Geliyor musun?
+B: Can you [[speak-up|speak up]] a bit? I'm on the train. = Biraz daha yüksek sesle konuşabilir misin? Trendeyim.
+A: I said... are you... coming... = Dedim ki... geliyor... musun...
+B: We have a really [[bad-connection|bad connection]]. I'll [[call-back|call you back]] when I get off. = Bağlantı gerçekten çok kötü. İnince seni geri ararım.
+A: OK! Talk soon! = Tamam! Sonra konuşuruz!
+? Kerem ne soruyor? | Akşam yemeğini | *Partiye gelip gelmeyeceğini | Trenin saatini
+? Sen nerede bulunuyorsun? | Evde | *Trende | İşte
+? Sorunu nasıl çözüyorsun? | Mesaj atarak | *Trenden inince geri arayarak | Hiç cevap vermeyerek
+
+== phone-07 | B1 | Kargo nerede? | Müşteri hizmetleri | Sen
+B: Hi, I'm calling to [[track-my-order|track my order]]. It was supposed to arrive yesterday. = Merhaba, siparişimi takip etmek için arıyorum. Dün gelmesi gerekiyordu.
+A: I'm sorry about that. Do you have your [[reference-number|reference number]]? = Bunun için üzgünüm. Takip numaranız var mı?
+B: Yes, it's AB-4417. = Evet, AB-4417.
+A: Thank you. I can see it's [[out-for-delivery|out for delivery]] now. = Teşekkürler. Şu an dağıtımda olduğunu görüyorum.
+B: Great. Do you know what time it'll come? = Harika. Saat kaçta geleceğini biliyor musunuz?
+A: Between two and six. If there's a problem, [[get-back-to-you|I'll get back to you]]. = İki ile altı arası. Bir sorun olursa size dönüş yaparım.
+B: Thank you for your help. = Yardımınız için teşekkürler.
+? Sipariş ne zaman gelmeliydi? | Bugün | *Dün | Yarın
+? Paket şu an nerede? | Depoda | *Dağıtımda | Gümrükte
+? Teslimat saat kaçta olacak? | Sabah | *İki ile altı arası | Akşam sekizden sonra
+
+== phone-08 | A2 | Sesli mesaj | Telesekreter | Sen
+A: Hi, you've reached Lisa. I can't come to the phone right now. Please [[leave-a-message|leave a message]] [[after-the-beep|after the beep]]. = Merhaba, Lisa'ya ulaştınız. Şu an telefona gelemiyorum. Lütfen sinyal sesinden sonra mesaj bırakın.
+B: Hi Lisa, it's Zeynep. I'm just calling about Saturday. = Merhaba Lisa, ben Zeynep. Cumartesi için arıyorum.
+B: Is the picnic still on? The weather might be bad. = Piknik hâlâ geçerli mi? Hava kötü olabilir.
+B: If it rains, maybe we can go to a café instead. = Yağmur yağarsa belki onun yerine bir kafeye gideriz.
+B: [[give-me-a-call|Give me a call]] when you get this. = Bunu alınca beni ara.
+B: Or just text me. OK, talk to you later. Bye! = Ya da mesaj at. Tamam, sonra konuşuruz. Görüşürüz!
+? Zeynep kimi arıyor? | Annesini | *Lisa'yı | İş yerini
+? Arama ne hakkında? | Bir toplantı | *Cumartesi pikniği | Bir doğum günü
+? Zeynep neden endişeli? | Geç kalacak | *Hava kötü olabilir | Arabası yok
+
+== phone-09 | B1 | Telefonla masa ayırtmak | Restoran görevlisi | Sen
+A: Good afternoon, Luna Restaurant. = İyi günler, Luna Restoran.
+B: Hi, I'd like to [[book-a-table|book a table]] for Saturday night. = Merhaba, cumartesi akşamı için masa ayırtmak istiyorum.
+A: Of course. For how many people? = Tabii. Kaç kişilik?
+B: It's [[party-of|a party of]] six. Around eight o'clock? = Altı kişilik bir grup. Saat sekiz civarı?
+A: Let me check... Yes, eight is fine. [[under-the-name|Under what name]]? = Bakayım... Evet, sekiz uygun. Kimin adına?
+B: Under Kaya. And it's my mom's birthday. = Kaya adına. Bir de annemin doğum günü.
+A: Lovely! We'll bring a small cake. See you on Saturday. = Ne güzel! Küçük bir pasta getiririz. Cumartesi görüşürüz.
+B: Thank you! [[looking-forward|We're looking forward to it]]. = Teşekkürler! Dört gözle bekliyoruz.
+? Kaç kişilik masa ayırtılıyor? | Dört | *Altı | Sekiz
+? Rezervasyon saat kaçta? | Yedide | *Sekizde | Dokuzda
+? Restoran neden pasta getirecek? | Yıldönümü | *Annenin doğum günü | Mezuniyet
+
+== phone-10 | B2 | Müşteri hizmetleri | Müşteri temsilcisi | Sen
+A: Thank you for waiting. My name is Chris. How can I help? = Beklediğiniz için teşekkürler. Adım Chris. Nasıl yardımcı olabilirim?
+B: Hi Chris. I was [[on-hold|on hold]] for thirty minutes. My internet hasn't worked since Monday. = Merhaba Chris. Otuz dakika hatta bekledim. İnternetim pazartesiden beri çalışmıyor.
+A: I'm really sorry about that. Let me check your account. [[bear-with-me|Bear with me]] a moment. = Bunun için gerçekten üzgünüm. Hesabınıza bakayım. Bir saniye sabredin.
+B: Sure. = Tabii.
+A: It looks like there's a problem with the line in your building. = Görünüşe göre binanızdaki hatta bir sorun var.
+B: This is the third time this month. I really need it for work. = Bu ay bu üçüncü kez oluyor. İş için gerçekten ihtiyacım var.
+A: I understand. I'll send a technician tomorrow morning, and we'll [[get-to-the-bottom-of|get to the bottom of]] this. = Anlıyorum. Yarın sabah bir teknisyen göndereceğim ve bu işin aslını çözeceğiz.
+B: Thank you. And can I get a discount for this month? = Teşekkürler. Bu ay için indirim alabilir miyim?
+A: Yes, I'll add a credit to your bill. = Evet, faturanıza bir indirim ekleyeceğim.
+? Müşteri ne kadar beklemiş? | On dakika | *Otuz dakika | Bir saat
+? Sorun nerede? | Modemde | *Binadaki hatta | Bilgisayarda
+? Şirket ne yapacak? | Para iadesi | *Teknisyen gönderip faturaya indirim ekleyecek | Yeni modem gönderecek

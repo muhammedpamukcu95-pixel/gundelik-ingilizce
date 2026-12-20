@@ -1,0 +1,420 @@
+[
+  {
+    "id": "nice-to-meet-you",
+    "kind": "pattern",
+    "text": "Nice to meet you",
+    "meaningTr": "Tanıştığıma memnun oldum",
+    "noteTr": "İlk tanışmada. Cevap: \"Nice to meet you too.\" Vedalaşırken: \"Nice meeting you.\"",
+    "example": {
+      "en": "It was nice meeting you, see you around!",
+      "tr": "Tanıştığımıza memnun oldum, görüşürüz!"
+    },
+    "placeIds": [
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "how-do-you-know",
+    "kind": "pattern",
+    "text": "How do you know …?",
+    "meaningTr": "…'i nereden tanıyorsun?",
+    "noteTr": "Partide ev sahibiyle bağlantıyı sormak; sohbet açmanın kolay yolu.",
+    "example": {
+      "en": "How do you know each other?",
+      "tr": "Birbirinizi nereden tanıyorsunuz?"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "what-do-you-do",
+    "kind": "pattern",
+    "text": "What do you do?",
+    "meaningTr": "Ne iş yapıyorsun?",
+    "noteTr": "Mesleği sormanın en yaygın yolu. \"What's your job?\" daha az doğal.",
+    "example": {
+      "en": "So what do you do for a living?",
+      "tr": "Peki geçimini nasıl sağlıyorsun?"
+    },
+    "placeIds": [
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "long-time-no-see",
+    "kind": "idiom",
+    "text": "Long time no see!",
+    "meaningTr": "Görüşmeyeli uzun zaman oldu!",
+    "noteTr": "Uzun süre görmediğiniz birini selamlarken. Samimi bir kalıp.",
+    "example": {
+      "en": "Hey, long time no see! How are you?",
+      "tr": "Selam, görüşmeyeli uzun zaman oldu! Nasılsın?"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "what-have-you-been-up-to",
+    "kind": "pattern",
+    "text": "What have you been up to?",
+    "meaningTr": "Neler yapıyorsun? / Ne var ne yok?",
+    "noteTr": "Bir süredir görmediğiniz birine son durumu sormak.",
+    "example": {
+      "en": "So, what have you been up to lately?",
+      "tr": "Eee, son zamanlarda neler yapıyorsun?"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "keep-in-touch",
+    "kind": "pattern",
+    "text": "Let's keep in touch",
+    "meaningTr": "İletişimi koparmayalım",
+    "noteTr": "Vedalaşırken ilişkiyi sürdürme isteği.",
+    "example": {
+      "en": "It was great working with you. Let's keep in touch!",
+      "tr": "Seninle çalışmak harikaydı. İletişimi koparmayalım!"
+    },
+    "placeIds": [
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "are-you-free",
+    "kind": "pattern",
+    "text": "Are you free …?",
+    "meaningTr": "… boş musun?",
+    "noteTr": "Birini bir plana davet etmeden önce sorulur.",
+    "example": {
+      "en": "Are you free for lunch on Thursday?",
+      "tr": "Perşembe öğle yemeği için boş musun?"
+    },
+    "placeIds": [
+      "social",
+      "work",
+      "phone"
+    ]
+  },
+  {
+    "id": "hang-out",
+    "kind": "phrasal_verb",
+    "text": "hang out",
+    "meaningTr": "takılmak / vakit geçirmek",
+    "noteTr": "Arkadaşlarla birlikte zaman geçirmek.",
+    "example": {
+      "en": "We usually hang out at the park on weekends.",
+      "tr": "Hafta sonları genelde parkta takılırız."
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "im-down",
+    "kind": "slang",
+    "text": "I'm down",
+    "meaningTr": "Ben varım",
+    "noteTr": "Bir plana katıldığınızı söylemenin çok gündelik yolu. \"I'm in\" ile aynı.",
+    "example": {
+      "en": "Pizza tonight? — I'm down!",
+      "tr": "Bu akşam pizza mı? — Ben varım!"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "cant-make-it",
+    "kind": "pattern",
+    "text": "I can't make it",
+    "meaningTr": "Gelemeyeceğim / Yetişemeyeceğim",
+    "noteTr": "Davete katılamayacağınızı söylemenin kibar yolu.",
+    "example": {
+      "en": "Sorry, I can't make it to the meeting today.",
+      "tr": "Kusura bakma, bugünkü toplantıya gelemeyeceğim."
+    },
+    "placeIds": [
+      "social",
+      "work",
+      "phone"
+    ]
+  },
+  {
+    "id": "rain-check",
+    "kind": "idiom",
+    "text": "take a rain check",
+    "meaningTr": "başka bir zamana ertelemek",
+    "noteTr": "Daveti reddederken \"başka zaman olsun\" demek.",
+    "example": {
+      "en": "Can I take a rain check on dinner? I'm exhausted.",
+      "tr": "Yemeği başka zamana bırakabilir miyiz? Çok yorgunum."
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "what-do-you-do-for-fun",
+    "kind": "pattern",
+    "text": "What do you do for fun?",
+    "meaningTr": "Boş zamanlarında ne yaparsın?",
+    "noteTr": "Hobileri sormanın doğal yolu.",
+    "example": {
+      "en": "What do you guys do for fun around here?",
+      "tr": "Buralarda eğlenmek için ne yapıyorsunuz?"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "im-into",
+    "kind": "slang",
+    "text": "I'm into …",
+    "meaningTr": "…'e merakım var / … seviyorum",
+    "noteTr": "İlgi alanlarını anlatmanın gündelik yolu: \"I'm really into photography.\"",
+    "example": {
+      "en": "Lately I'm really into cooking Thai food.",
+      "tr": "Son zamanlarda Tay yemeği pişirmeye merak sardım."
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "me-neither",
+    "kind": "pattern",
+    "text": "Me neither / Me too",
+    "meaningTr": "Ben de değil / Ben de",
+    "noteTr": "Olumsuz cümleye \"Me neither\", olumlu cümleye \"Me too\" ile katılırsınız.",
+    "example": {
+      "en": "I don't like horror movies. — Me neither.",
+      "tr": "Korku filmlerini sevmem. — Ben de sevmem."
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "should-i-bring",
+    "kind": "pattern",
+    "text": "Should I bring anything?",
+    "meaningTr": "Bir şey getireyim mi?",
+    "noteTr": "Bir davete giderken sormak nazik bir davranıştır.",
+    "example": {
+      "en": "Should I bring anything to the barbecue?",
+      "tr": "Mangala bir şey getireyim mi?"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "help-yourself",
+    "kind": "idiom",
+    "text": "Help yourself",
+    "meaningTr": "Buyur, kendin al",
+    "noteTr": "Misafire yiyecek-içeceği çekinmeden almasını söylemek.",
+    "example": {
+      "en": "There's coffee in the kitchen, help yourself.",
+      "tr": "Mutfakta kahve var, kendin al."
+    },
+    "placeIds": [
+      "social",
+      "work",
+      "travel"
+    ]
+  },
+  {
+    "id": "congrats",
+    "kind": "slang",
+    "text": "Congrats!",
+    "meaningTr": "Tebrikler!",
+    "noteTr": "\"Congratulations\"ın kısa, samimi hali.",
+    "example": {
+      "en": "Congrats on the new baby!",
+      "tr": "Yeni bebek için tebrikler!"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "happy-for-you",
+    "kind": "pattern",
+    "text": "I'm so happy for you",
+    "meaningTr": "Senin adına çok mutluyum",
+    "noteTr": "Birinin iyi haberine içten tepki.",
+    "example": {
+      "en": "You got the job? I'm so happy for you!",
+      "tr": "İşi aldın mı? Senin adına çok mutluyum!"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "no-way",
+    "kind": "slang",
+    "text": "No way!",
+    "meaningTr": "Hadi ya! / Olamaz!",
+    "noteTr": "Şaşırınca söylenir; olumlu ya da olumsuz olabilir. \"Kesinlikle hayır\" anlamı da vardır.",
+    "example": {
+      "en": "No way! You met the president?",
+      "tr": "Hadi ya! Başkanla mı tanıştın?"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "for-real",
+    "kind": "slang",
+    "text": "For real?",
+    "meaningTr": "Cidden mi?",
+    "noteTr": "Şaşkınlıkla bir şeyin gerçek olup olmadığını sormak.",
+    "example": {
+      "en": "For real? You're moving to Canada?",
+      "tr": "Cidden mi? Kanada'ya mı taşınıyorsun?"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "gotta-go",
+    "kind": "slang",
+    "text": "I gotta go",
+    "meaningTr": "Gitmem lazım",
+    "noteTr": "\"I've got to go\"nun konuşma dilindeki hali.",
+    "example": {
+      "en": "Sorry, I gotta go, my bus is here.",
+      "tr": "Kusura bakma, gitmem lazım, otobüsüm geldi."
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "see-you-around",
+    "kind": "pattern",
+    "text": "See you around!",
+    "meaningTr": "Görüşürüz!",
+    "noteTr": "Net bir plan olmadan vedalaşırken.",
+    "example": {
+      "en": "Nice talking to you. See you around!",
+      "tr": "Sohbet güzeldi. Görüşürüz!"
+    },
+    "placeIds": [
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "ill-text-you",
+    "kind": "pattern",
+    "text": "I'll text you",
+    "meaningTr": "Sana mesaj atarım",
+    "noteTr": "\"text\" = kısa mesaj göndermek; fiil olarak kullanılır.",
+    "example": {
+      "en": "I'll text you the address later.",
+      "tr": "Adresi sonra sana mesajla atarım."
+    },
+    "placeIds": [
+      "social",
+      "phone"
+    ]
+  },
+  {
+    "id": "small-world",
+    "kind": "idiom",
+    "text": "It's a small world!",
+    "meaningTr": "Dünya ne kadar küçük!",
+    "noteTr": "Ortak bir tanıdık ya da tesadüf ortaya çıkınca.",
+    "example": {
+      "en": "You know my cousin? What a small world!",
+      "tr": "Kuzenimi tanıyor musun? Dünya ne kadar küçük!"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "hit-it-off",
+    "kind": "idiom",
+    "text": "hit it off",
+    "meaningTr": "hemen anlaşmak / kaynaşmak",
+    "noteTr": "İki kişinin ilk tanışmada hemen iyi anlaşması.",
+    "example": {
+      "en": "My parents hit it off with my friend's parents.",
+      "tr": "Annemlerle arkadaşımın annesiyle babası hemen kaynaştı."
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "break-the-ice",
+    "kind": "idiom",
+    "text": "break the ice",
+    "meaningTr": "buzları kırmak",
+    "noteTr": "Yeni tanışılan ortamdaki gerginliği azaltmak.",
+    "example": {
+      "en": "He told a joke to break the ice.",
+      "tr": "Buzları kırmak için bir şaka yaptı."
+    },
+    "placeIds": [
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "thanks-for-having-me",
+    "kind": "pattern",
+    "text": "Thanks for having me",
+    "meaningTr": "Davetin için teşekkürler",
+    "noteTr": "Birinin evine ya da etkinliğine giderken (veya ayrılırken) söylenen nazik teşekkür.",
+    "example": {
+      "en": "Thanks for having us, dinner was lovely.",
+      "tr": "Bizi ağırladığınız için teşekkürler, yemek harikaydı."
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "you-shouldnt-have",
+    "kind": "idiom",
+    "text": "You shouldn't have!",
+    "meaningTr": "Hiç zahmet etmeseydin!",
+    "noteTr": "Hediye alınca söylenen nazik tepki; gerçekten itiraz değil, teşekkürdür.",
+    "example": {
+      "en": "Flowers? Oh, you shouldn't have!",
+      "tr": "Çiçek mi? Ah, hiç zahmet etmeseydin!"
+    },
+    "placeIds": [
+      "social"
+    ]
+  },
+  {
+    "id": "keep-it-down",
+    "kind": "phrasal_verb",
+    "text": "keep it down",
+    "meaningTr": "sesini kısmak / sessiz olmak",
+    "noteTr": "Birinden daha az gürültü yapmasını istemek.",
+    "example": {
+      "en": "Could you keep it down? The baby is sleeping.",
+      "tr": "Biraz sessiz olabilir misiniz? Bebek uyuyor."
+    },
+    "placeIds": [
+      "social"
+    ]
+  }
+]

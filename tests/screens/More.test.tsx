@@ -16,6 +16,7 @@ import { About } from '../../src/screens/About';
 import { DEFAULT_SETTINGS } from '../../src/storage/db';
 import { localDay } from '../../src/progress/day';
 import { renderWithApp, testStore } from '../helpers';
+import { loadContent } from '../../src/content';
 
 const today = () => localDay(new Date());
 
@@ -64,7 +65,10 @@ describe('Glossary', () => {
     await renderWithApp(<Glossary />);
     fireEvent.change(screen.getByRole('combobox', { name: 'Tür' }), { target: { value: 'slang' } });
     const items = screen.getAllByRole('button', { name: /./ }).filter((b) => b.classList.contains('gloss-item'));
-    expect(items.map((b) => b.textContent)).toEqual([expect.stringContaining('in a sec')]);
+    const slang = loadContent().phrases.filter((p) => p.kind === 'slang');
+    expect(items).toHaveLength(slang.length);
+    expect(items.some((b) => b.textContent?.includes('in a sec'))).toBe(true);
+    expect(items.some((b) => b.textContent?.includes('No problem'))).toBe(false);
   });
 
   it('puts hard phrases first', async () => {

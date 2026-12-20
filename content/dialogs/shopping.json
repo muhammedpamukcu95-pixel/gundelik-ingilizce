@@ -1,0 +1,782 @@
+[
+  {
+    "id": "shopping-01",
+    "placeId": "shopping",
+    "titleTr": "Sadece bakıyorum",
+    "level": "A2",
+    "speakers": {
+      "A": "Satış görevlisi",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi there! [[can-i-help-you-find|Can I help you find anything]]?",
+        "tr": "Merhaba! Bir şey aramanıza yardım edebilir miyim?"
+      },
+      {
+        "speaker": "B",
+        "en": "No, thanks. [[just-browsing|I'm just browsing]].",
+        "tr": "Hayır, teşekkürler. Sadece bakıyorum."
+      },
+      {
+        "speaker": "A",
+        "en": "No problem. The new collection is in the back.",
+        "tr": "Sorun değil. Yeni koleksiyon arkada."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, nice. Thanks.",
+        "tr": "Ah, güzel. Teşekkürler."
+      },
+      {
+        "speaker": "A",
+        "en": "And everything on this table is thirty percent off.",
+        "tr": "Bir de bu masadaki her şey yüzde otuz indirimli."
+      },
+      {
+        "speaker": "B",
+        "en": "Good to know.",
+        "tr": "İyi ki söylediniz."
+      },
+      {
+        "speaker": "A",
+        "en": "If you need anything, [[give-me-a-shout|give me a shout]]. I'm Jess.",
+        "tr": "Bir şeye ihtiyacınız olursa seslenin. Ben Jess."
+      },
+      {
+        "speaker": "B",
+        "en": "Will do, Jess. Thanks.",
+        "tr": "Olur Jess. Teşekkürler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Müşteri ne yapıyor?",
+        "options": [
+          "Hediye arıyor",
+          "Sadece bakıyor",
+          "İade yapıyor"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Yeni koleksiyon nerede?",
+        "options": [
+          "Vitrinde",
+          "Arkada",
+          "Üst katta"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Masadaki ürünlerde ne kadar indirim var?",
+        "options": [
+          "Yüzde on",
+          "Yüzde otuz",
+          "Yüzde elli"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "shopping-02",
+    "placeId": "shopping",
+    "titleTr": "Beden sormak",
+    "level": "A2",
+    "speakers": {
+      "A": "Satış görevlisi",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Excuse me, [[do-you-have-this-in|do you have this shirt in]] a large?",
+        "tr": "Affedersiniz, bu gömleğin large bedeni var mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Let me look. Yes, here you go.",
+        "tr": "Bakayım. Evet, buyrun."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. Can I [[try-on|try it on]]?",
+        "tr": "Teşekkürler. Deneyebilir miyim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Of course. The [[fitting-room|fitting rooms]] are over there, next to the stairs.",
+        "tr": "Tabii. Deneme kabinleri şurada, merdivenlerin yanında."
+      },
+      {
+        "speaker": "B",
+        "en": "Is there a limit on items?",
+        "tr": "Ürün sınırı var mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, five items at a time.",
+        "tr": "Evet, bir seferde beş ürün."
+      },
+      {
+        "speaker": "B",
+        "en": "OK, just this one then.",
+        "tr": "Tamam, o zaman sadece bu."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Hangi beden isteniyor?",
+        "options": [
+          "Small",
+          "Medium",
+          "Large"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "promptTr": "Deneme kabinleri nerede?",
+        "options": [
+          "Kasanın yanında",
+          "Merdivenlerin yanında",
+          "Girişte"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Kabine en fazla kaç ürün götürülebilir?",
+        "options": [
+          "Üç",
+          "Beş",
+          "Sınırsız"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "shopping-03",
+    "placeId": "shopping",
+    "titleTr": "Nasıl olmuş?",
+    "level": "B1",
+    "speakers": {
+      "A": "Arkadaşın İpek",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "OK, [[how-does-it-look|how does it look]]?",
+        "tr": "Tamam, nasıl olmuş?"
+      },
+      {
+        "speaker": "A",
+        "en": "Turn around... Hmm, I think [[a-bit-tight|it's a bit tight]] on the shoulders.",
+        "tr": "Bir dön... Hımm, bence omuzlardan biraz dar."
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I feel that too. Let me try the next size up.",
+        "tr": "Evet, ben de hissediyorum. Bir büyük bedeni deneyeyim."
+      },
+      {
+        "speaker": "A",
+        "en": "Good idea. And try the green one too.",
+        "tr": "İyi fikir. Yeşil olanı da dene."
+      },
+      {
+        "speaker": "B",
+        "en": "OK, here's the bigger one in green.",
+        "tr": "Tamam, işte yeşilin büyük bedeni."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, wow. [[looks-great-on-you|It looks great on you]]!",
+        "tr": "Vay canına. Sana çok yakışmış!"
+      },
+      {
+        "speaker": "B",
+        "en": "Really? I'm not sure about the color.",
+        "tr": "Gerçekten mi? Renginden emin değilim."
+      },
+      {
+        "speaker": "A",
+        "en": "Trust me. It's perfect.",
+        "tr": "Bana güven. Mükemmel."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "İlk ceketin sorunu ne?",
+        "options": [
+          "Rengi kötü",
+          "Omuzlardan dar",
+          "Çok uzun"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Hangi rengi denemesini öneriyor?",
+        "options": [
+          "Siyah",
+          "Yeşil",
+          "Mavi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen yeni renkten emin misin?",
+        "options": [
+          "Evet, çok",
+          "Pek emin değilsin",
+          "Hiç beğenmedin"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "shopping-04",
+    "placeId": "shopping",
+    "titleTr": "Kasada",
+    "level": "A2",
+    "speakers": {
+      "A": "Kasiyer",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi, I can [[ring-up|ring you up]] over here.",
+        "tr": "Merhaba, sizi buradan geçirebilirim."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. Just these two things.",
+        "tr": "Teşekkürler. Sadece bu iki şey."
+      },
+      {
+        "speaker": "A",
+        "en": "That's thirty-two fifty. [[cash-or-card|Cash or card]]?",
+        "tr": "Otuz iki elli. Nakit mi kart mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "Card, please.",
+        "tr": "Kart lütfen."
+      },
+      {
+        "speaker": "A",
+        "en": "Go ahead and tap when you're ready. [[do-you-need-a-bag|Do you need a bag]]?",
+        "tr": "Hazır olunca okutun. Poşet ister misiniz?"
+      },
+      {
+        "speaker": "B",
+        "en": "No, I have one, thanks.",
+        "tr": "Hayır, bende var, teşekkürler."
+      },
+      {
+        "speaker": "A",
+        "en": "[[receipt|Would you like the receipt]]?",
+        "tr": "Fiş ister misiniz?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, please. Just in case.",
+        "tr": "Evet, lütfen. Ne olur ne olmaz."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Toplam ne kadar?",
+        "options": [
+          "23,50",
+          "32,50",
+          "35,20"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Nasıl ödeniyor?",
+        "options": [
+          "Nakit",
+          "Kartla",
+          "Telefonla"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Müşteri poşet alıyor mu?",
+        "options": [
+          "Evet",
+          "Hayır, kendi poşeti var",
+          "İki tane alıyor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "shopping-05",
+    "placeId": "shopping",
+    "titleTr": "İade",
+    "level": "B1",
+    "speakers": {
+      "A": "Mağaza görevlisi",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, [[return-this|I'd like to return this]]. It doesn't fit.",
+        "tr": "Merhaba, bunu iade etmek istiyorum. Olmadı."
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. Do you have the [[receipt|receipt]]?",
+        "tr": "Tabii. Fişiniz var mı?"
+      },
+      {
+        "speaker": "B",
+        "en": "I'm afraid I lost it.",
+        "tr": "Maalesef kaybettim."
+      },
+      {
+        "speaker": "A",
+        "en": "Without a receipt, I can't give you a refund, but I can give you [[store-credit|store credit]].",
+        "tr": "Fiş olmadan para iadesi yapamam ama mağaza kredisi verebilirim."
+      },
+      {
+        "speaker": "B",
+        "en": "Hmm. What if I find the receipt later? Can I [[get-a-refund|get a refund]] then?",
+        "tr": "Hımm. Fişi sonra bulursam para iadesi alabilir miyim?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, within thirty days of purchase.",
+        "tr": "Evet, satın alma tarihinden itibaren otuz gün içinde."
+      },
+      {
+        "speaker": "B",
+        "en": "OK, I'll look for it at home and come back.",
+        "tr": "Tamam, evde arayıp geri gelirim."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Ürün neden iade ediliyor?",
+        "options": [
+          "Kusurlu",
+          "Olmadı",
+          "Beğenilmedi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Fiş olmadan ne yapılabiliyor?",
+        "options": [
+          "Para iadesi",
+          "Mağaza kredisi",
+          "Hiçbir şey"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Para iadesi için süre ne kadar?",
+        "options": [
+          "Yedi gün",
+          "On dört gün",
+          "Otuz gün"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  },
+  {
+    "id": "shopping-06",
+    "placeId": "shopping",
+    "titleTr": "İndirim",
+    "level": "B1",
+    "speakers": {
+      "A": "Arkadaşın Burak",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Look, these headphones are [[on-sale|on sale]]. Half price!",
+        "tr": "Bak, bu kulaklıklar indirimde. Yarı fiyat!"
+      },
+      {
+        "speaker": "B",
+        "en": "Fifty dollars? That's [[a-steal|a steal]].",
+        "tr": "Elli dolar mı? Kelepir."
+      },
+      {
+        "speaker": "A",
+        "en": "I know. Mine cost a hundred and twenty, and they're [[worth-every-penny|worth every penny]].",
+        "tr": "Biliyorum. Benimkiler yüz yirmiye mal oldu ve verilen paraya sonuna kadar değer."
+      },
+      {
+        "speaker": "B",
+        "en": "I'm getting them. Oh, and the batteries are [[buy-one-get-one|buy one, get one free]].",
+        "tr": "Alıyorum. Bir de piller bir alana bir bedava."
+      },
+      {
+        "speaker": "A",
+        "en": "Grab some for me too!",
+        "tr": "Bana da al!"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. Anything else?",
+        "tr": "Tamam. Başka bir şey?"
+      },
+      {
+        "speaker": "A",
+        "en": "[[thats-it|That's it]]. Let's pay before they change their mind.",
+        "tr": "Bu kadar. Fikirlerini değiştirmeden ödeyelim."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kulaklıklarda ne kadar indirim var?",
+        "options": [
+          "Yüzde yirmi",
+          "Yarı fiyat",
+          "İndirim yok"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Burak'ın kulaklıkları kaça mal olmuş?",
+        "options": [
+          "Elli",
+          "Yüz yirmi",
+          "Yüz"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Pillerde ne kampanyası var?",
+        "options": [
+          "Yüzde on",
+          "Bir alana bir bedava",
+          "İkinci yarı fiyat"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "shopping-07",
+    "placeId": "shopping",
+    "titleTr": "Markette ürün aramak",
+    "level": "A2",
+    "speakers": {
+      "A": "Market çalışanı",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Excuse me, [[where-can-i-find|where can I find]] the olive oil?",
+        "tr": "Affedersiniz, zeytinyağını nerede bulabilirim?"
+      },
+      {
+        "speaker": "A",
+        "en": "It's [[aisle|in aisle]] four, near the vinegar.",
+        "tr": "Dört numaralı reyonda, sirkenin yanında."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. And do you have fresh mint?",
+        "tr": "Teşekkürler. Taze nane var mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "We usually do, but it's [[out-of-stock|out of stock]] today.",
+        "tr": "Genelde olur, ama bugün stokta yok."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, that's a shame.",
+        "tr": "Ah, ne yazık."
+      },
+      {
+        "speaker": "A",
+        "en": "[[check-in-the-back|Let me check in the back]]. Maybe a delivery came in.",
+        "tr": "Depoya bir bakayım. Belki teslimat gelmiştir."
+      },
+      {
+        "speaker": "A",
+        "en": "You're lucky! Here's the last bunch.",
+        "tr": "Şanslısınız! İşte son demet."
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect. Thank you so much!",
+        "tr": "Harika. Çok teşekkürler!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Zeytinyağı hangi reyonda?",
+        "options": [
+          "İki",
+          "Dört",
+          "Altı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Naneyle ilgili ilk söylenen ne?",
+        "options": [
+          "Hiç satmıyorlar",
+          "Bugün stokta yok",
+          "Pahalı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sonunda nane bulunuyor mu?",
+        "options": [
+          "Evet, son demet",
+          "Hayır",
+          "Yarın gelecek"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "shopping-08",
+    "placeId": "shopping",
+    "titleTr": "Bit pazarında pazarlık",
+    "level": "B1",
+    "speakers": {
+      "A": "Satıcı",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, [[how-much-for|how much for]] this old camera?",
+        "tr": "Merhaba, bu eski fotoğraf makinesi ne kadar?"
+      },
+      {
+        "speaker": "A",
+        "en": "Eighty dollars. It still works perfectly.",
+        "tr": "Seksen dolar. Hâlâ mükemmel çalışıyor."
+      },
+      {
+        "speaker": "B",
+        "en": "It's nice, but eighty is a bit much. [[can-you-do-any-better|Can you do any better]]?",
+        "tr": "Güzel ama seksen biraz fazla. Biraz daha inebilir misiniz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Hmm, seventy.",
+        "tr": "Hımm, yetmiş."
+      },
+      {
+        "speaker": "B",
+        "en": "How about fifty, cash?",
+        "tr": "Nakit elliye ne dersiniz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sixty, and I'll throw in the case.",
+        "tr": "Altmış, kılıfını da hediye ederim."
+      },
+      {
+        "speaker": "B",
+        "en": "[[its-a-deal|It's a deal]]!",
+        "tr": "Anlaştık!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Satıcının ilk fiyatı ne?",
+        "options": [
+          "Altmış",
+          "Yetmiş",
+          "Seksen"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "promptTr": "Son fiyat ne oldu?",
+        "options": [
+          "Elli",
+          "Altmış",
+          "Yetmiş"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Satıcı ek olarak ne veriyor?",
+        "options": [
+          "Film",
+          "Kılıf",
+          "Pil"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "shopping-09",
+    "placeId": "shopping",
+    "titleTr": "Self servis kasa",
+    "level": "A2",
+    "speakers": {
+      "A": "Market çalışanı",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Excuse me, can you help me? The [[self-checkout|self-checkout]] stopped working.",
+        "tr": "Affedersiniz, yardım edebilir misiniz? Self servis kasa çalışmayı bıraktı."
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. What happened?",
+        "tr": "Tabii. Ne oldu?"
+      },
+      {
+        "speaker": "B",
+        "en": "I scanned the wine, and now [[it-wont-let-me|it won't let me]] scan anything else.",
+        "tr": "Şarabı okuttum ve şimdi başka bir şey okutmama izin vermiyor."
+      },
+      {
+        "speaker": "A",
+        "en": "That's normal. For alcohol, I need to check your ID.",
+        "tr": "Bu normal. Alkol için kimliğinizi kontrol etmem gerekiyor."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, OK. Here it is.",
+        "tr": "Ah, tamam. Buyrun."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks. All done. You can [[go-ahead|go ahead]] and continue.",
+        "tr": "Teşekkürler. Tamamdır. Devam edebilirsiniz."
+      },
+      {
+        "speaker": "B",
+        "en": "Great, thank you.",
+        "tr": "Harika, teşekkürler."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Kasa neden durdu?",
+        "options": [
+          "Arızalandı",
+          "Alkol için kimlik kontrolü gerekiyordu",
+          "Para bitti"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Görevli ne istiyor?",
+        "options": [
+          "Fişi",
+          "Kimliği",
+          "Kartı"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sonunda ne oluyor?",
+        "options": [
+          "Başka kasaya geçiliyor",
+          "Alışverişe devam ediliyor",
+          "Şarap bırakılıyor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "shopping-10",
+    "placeId": "shopping",
+    "titleTr": "Vitrin gezmek",
+    "level": "B2",
+    "speakers": {
+      "A": "Arkadaşın Elif",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "I love [[window-shopping|window shopping]] on Saturdays.",
+        "tr": "Cumartesileri vitrin gezmeye bayılıyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "Me too. Oh, look at that leather bag. It's gorgeous.",
+        "tr": "Ben de. Şu deri çantaya bak. Çok güzel."
+      },
+      {
+        "speaker": "A",
+        "en": "Check the price tag first.",
+        "tr": "Önce etikete bak."
+      },
+      {
+        "speaker": "B",
+        "en": "Four hundred dollars? I definitely [[cant-afford|can't afford]] that.",
+        "tr": "Dört yüz dolar mı? Buna kesinlikle param yetmez."
+      },
+      {
+        "speaker": "A",
+        "en": "Come on, you just got a bonus. [[treat-yourself|Treat yourself]]!",
+        "tr": "Hadi ama, daha yeni prim aldın. Kendini şımart!"
+      },
+      {
+        "speaker": "B",
+        "en": "No way. Last month I bought a coat that was a total [[impulse-buy|impulse buy]], and I've never worn it.",
+        "tr": "Asla. Geçen ay tamamen anlık bir kararla bir mont aldım ve hiç giymedim."
+      },
+      {
+        "speaker": "A",
+        "en": "Fair enough. Let's get ice cream instead.",
+        "tr": "Haklısın. Onun yerine dondurma alalım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Çanta kaç dolar?",
+        "options": [
+          "Kırk",
+          "Yüz",
+          "Dört yüz"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "promptTr": "Elif neden almasını teşvik ediyor?",
+        "options": [
+          "Doğum günü",
+          "Prim aldığı için",
+          "İndirim var"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen neden almak istemiyorsun?",
+        "options": [
+          "Rengini beğenmedin",
+          "Geçen ay aldığın montu hiç giymedin",
+          "Mağaza kapanıyor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]

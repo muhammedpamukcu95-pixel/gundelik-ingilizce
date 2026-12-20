@@ -1,0 +1,158 @@
+# Alışveriş ve market — ifadeler
+@ can-i-help-you-find | pattern | Can I help you find anything? | Bir şey aramanıza yardım edebilir miyim? | Mağaza çalışanlarının klasik sorusu. | Hi there, can I help you find anything today? = Merhaba, bugün bir şey aramanıza yardım edebilir miyim?
+@ just-browsing | pattern | I'm just browsing / just looking | Sadece bakıyorum | Satış görevlisine kibarca "yardım şimdilik gerekmiyor" demek. | No thanks, we're just looking. = Hayır teşekkürler, sadece bakıyoruz.
+@ give-me-a-shout | idiom | Give me a shout | Seslen / Haber ver | Yardım gerekirse çağırmasını söylemek; samimi ve yaygın. | If you need a hand later, give me a shout. = Sonra yardıma ihtiyacın olursa bana seslen. | work, social
+@ do-you-have-this-in | pattern | Do you have this in …? | Bunun …'i var mı? | Beden ya da renk sormak: "Do you have this in a medium / in black?" | Do you have these shoes in a size 40? = Bu ayakkabıların 40 numarası var mı?
+@ try-on | phrasal | try on | denemek (giysi) | Kıyafeti üstünüzde denemek: "Can I try this on?" | You should try on the jacket before you buy it. = Ceketi almadan önce denemelisin.
+@ fitting-room | pattern | fitting room | deneme kabini | İngiltere'de "changing room" de denir. | The fitting rooms are at the back of the store. = Deneme kabinleri mağazanın arkasında.
+@ how-does-it-look | pattern | How does it look? | Nasıl olmuş? | Arkadaşınıza ya da satıcıya fikir sormak. | Be honest, how does this hat look? = Dürüst ol, bu şapka nasıl olmuş?
+@ a-bit-tight | pattern | It's a bit tight / loose | Biraz dar / bol | Kıyafetin olup olmadığını söylemek. "It fits perfectly." = Tam oldu. | These jeans are a bit loose around the waist. = Bu kot belden biraz bol.
+@ looks-great-on-you | pattern | It looks great on you | Sana çok yakışmış | İltifat etmenin doğal yolu. "suits you" da denir. | That color really looks great on you. = O renk sana gerçekten çok yakışmış. | social
+@ cash-or-card | pattern | Cash or card? | Nakit mi kart mı? | Kasada ödeme şeklini sorarlar. | Will that be cash or card today? = Bugün nakit mi kart mı olacak? | cafe
+@ do-you-need-a-bag | pattern | Do you need a bag? | Poşet ister misiniz? | Birçok yerde poşet ücretlidir. Cevap: "No, I'm fine, thanks." | Do you need a bag? They're ten cents. = Poşet ister misiniz? On sent. | cafe
+@ receipt | pattern | Would you like the receipt? | Fiş ister misiniz? | Fişi saklamak iade için önemlidir. | Keep the receipt in case you want to return it. = Geri vermek istersen diye fişi sakla.
+@ ring-up | phrasal | ring up | kasadan geçirmek / hesabı çıkarmak | Kasiyerin ürünleri sisteme girmesi: "I'll ring you up over here." | I can ring you up at this register. = Sizi bu kasadan geçirebilirim.
+@ return-this | pattern | I'd like to return this | Bunu iade etmek istiyorum | Mağazada iade talebinin standart cümlesi. | I'd like to return these shoes, they're too small. = Bu ayakkabıları iade etmek istiyorum, çok küçükler.
+@ get-a-refund | pattern | get a refund | para iadesi almak | Paranızı geri almak. "exchange" = değişim. | Can I get a refund or only an exchange? = Paramı geri alabilir miyim yoksa sadece değişim mi? | travel, airport
+@ store-credit | pattern | store credit | mağaza kredisi / hediye çeki | Para yerine aynı mağazada harcanabilen bakiye. | Without a receipt, we can only offer store credit. = Fiş olmadan sadece mağaza kredisi verebiliyoruz.
+@ on-sale | pattern | on sale | indirimde | ABD'de "on sale" indirimde demek; İngiltere'de "for sale" satılık demek, karıştırmayın. | Is this jacket on sale? = Bu ceket indirimde mi?
+@ a-steal | slang | a steal | kelepir / bedava gibi | Çok ucuza alınan şey için. | Twenty dollars for these boots? That's a steal! = Bu botlara yirmi dolar mı? Kelepir! | travel
+@ worth-every-penny | idiom | worth every penny | verilen paraya sonuna kadar değer | Pahalı ama çok iyi bir şey için. | The concert tickets were expensive, but worth every penny. = Konser biletleri pahalıydı ama verilen paraya sonuna kadar değdi. | travel, cafe
+@ buy-one-get-one | pattern | buy one, get one free | bir alana bir bedava | Market kampanyalarında; kısaltması "BOGO". | The shampoo is buy one, get one free this week. = Şampuan bu hafta bir alana bir bedava.
+@ where-can-i-find | pattern | Where can I find …? | … nerede bulabilirim? | Markette ya da mağazada ürün sormak. | Where can I find the gluten-free bread? = Glutensiz ekmeği nerede bulabilirim? | health
+@ aisle | pattern | in aisle … | … numaralı reyonda | Markette raflar arasındaki koridor. Telaffuz: "ayl". | The rice is in aisle seven, next to the pasta. = Pirinç yedi numaralı reyonda, makarnanın yanında.
+@ out-of-stock | pattern | out of stock | stokta yok | Ürün tükendiğinde. Benzeri: "sold out". | Sorry, that size is out of stock online. = Kusura bakmayın, o beden internette tükendi.
+@ check-in-the-back | pattern | Let me check in the back | Depoya bir bakayım | Satıcının depoda ürün aramaya gideceğini söylemesi. | Let me check in the back for a bigger size. = Daha büyük beden için depoya bir bakayım.
+@ how-much-for | pattern | How much for …? | … ne kadar? | Pazarda fiyat sormanın kısa, gündelik yolu. | How much for the two lamps together? = İki lamba birlikte ne kadar?
+@ can-you-do-any-better | pattern | Can you do any better? | Biraz daha inebilir misiniz? | Pazarlıkta kibarca indirim istemek. | That's a bit much. Can you do any better on the price? = Biraz fazla. Fiyatta biraz daha inebilir misiniz?
+@ its-a-deal | pattern | It's a deal! / Deal! | Anlaştık! | Pazarlık ya da plan üzerinde anlaşınca. | Fifteen dollars and it's yours. — Deal! = On beş dolar ve senindir. — Anlaştık! | social, work
+@ self-checkout | pattern | self-checkout | self servis kasa | Ürünleri kendinizin okuttuğu kasa. | The self-checkout line is usually faster. = Self servis kasa sırası genelde daha hızlı.
+@ it-wont-let-me | pattern | It won't let me … | … yapmama izin vermiyor | Makine ya da uygulama bir şeyi yapmanıza izin vermediğinde. | The app won't let me log in. = Uygulama giriş yapmama izin vermiyor. | work, phone
+@ window-shopping | pattern | window shopping | vitrin gezmek | Almadan sadece bakmak için mağaza gezmek. | We went window shopping downtown on Saturday. = Cumartesi merkezde vitrin gezdik. | social
+@ cant-afford | pattern | I can't afford it | Param yetmez / Karşılayamam | Bir şeyi almaya bütçenizin yetmediğini söylemek. | I'd love a new car, but I can't afford one right now. = Yeni bir araba isterdim ama şu an param yetmez. | travel, social
+@ treat-yourself | idiom | Treat yourself! | Kendini şımart! | Birini kendine bir şey almaya teşvik etmek. | You worked hard this month. Treat yourself! = Bu ay çok çalıştın. Kendini şımart! | social
+@ impulse-buy | pattern | an impulse buy | anlık alışveriş / düşünmeden alınan şey | Plansız, o an karar verip aldığınız şey. | This sweater was a total impulse buy. = Bu kazak tamamen o anlık bir alışverişti.
+
+== shopping-01 | A2 | Sadece bakıyorum | Satış görevlisi | Sen
+A: Hi there! [[can-i-help-you-find|Can I help you find anything]]? = Merhaba! Bir şey aramanıza yardım edebilir miyim?
+B: No, thanks. [[just-browsing|I'm just browsing]]. = Hayır, teşekkürler. Sadece bakıyorum.
+A: No problem. The new collection is in the back. = Sorun değil. Yeni koleksiyon arkada.
+B: Oh, nice. Thanks. = Ah, güzel. Teşekkürler.
+A: And everything on this table is thirty percent off. = Bir de bu masadaki her şey yüzde otuz indirimli.
+B: Good to know. = İyi ki söylediniz.
+A: If you need anything, [[give-me-a-shout|give me a shout]]. I'm Jess. = Bir şeye ihtiyacınız olursa seslenin. Ben Jess.
+B: Will do, Jess. Thanks. = Olur Jess. Teşekkürler.
+? Müşteri ne yapıyor? | Hediye arıyor | *Sadece bakıyor | İade yapıyor
+? Yeni koleksiyon nerede? | Vitrinde | *Arkada | Üst katta
+? Masadaki ürünlerde ne kadar indirim var? | Yüzde on | *Yüzde otuz | Yüzde elli
+
+== shopping-02 | A2 | Beden sormak | Satış görevlisi | Sen
+B: Excuse me, [[do-you-have-this-in|do you have this shirt in]] a large? = Affedersiniz, bu gömleğin large bedeni var mı?
+A: Let me look. Yes, here you go. = Bakayım. Evet, buyrun.
+B: Thanks. Can I [[try-on|try it on]]? = Teşekkürler. Deneyebilir miyim?
+A: Of course. The [[fitting-room|fitting rooms]] are over there, next to the stairs. = Tabii. Deneme kabinleri şurada, merdivenlerin yanında.
+B: Is there a limit on items? = Ürün sınırı var mı?
+A: Yes, five items at a time. = Evet, bir seferde beş ürün.
+B: OK, just this one then. = Tamam, o zaman sadece bu.
+? Hangi beden isteniyor? | Small | Medium | *Large
+? Deneme kabinleri nerede? | Kasanın yanında | *Merdivenlerin yanında | Girişte
+? Kabine en fazla kaç ürün götürülebilir? | Üç | *Beş | Sınırsız
+
+== shopping-03 | B1 | Nasıl olmuş? | Arkadaşın İpek | Sen
+B: OK, [[how-does-it-look|how does it look]]? = Tamam, nasıl olmuş?
+A: Turn around... Hmm, I think [[a-bit-tight|it's a bit tight]] on the shoulders. = Bir dön... Hımm, bence omuzlardan biraz dar.
+B: Yeah, I feel that too. Let me try the next size up. = Evet, ben de hissediyorum. Bir büyük bedeni deneyeyim.
+A: Good idea. And try the green one too. = İyi fikir. Yeşil olanı da dene.
+B: OK, here's the bigger one in green. = Tamam, işte yeşilin büyük bedeni.
+A: Oh, wow. [[looks-great-on-you|It looks great on you]]! = Vay canına. Sana çok yakışmış!
+B: Really? I'm not sure about the color. = Gerçekten mi? Renginden emin değilim.
+A: Trust me. It's perfect. = Bana güven. Mükemmel.
+? İlk ceketin sorunu ne? | Rengi kötü | *Omuzlardan dar | Çok uzun
+? Hangi rengi denemesini öneriyor? | Siyah | *Yeşil | Mavi
+? Sen yeni renkten emin misin? | Evet, çok | *Pek emin değilsin | Hiç beğenmedin
+
+== shopping-04 | A2 | Kasada | Kasiyer | Sen
+A: Hi, I can [[ring-up|ring you up]] over here. = Merhaba, sizi buradan geçirebilirim.
+B: Thanks. Just these two things. = Teşekkürler. Sadece bu iki şey.
+A: That's thirty-two fifty. [[cash-or-card|Cash or card]]? = Otuz iki elli. Nakit mi kart mı?
+B: Card, please. = Kart lütfen.
+A: Go ahead and tap when you're ready. [[do-you-need-a-bag|Do you need a bag]]? = Hazır olunca okutun. Poşet ister misiniz?
+B: No, I have one, thanks. = Hayır, bende var, teşekkürler.
+A: [[receipt|Would you like the receipt]]? = Fiş ister misiniz?
+B: Yes, please. Just in case. = Evet, lütfen. Ne olur ne olmaz.
+? Toplam ne kadar? | 23,50 | *32,50 | 35,20
+? Nasıl ödeniyor? | Nakit | *Kartla | Telefonla
+? Müşteri poşet alıyor mu? | Evet | *Hayır, kendi poşeti var | İki tane alıyor
+
+== shopping-05 | B1 | İade | Mağaza görevlisi | Sen
+B: Hi, [[return-this|I'd like to return this]]. It doesn't fit. = Merhaba, bunu iade etmek istiyorum. Olmadı.
+A: Sure. Do you have the [[receipt|receipt]]? = Tabii. Fişiniz var mı?
+B: I'm afraid I lost it. = Maalesef kaybettim.
+A: Without a receipt, I can't give you a refund, but I can give you [[store-credit|store credit]]. = Fiş olmadan para iadesi yapamam ama mağaza kredisi verebilirim.
+B: Hmm. What if I find the receipt later? Can I [[get-a-refund|get a refund]] then? = Hımm. Fişi sonra bulursam para iadesi alabilir miyim?
+A: Yes, within thirty days of purchase. = Evet, satın alma tarihinden itibaren otuz gün içinde.
+B: OK, I'll look for it at home and come back. = Tamam, evde arayıp geri gelirim.
+? Ürün neden iade ediliyor? | Kusurlu | *Olmadı | Beğenilmedi
+? Fiş olmadan ne yapılabiliyor? | Para iadesi | *Mağaza kredisi | Hiçbir şey
+? Para iadesi için süre ne kadar? | Yedi gün | On dört gün | *Otuz gün
+
+== shopping-06 | B1 | İndirim | Arkadaşın Burak | Sen
+A: Look, these headphones are [[on-sale|on sale]]. Half price! = Bak, bu kulaklıklar indirimde. Yarı fiyat!
+B: Fifty dollars? That's [[a-steal|a steal]]. = Elli dolar mı? Kelepir.
+A: I know. Mine cost a hundred and twenty, and they're [[worth-every-penny|worth every penny]]. = Biliyorum. Benimkiler yüz yirmiye mal oldu ve verilen paraya sonuna kadar değer.
+B: I'm getting them. Oh, and the batteries are [[buy-one-get-one|buy one, get one free]]. = Alıyorum. Bir de piller bir alana bir bedava.
+A: Grab some for me too! = Bana da al!
+B: Sure. Anything else? = Tamam. Başka bir şey?
+A: [[thats-it|That's it]]. Let's pay before they change their mind. = Bu kadar. Fikirlerini değiştirmeden ödeyelim.
+? Kulaklıklarda ne kadar indirim var? | Yüzde yirmi | *Yarı fiyat | İndirim yok
+? Burak'ın kulaklıkları kaça mal olmuş? | Elli | *Yüz yirmi | Yüz
+? Pillerde ne kampanyası var? | Yüzde on | *Bir alana bir bedava | İkinci yarı fiyat
+
+== shopping-07 | A2 | Markette ürün aramak | Market çalışanı | Sen
+B: Excuse me, [[where-can-i-find|where can I find]] the olive oil? = Affedersiniz, zeytinyağını nerede bulabilirim?
+A: It's [[aisle|in aisle]] four, near the vinegar. = Dört numaralı reyonda, sirkenin yanında.
+B: Thanks. And do you have fresh mint? = Teşekkürler. Taze nane var mı?
+A: We usually do, but it's [[out-of-stock|out of stock]] today. = Genelde olur, ama bugün stokta yok.
+B: Oh, that's a shame. = Ah, ne yazık.
+A: [[check-in-the-back|Let me check in the back]]. Maybe a delivery came in. = Depoya bir bakayım. Belki teslimat gelmiştir.
+A: You're lucky! Here's the last bunch. = Şanslısınız! İşte son demet.
+B: Perfect. Thank you so much! = Harika. Çok teşekkürler!
+? Zeytinyağı hangi reyonda? | İki | *Dört | Altı
+? Naneyle ilgili ilk söylenen ne? | Hiç satmıyorlar | *Bugün stokta yok | Pahalı
+? Sonunda nane bulunuyor mu? | *Evet, son demet | Hayır | Yarın gelecek
+
+== shopping-08 | B1 | Bit pazarında pazarlık | Satıcı | Sen
+B: Hi, [[how-much-for|how much for]] this old camera? = Merhaba, bu eski fotoğraf makinesi ne kadar?
+A: Eighty dollars. It still works perfectly. = Seksen dolar. Hâlâ mükemmel çalışıyor.
+B: It's nice, but eighty is a bit much. [[can-you-do-any-better|Can you do any better]]? = Güzel ama seksen biraz fazla. Biraz daha inebilir misiniz?
+A: Hmm, seventy. = Hımm, yetmiş.
+B: How about fifty, cash? = Nakit elliye ne dersiniz?
+A: Sixty, and I'll throw in the case. = Altmış, kılıfını da hediye ederim.
+B: [[its-a-deal|It's a deal]]! = Anlaştık!
+? Satıcının ilk fiyatı ne? | Altmış | Yetmiş | *Seksen
+? Son fiyat ne oldu? | Elli | *Altmış | Yetmiş
+? Satıcı ek olarak ne veriyor? | Film | *Kılıf | Pil
+
+== shopping-09 | A2 | Self servis kasa | Market çalışanı | Sen
+B: Excuse me, can you help me? The [[self-checkout|self-checkout]] stopped working. = Affedersiniz, yardım edebilir misiniz? Self servis kasa çalışmayı bıraktı.
+A: Sure. What happened? = Tabii. Ne oldu?
+B: I scanned the wine, and now [[it-wont-let-me|it won't let me]] scan anything else. = Şarabı okuttum ve şimdi başka bir şey okutmama izin vermiyor.
+A: That's normal. For alcohol, I need to check your ID. = Bu normal. Alkol için kimliğinizi kontrol etmem gerekiyor.
+B: Oh, OK. Here it is. = Ah, tamam. Buyrun.
+A: Thanks. All done. You can [[go-ahead|go ahead]] and continue. = Teşekkürler. Tamamdır. Devam edebilirsiniz.
+B: Great, thank you. = Harika, teşekkürler.
+? Kasa neden durdu? | Arızalandı | *Alkol için kimlik kontrolü gerekiyordu | Para bitti
+? Görevli ne istiyor? | Fişi | *Kimliği | Kartı
+? Sonunda ne oluyor? | Başka kasaya geçiliyor | *Alışverişe devam ediliyor | Şarap bırakılıyor
+
+== shopping-10 | B2 | Vitrin gezmek | Arkadaşın Elif | Sen
+A: I love [[window-shopping|window shopping]] on Saturdays. = Cumartesileri vitrin gezmeye bayılıyorum.
+B: Me too. Oh, look at that leather bag. It's gorgeous. = Ben de. Şu deri çantaya bak. Çok güzel.
+A: Check the price tag first. = Önce etikete bak.
+B: Four hundred dollars? I definitely [[cant-afford|can't afford]] that. = Dört yüz dolar mı? Buna kesinlikle param yetmez.
+A: Come on, you just got a bonus. [[treat-yourself|Treat yourself]]! = Hadi ama, daha yeni prim aldın. Kendini şımart!
+B: No way. Last month I bought a coat that was a total [[impulse-buy|impulse buy]], and I've never worn it. = Asla. Geçen ay tamamen anlık bir kararla bir mont aldım ve hiç giymedim.
+A: Fair enough. Let's get ice cream instead. = Haklısın. Onun yerine dondurma alalım.
+? Çanta kaç dolar? | Kırk | Yüz | *Dört yüz
+? Elif neden almasını teşvik ediyor? | Doğum günü | *Prim aldığı için | İndirim var
+? Sen neden almak istemiyorsun? | Rengini beğenmedin | *Geçen ay aldığın montu hiç giymedin | Mağaza kapanıyor

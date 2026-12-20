@@ -1,0 +1,153 @@
+# Sosyal ortam — ifadeler
+@ nice-to-meet-you | pattern | Nice to meet you | Tanıştığıma memnun oldum | İlk tanışmada. Cevap: "Nice to meet you too." Vedalaşırken: "Nice meeting you." | It was nice meeting you, see you around! = Tanıştığımıza memnun oldum, görüşürüz! | work
+@ how-do-you-know | pattern | How do you know …? | …'i nereden tanıyorsun? | Partide ev sahibiyle bağlantıyı sormak; sohbet açmanın kolay yolu. | How do you know each other? = Birbirinizi nereden tanıyorsunuz?
+@ what-do-you-do | pattern | What do you do? | Ne iş yapıyorsun? | Mesleği sormanın en yaygın yolu. "What's your job?" daha az doğal. | So what do you do for a living? = Peki geçimini nasıl sağlıyorsun? | work
+@ long-time-no-see | idiom | Long time no see! | Görüşmeyeli uzun zaman oldu! | Uzun süre görmediğiniz birini selamlarken. Samimi bir kalıp. | Hey, long time no see! How are you? = Selam, görüşmeyeli uzun zaman oldu! Nasılsın?
+@ what-have-you-been-up-to | pattern | What have you been up to? | Neler yapıyorsun? / Ne var ne yok? | Bir süredir görmediğiniz birine son durumu sormak. | So, what have you been up to lately? = Eee, son zamanlarda neler yapıyorsun?
+@ keep-in-touch | pattern | Let's keep in touch | İletişimi koparmayalım | Vedalaşırken ilişkiyi sürdürme isteği. | It was great working with you. Let's keep in touch! = Seninle çalışmak harikaydı. İletişimi koparmayalım! | work
+@ are-you-free | pattern | Are you free …? | … boş musun? | Birini bir plana davet etmeden önce sorulur. | Are you free for lunch on Thursday? = Perşembe öğle yemeği için boş musun? | work, phone
+@ hang-out | phrasal | hang out | takılmak / vakit geçirmek | Arkadaşlarla birlikte zaman geçirmek. | We usually hang out at the park on weekends. = Hafta sonları genelde parkta takılırız.
+@ im-down | slang | I'm down | Ben varım | Bir plana katıldığınızı söylemenin çok gündelik yolu. "I'm in" ile aynı. | Pizza tonight? — I'm down! = Bu akşam pizza mı? — Ben varım!
+@ cant-make-it | pattern | I can't make it | Gelemeyeceğim / Yetişemeyeceğim | Davete katılamayacağınızı söylemenin kibar yolu. | Sorry, I can't make it to the meeting today. = Kusura bakma, bugünkü toplantıya gelemeyeceğim. | work, phone
+@ rain-check | idiom | take a rain check | başka bir zamana ertelemek | Daveti reddederken "başka zaman olsun" demek. | Can I take a rain check on dinner? I'm exhausted. = Yemeği başka zamana bırakabilir miyiz? Çok yorgunum.
+@ what-do-you-do-for-fun | pattern | What do you do for fun? | Boş zamanlarında ne yaparsın? | Hobileri sormanın doğal yolu. | What do you guys do for fun around here? = Buralarda eğlenmek için ne yapıyorsunuz?
+@ im-into | slang | I'm into … | …'e merakım var / … seviyorum | İlgi alanlarını anlatmanın gündelik yolu: "I'm really into photography." | Lately I'm really into cooking Thai food. = Son zamanlarda Tay yemeği pişirmeye merak sardım.
+@ me-neither | pattern | Me neither / Me too | Ben de değil / Ben de | Olumsuz cümleye "Me neither", olumlu cümleye "Me too" ile katılırsınız. | I don't like horror movies. — Me neither. = Korku filmlerini sevmem. — Ben de sevmem.
+@ should-i-bring | pattern | Should I bring anything? | Bir şey getireyim mi? | Bir davete giderken sormak nazik bir davranıştır. | Should I bring anything to the barbecue? = Mangala bir şey getireyim mi?
+@ help-yourself | idiom | Help yourself | Buyur, kendin al | Misafire yiyecek-içeceği çekinmeden almasını söylemek. | There's coffee in the kitchen, help yourself. = Mutfakta kahve var, kendin al. | work, travel
+@ congrats | slang | Congrats! | Tebrikler! | "Congratulations"ın kısa, samimi hali. | Congrats on the new baby! = Yeni bebek için tebrikler!
+@ happy-for-you | pattern | I'm so happy for you | Senin adına çok mutluyum | Birinin iyi haberine içten tepki. | You got the job? I'm so happy for you! = İşi aldın mı? Senin adına çok mutluyum!
+@ no-way | slang | No way! | Hadi ya! / Olamaz! | Şaşırınca söylenir; olumlu ya da olumsuz olabilir. "Kesinlikle hayır" anlamı da vardır. | No way! You met the president? = Hadi ya! Başkanla mı tanıştın?
+@ for-real | slang | For real? | Cidden mi? | Şaşkınlıkla bir şeyin gerçek olup olmadığını sormak. | For real? You're moving to Canada? = Cidden mi? Kanada'ya mı taşınıyorsun?
+@ gotta-go | slang | I gotta go | Gitmem lazım | "I've got to go"nun konuşma dilindeki hali. | Sorry, I gotta go, my bus is here. = Kusura bakma, gitmem lazım, otobüsüm geldi.
+@ see-you-around | pattern | See you around! | Görüşürüz! | Net bir plan olmadan vedalaşırken. | Nice talking to you. See you around! = Sohbet güzeldi. Görüşürüz! | work
+@ ill-text-you | pattern | I'll text you | Sana mesaj atarım | "text" = kısa mesaj göndermek; fiil olarak kullanılır. | I'll text you the address later. = Adresi sonra sana mesajla atarım. | phone
+@ small-world | idiom | It's a small world! | Dünya ne kadar küçük! | Ortak bir tanıdık ya da tesadüf ortaya çıkınca. | You know my cousin? What a small world! = Kuzenimi tanıyor musun? Dünya ne kadar küçük!
+@ hit-it-off | idiom | hit it off | hemen anlaşmak / kaynaşmak | İki kişinin ilk tanışmada hemen iyi anlaşması. | My parents hit it off with my friend's parents. = Annemlerle arkadaşımın annesiyle babası hemen kaynaştı.
+@ break-the-ice | idiom | break the ice | buzları kırmak | Yeni tanışılan ortamdaki gerginliği azaltmak. | He told a joke to break the ice. = Buzları kırmak için bir şaka yaptı. | work
+@ thanks-for-having-me | pattern | Thanks for having me | Davetin için teşekkürler | Birinin evine ya da etkinliğine giderken (veya ayrılırken) söylenen nazik teşekkür. | Thanks for having us, dinner was lovely. = Bizi ağırladığınız için teşekkürler, yemek harikaydı.
+@ you-shouldnt-have | idiom | You shouldn't have! | Hiç zahmet etmeseydin! | Hediye alınca söylenen nazik tepki; gerçekten itiraz değil, teşekkürdür. | Flowers? Oh, you shouldn't have! = Çiçek mi? Ah, hiç zahmet etmeseydin!
+@ keep-it-down | phrasal | keep it down | sesini kısmak / sessiz olmak | Birinden daha az gürültü yapmasını istemek. | Could you keep it down? The baby is sleeping. = Biraz sessiz olabilir misiniz? Bebek uyuyor.
+
+== social-01 | A2 | Partide tanışma | Partideki kişi | Sen
+A: Hi, I'm Sam. I don't think we've met. = Selam, ben Sam. Sanırım tanışmadık.
+B: Hi Sam, I'm Defne. [[nice-to-meet-you|Nice to meet you]]. = Selam Sam, ben Defne. Tanıştığıma memnun oldum.
+A: Nice to meet you too. So, [[how-do-you-know|how do you know]] Emma? = Ben de memnun oldum. Eee, Emma'yı nereden tanıyorsun?
+B: We work together. How about you? = Birlikte çalışıyoruz. Ya sen?
+A: We went to college together. [[what-do-you-do|What do you do]] at the company? = Üniversiteye birlikte gittik. Şirkette ne iş yapıyorsun?
+B: I'm a software engineer. And you? = Yazılım mühendisiyim. Ya sen?
+A: I'm a teacher. High school math. = Öğretmenim. Lise matematik.
+B: Wow, brave man! = Vay, cesur adamsın!
+? Defne, Emma'yı nereden tanıyor? | Üniversiteden | *İş yerinden | Komşusu
+? Sam, Emma'yı nereden tanıyor? | *Üniversiteden | İş yerinden | Çocukluktan
+? Sam'in mesleği ne? | Mühendis | *Matematik öğretmeni | Doktor
+
+== social-02 | A2 | Uzun zaman sonra | Eski arkadaşın Onur | Sen
+A: [[long-time-no-see|Long time no see]]! How are you? = Görüşmeyeli uzun zaman oldu! Nasılsın?
+B: Onur! I'm great! It's been, what, three years? = Onur! Harikayım! Ne oldu, üç yıl mı?
+A: At least! [[what-have-you-been-up-to|What have you been up to]]? = En az! Neler yapıyorsun?
+B: I moved to Izmir and started my own business. You? = İzmir'e taşındım ve kendi işimi kurdum. Ya sen?
+A: I got married last year! = Ben geçen yıl evlendim!
+B: Congratulations! That's amazing. = Tebrikler! Bu harika.
+A: Thanks! Listen, I have to run, but [[keep-in-touch|let's keep in touch]]. = Sağ ol! Bak, koşmam lazım ama iletişimi koparmayalım.
+B: Definitely. I'll add you on Instagram. = Kesinlikle. Seni Instagram'da eklerim.
+? En son ne zaman görüşmüşler? | Geçen ay | Bir yıl önce | *En az üç yıl önce
+? Onur'un haberi ne? | Taşınmış | *Evlenmiş | İş değiştirmiş
+? İletişimde kalmak için ne yapılacak? | Telefon numarası verilecek | *Instagram'da eklenecek | E-posta atılacak
+
+== social-03 | B1 | Hafta sonu planı | Arkadaşın Tolga | Sen
+A: Hey, [[are-you-free|are you free]] on Saturday? = Selam, cumartesi boş musun?
+B: I think so. What's up? = Sanırım. Ne oldu?
+A: A few of us want to [[hang-out|hang out]] at the beach and have a barbecue. = Birkaçımız sahilde takılıp mangal yapmak istiyoruz.
+B: That sounds awesome. [[im-down|I'm down]]! = Harika görünüyor. Ben varım!
+A: Great. We're meeting at the pier at noon. = Süper. Öğlen iskelede buluşuyoruz.
+B: [[should-i-bring|Should I bring anything]]? = Bir şey getireyim mi?
+A: Maybe some drinks and chips. = Belki biraz içecek ve cips.
+B: No problem. [[ill-text-you|I'll text you]] if anything changes. = Sorun değil. Bir şey değişirse sana mesaj atarım.
+? Plan ne? | Sinema | *Sahilde mangal | Konser
+? Buluşma saat ve yeri neresi? | Akşam, parkta | *Öğlen, iskelede | Sabah, istasyonda
+? Senden ne getirmen isteniyor? | Et | *İçecek ve cips | Hiçbir şey
+
+== social-04 | B1 | Daveti nazikçe reddetmek | İş arkadaşın Mia | Sen
+A: We're going for drinks after work. Want to come? = İş çıkışı bir şeyler içmeye gidiyoruz. Gelmek ister misin?
+B: I'd love to, but [[cant-make-it|I can't make it]] tonight. = Çok isterdim ama bu akşam gelemeyeceğim.
+A: Oh, that's too bad. = Ah, ne yazık.
+B: I promised to help my sister move. Can I [[rain-check|take a rain check]]? = Kız kardeşime taşınmada yardım edeceğime söz verdim. Başka bir zamana bırakabilir miyiz?
+A: Of course! How about next Friday? = Tabii ki! Gelecek cumaya ne dersin?
+B: [[sounds-good|Sounds good]]. Have fun tonight! = Olur. Bu akşam iyi eğlenceler!
+? Davet ne için? | Akşam yemeği | *İş çıkışı içki | Doğum günü
+? Neden gelemiyorsun? | Hastasın | *Kız kardeşine taşınmada yardım edeceksin | Çalışıyorsun
+? Yeni plan ne zaman? | Yarın | *Gelecek cuma | Bilinmiyor
+
+== social-05 | A2 | Hobiler | Yeni tanıştığın Jake | Sen
+A: So, [[what-do-you-do-for-fun|what do you do for fun]]? = Eee, boş zamanlarında ne yaparsın?
+B: [[im-into|I'm really into]] photography. I take my camera everywhere. = Fotoğrafa çok meraklıyım. Fotoğraf makinemi her yere götürürüm.
+A: Cool! What do you like to take pictures of? = Güzel! Neyin fotoğrafını çekmeyi seversin?
+B: Mostly street life and old buildings. What about you? = Çoğunlukla sokak hayatı ve eski binalar. Ya sen?
+A: I play basketball, and I love cooking. But I don't like running. = Basketbol oynarım, bir de yemek yapmayı severim. Ama koşmayı sevmem.
+B: [[me-neither|Me neither]]! It's so boring. = Ben de sevmem! Çok sıkıcı.
+A: Ha! Finally, someone who agrees with me. = Ha! Sonunda bana katılan biri.
+? Senin hobin ne? | Basketbol | *Fotoğrafçılık | Koşu
+? Neyin fotoğrafını çekmeyi seviyorsun? | Doğanın | *Sokak hayatı ve eski binaların | İnsanların portrelerinin
+? İkinizin de sevmediği şey ne? | Yemek yapmak | *Koşmak | Basketbol
+
+== social-06 | B1 | Ev partisine gitmek | Ev sahibi Anna | Sen
+A: Hi! You made it! Come in. = Selam! Gelebildin! Gir içeri.
+B: [[thanks-for-having-me|Thanks for having me]]. I brought some dessert. = Davet ettiğin için sağ ol. Biraz tatlı getirdim.
+A: Oh, [[you-shouldnt-have|you shouldn't have]]! Please, [[make-yourself-at-home|make yourself at home]]. = Ah, hiç zahmet etmeseydin! Lütfen kendi evin gibi rahat ol.
+B: Your apartment is so nice. = Dairen çok güzel.
+A: Thanks! The food is in the kitchen and drinks are on the balcony. [[help-yourself|Help yourself]]! = Teşekkürler! Yemekler mutfakta, içecekler balkonda. Çekinmeden al!
+B: Great. Do you need a hand with anything? = Harika. Bir şey için yardım lazım mı?
+A: No, no, just relax and have fun. = Yok yok, sadece rahatla ve eğlen.
+? Misafir ne getirmiş? | Çiçek | *Tatlı | İçecek
+? İçecekler nerede? | Mutfakta | *Balkonda | Salonda
+? Ev sahibi yardım istiyor mu? | Evet, mutfakta | *Hayır, rahatlamasını söylüyor | Evet, masayı kurmak için
+
+== social-07 | B1 | İyi bir haber | Arkadaşın Dilara | Sen
+A: Guess what? I got into the master's program in Amsterdam! = Bil bakalım ne oldu? Amsterdam'daki yüksek lisans programına kabul edildim!
+B: [[no-way|No way]]! [[for-real|For real]]? = Hadi ya! Cidden mi?
+A: For real! I got the email this morning. = Cidden! E-postası bu sabah geldi.
+B: [[congrats|Congrats]]! [[happy-for-you|I'm so happy for you]]. = Tebrikler! Senin adına çok mutluyum.
+A: Thank you! I can't believe it. = Teşekkürler! İnanamıyorum.
+B: When do you start? = Ne zaman başlıyorsun?
+A: In September. We have to celebrate before I leave! = Eylülde. Gitmeden önce kutlamamız lazım!
+B: Absolutely. Dinner's on me. = Kesinlikle. Yemek benden.
+? Dilara nereye kabul edilmiş? | Bir işe | *Amsterdam'da yüksek lisansa | Londra'da bir kursa
+? Haberi nasıl öğrenmiş? | Telefonla | *E-postayla | Mektupla
+? Program ne zaman başlıyor? | Haziranda | *Eylülde | Ocakta
+
+== social-08 | A2 | Vedalaşmak | Yeni tanıştığın Leo | Sen
+B: Oh, look at the time. Sorry, [[gotta-go|I gotta go]]. = Ah, saate bak. Kusura bakma, gitmem lazım.
+A: Already? It was really fun talking to you. = Şimdiden mi? Seninle konuşmak gerçekten keyifliydi.
+B: Same here. Are you coming to the language exchange next week? = Bence de. Gelecek haftaki dil değişim buluşmasına geliyor musun?
+A: Yeah, I go every Thursday. = Evet, her perşembe giderim.
+B: Great. Give me your number, and [[ill-text-you|I'll text you]] before. = Harika. Numaranı ver, öncesinde sana mesaj atarım.
+A: Sure, here. [[see-you-around|See you around]]! = Tabii, al. Görüşürüz!
+B: Bye, Leo! = Hoşça kal Leo!
+? Neden ayrılıyorsun? | Sıkıldın | *Saat geç oldu | Telefon geldi
+? Dil değişim buluşması ne zaman? | Her salı | *Her perşembe | Her cumartesi
+? İletişim için ne yapılıyor? | E-posta veriliyor | *Telefon numarası alınıyor | Sosyal medya ekleniyor
+
+== social-09 | B2 | Ortak tanıdık | Düğündeki misafir | Sen
+A: So you're from Ankara? My best friend from university is from Ankara. = Demek Ankaralısın? Üniversiteden en yakın arkadaşım da Ankaralı.
+B: Really? What's her name? = Gerçekten mi? Adı ne?
+A: Ayşe Tuncer. = Ayşe Tuncer.
+B: Ayşe? We were in the same class in high school! = Ayşe mi? Lisede aynı sınıftaydık!
+A: No way! [[small-world|It's a small world]]! = Hadi ya! Dünya ne kadar küçük!
+B: Totally. I was nervous because I didn't know anyone here, but this definitely [[break-the-ice|breaks the ice]]. = Kesinlikle. Burada kimseyi tanımadığım için gergindim ama bu kesinlikle buzları kırdı.
+A: Ha, I'm glad we [[hit-it-off|hit it off]]. Let's take a selfie and send it to her! = Ha, kaynaştığımıza sevindim. Bir selfie çekip ona gönderelim!
+? Ortak tanıdık kim? | Gelin | *Ayşe Tuncer | Damat
+? Sen Ayşe'yi nereden tanıyorsun? | Üniversiteden | *Liseden | İş yerinden
+? Sonunda ne yapmaya karar veriyorlar? | Ayşe'yi aramaya | *Selfie çekip göndermeye | Dans etmeye
+
+== social-10 | B1 | Gürültü için komşuyla konuşmak | Komşu | Sen
+A: Hi, sorry to bother you. I live downstairs. = Merhaba, rahatsız ettiğim için kusura bakmayın. Alt katta oturuyorum.
+B: Oh, hi! Is everything OK? = Ah, merhaba! Her şey yolunda mı?
+A: The music last night was pretty loud. I have to get up at five for work. = Dün geceki müzik epey yüksekti. İş için saat beşte kalkmam gerekiyor.
+B: I'm so sorry! It was my birthday. We'll [[keep-it-down|keep it down]] from now on. = Çok özür dilerim! Doğum günümdü. Bundan sonra sesimizi kısarız.
+A: Thanks, I appreciate it. And happy birthday! = Teşekkürler, minnettarım. Ve doğum günün kutlu olsun!
+B: Thank you! Next time I'll give you a [[heads-up|heads-up]] before a party. = Teşekkürler! Bir dahaki sefere partiden önce size haber veririm.
+A: [[no-worries|No worries]]. Have a good day! = Dert değil. İyi günler!
+? Komşu neden gelmiş? | Ödünç bir şey istemeye | *Dün geceki gürültü için | Tanışmaya
+? Dün gece ne vardı? | Toplantı | *Doğum günü partisi | Film gecesi
+? Sen gelecekte ne yapacaksın? | Taşınacaksın | *Partiden önce haber vereceksin | Parti yapmayacaksın

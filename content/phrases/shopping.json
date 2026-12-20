@@ -1,0 +1,483 @@
+[
+  {
+    "id": "can-i-help-you-find",
+    "kind": "pattern",
+    "text": "Can I help you find anything?",
+    "meaningTr": "Bir şey aramanıza yardım edebilir miyim?",
+    "noteTr": "Mağaza çalışanlarının klasik sorusu.",
+    "example": {
+      "en": "Hi there, can I help you find anything today?",
+      "tr": "Merhaba, bugün bir şey aramanıza yardım edebilir miyim?"
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "just-browsing",
+    "kind": "pattern",
+    "text": "I'm just browsing / just looking",
+    "meaningTr": "Sadece bakıyorum",
+    "noteTr": "Satış görevlisine kibarca \"yardım şimdilik gerekmiyor\" demek.",
+    "example": {
+      "en": "No thanks, we're just looking.",
+      "tr": "Hayır teşekkürler, sadece bakıyoruz."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "give-me-a-shout",
+    "kind": "idiom",
+    "text": "Give me a shout",
+    "meaningTr": "Seslen / Haber ver",
+    "noteTr": "Yardım gerekirse çağırmasını söylemek; samimi ve yaygın.",
+    "example": {
+      "en": "If you need a hand later, give me a shout.",
+      "tr": "Sonra yardıma ihtiyacın olursa bana seslen."
+    },
+    "placeIds": [
+      "shopping",
+      "work",
+      "social"
+    ]
+  },
+  {
+    "id": "do-you-have-this-in",
+    "kind": "pattern",
+    "text": "Do you have this in …?",
+    "meaningTr": "Bunun …'i var mı?",
+    "noteTr": "Beden ya da renk sormak: \"Do you have this in a medium / in black?\"",
+    "example": {
+      "en": "Do you have these shoes in a size 40?",
+      "tr": "Bu ayakkabıların 40 numarası var mı?"
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "try-on",
+    "kind": "phrasal_verb",
+    "text": "try on",
+    "meaningTr": "denemek (giysi)",
+    "noteTr": "Kıyafeti üstünüzde denemek: \"Can I try this on?\"",
+    "example": {
+      "en": "You should try on the jacket before you buy it.",
+      "tr": "Ceketi almadan önce denemelisin."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "fitting-room",
+    "kind": "pattern",
+    "text": "fitting room",
+    "meaningTr": "deneme kabini",
+    "noteTr": "İngiltere'de \"changing room\" de denir.",
+    "example": {
+      "en": "The fitting rooms are at the back of the store.",
+      "tr": "Deneme kabinleri mağazanın arkasında."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "how-does-it-look",
+    "kind": "pattern",
+    "text": "How does it look?",
+    "meaningTr": "Nasıl olmuş?",
+    "noteTr": "Arkadaşınıza ya da satıcıya fikir sormak.",
+    "example": {
+      "en": "Be honest, how does this hat look?",
+      "tr": "Dürüst ol, bu şapka nasıl olmuş?"
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "a-bit-tight",
+    "kind": "pattern",
+    "text": "It's a bit tight / loose",
+    "meaningTr": "Biraz dar / bol",
+    "noteTr": "Kıyafetin olup olmadığını söylemek. \"It fits perfectly.\" = Tam oldu.",
+    "example": {
+      "en": "These jeans are a bit loose around the waist.",
+      "tr": "Bu kot belden biraz bol."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "looks-great-on-you",
+    "kind": "pattern",
+    "text": "It looks great on you",
+    "meaningTr": "Sana çok yakışmış",
+    "noteTr": "İltifat etmenin doğal yolu. \"suits you\" da denir.",
+    "example": {
+      "en": "That color really looks great on you.",
+      "tr": "O renk sana gerçekten çok yakışmış."
+    },
+    "placeIds": [
+      "shopping",
+      "social"
+    ]
+  },
+  {
+    "id": "cash-or-card",
+    "kind": "pattern",
+    "text": "Cash or card?",
+    "meaningTr": "Nakit mi kart mı?",
+    "noteTr": "Kasada ödeme şeklini sorarlar.",
+    "example": {
+      "en": "Will that be cash or card today?",
+      "tr": "Bugün nakit mi kart mı olacak?"
+    },
+    "placeIds": [
+      "shopping",
+      "cafe"
+    ]
+  },
+  {
+    "id": "do-you-need-a-bag",
+    "kind": "pattern",
+    "text": "Do you need a bag?",
+    "meaningTr": "Poşet ister misiniz?",
+    "noteTr": "Birçok yerde poşet ücretlidir. Cevap: \"No, I'm fine, thanks.\"",
+    "example": {
+      "en": "Do you need a bag? They're ten cents.",
+      "tr": "Poşet ister misiniz? On sent."
+    },
+    "placeIds": [
+      "shopping",
+      "cafe"
+    ]
+  },
+  {
+    "id": "receipt",
+    "kind": "pattern",
+    "text": "Would you like the receipt?",
+    "meaningTr": "Fiş ister misiniz?",
+    "noteTr": "Fişi saklamak iade için önemlidir.",
+    "example": {
+      "en": "Keep the receipt in case you want to return it.",
+      "tr": "Geri vermek istersen diye fişi sakla."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "ring-up",
+    "kind": "phrasal_verb",
+    "text": "ring up",
+    "meaningTr": "kasadan geçirmek / hesabı çıkarmak",
+    "noteTr": "Kasiyerin ürünleri sisteme girmesi: \"I'll ring you up over here.\"",
+    "example": {
+      "en": "I can ring you up at this register.",
+      "tr": "Sizi bu kasadan geçirebilirim."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "return-this",
+    "kind": "pattern",
+    "text": "I'd like to return this",
+    "meaningTr": "Bunu iade etmek istiyorum",
+    "noteTr": "Mağazada iade talebinin standart cümlesi.",
+    "example": {
+      "en": "I'd like to return these shoes, they're too small.",
+      "tr": "Bu ayakkabıları iade etmek istiyorum, çok küçükler."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "get-a-refund",
+    "kind": "pattern",
+    "text": "get a refund",
+    "meaningTr": "para iadesi almak",
+    "noteTr": "Paranızı geri almak. \"exchange\" = değişim.",
+    "example": {
+      "en": "Can I get a refund or only an exchange?",
+      "tr": "Paramı geri alabilir miyim yoksa sadece değişim mi?"
+    },
+    "placeIds": [
+      "shopping",
+      "travel",
+      "airport"
+    ]
+  },
+  {
+    "id": "store-credit",
+    "kind": "pattern",
+    "text": "store credit",
+    "meaningTr": "mağaza kredisi / hediye çeki",
+    "noteTr": "Para yerine aynı mağazada harcanabilen bakiye.",
+    "example": {
+      "en": "Without a receipt, we can only offer store credit.",
+      "tr": "Fiş olmadan sadece mağaza kredisi verebiliyoruz."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "on-sale",
+    "kind": "pattern",
+    "text": "on sale",
+    "meaningTr": "indirimde",
+    "noteTr": "ABD'de \"on sale\" indirimde demek; İngiltere'de \"for sale\" satılık demek, karıştırmayın.",
+    "example": {
+      "en": "Is this jacket on sale?",
+      "tr": "Bu ceket indirimde mi?"
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "a-steal",
+    "kind": "slang",
+    "text": "a steal",
+    "meaningTr": "kelepir / bedava gibi",
+    "noteTr": "Çok ucuza alınan şey için.",
+    "example": {
+      "en": "Twenty dollars for these boots? That's a steal!",
+      "tr": "Bu botlara yirmi dolar mı? Kelepir!"
+    },
+    "placeIds": [
+      "shopping",
+      "travel"
+    ]
+  },
+  {
+    "id": "worth-every-penny",
+    "kind": "idiom",
+    "text": "worth every penny",
+    "meaningTr": "verilen paraya sonuna kadar değer",
+    "noteTr": "Pahalı ama çok iyi bir şey için.",
+    "example": {
+      "en": "The concert tickets were expensive, but worth every penny.",
+      "tr": "Konser biletleri pahalıydı ama verilen paraya sonuna kadar değdi."
+    },
+    "placeIds": [
+      "shopping",
+      "travel",
+      "cafe"
+    ]
+  },
+  {
+    "id": "buy-one-get-one",
+    "kind": "pattern",
+    "text": "buy one, get one free",
+    "meaningTr": "bir alana bir bedava",
+    "noteTr": "Market kampanyalarında; kısaltması \"BOGO\".",
+    "example": {
+      "en": "The shampoo is buy one, get one free this week.",
+      "tr": "Şampuan bu hafta bir alana bir bedava."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "where-can-i-find",
+    "kind": "pattern",
+    "text": "Where can I find …?",
+    "meaningTr": "… nerede bulabilirim?",
+    "noteTr": "Markette ya da mağazada ürün sormak.",
+    "example": {
+      "en": "Where can I find the gluten-free bread?",
+      "tr": "Glutensiz ekmeği nerede bulabilirim?"
+    },
+    "placeIds": [
+      "shopping",
+      "health"
+    ]
+  },
+  {
+    "id": "aisle",
+    "kind": "pattern",
+    "text": "in aisle …",
+    "meaningTr": "… numaralı reyonda",
+    "noteTr": "Markette raflar arasındaki koridor. Telaffuz: \"ayl\".",
+    "example": {
+      "en": "The rice is in aisle seven, next to the pasta.",
+      "tr": "Pirinç yedi numaralı reyonda, makarnanın yanında."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "out-of-stock",
+    "kind": "pattern",
+    "text": "out of stock",
+    "meaningTr": "stokta yok",
+    "noteTr": "Ürün tükendiğinde. Benzeri: \"sold out\".",
+    "example": {
+      "en": "Sorry, that size is out of stock online.",
+      "tr": "Kusura bakmayın, o beden internette tükendi."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "check-in-the-back",
+    "kind": "pattern",
+    "text": "Let me check in the back",
+    "meaningTr": "Depoya bir bakayım",
+    "noteTr": "Satıcının depoda ürün aramaya gideceğini söylemesi.",
+    "example": {
+      "en": "Let me check in the back for a bigger size.",
+      "tr": "Daha büyük beden için depoya bir bakayım."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "how-much-for",
+    "kind": "pattern",
+    "text": "How much for …?",
+    "meaningTr": "… ne kadar?",
+    "noteTr": "Pazarda fiyat sormanın kısa, gündelik yolu.",
+    "example": {
+      "en": "How much for the two lamps together?",
+      "tr": "İki lamba birlikte ne kadar?"
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "can-you-do-any-better",
+    "kind": "pattern",
+    "text": "Can you do any better?",
+    "meaningTr": "Biraz daha inebilir misiniz?",
+    "noteTr": "Pazarlıkta kibarca indirim istemek.",
+    "example": {
+      "en": "That's a bit much. Can you do any better on the price?",
+      "tr": "Biraz fazla. Fiyatta biraz daha inebilir misiniz?"
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "its-a-deal",
+    "kind": "pattern",
+    "text": "It's a deal! / Deal!",
+    "meaningTr": "Anlaştık!",
+    "noteTr": "Pazarlık ya da plan üzerinde anlaşınca.",
+    "example": {
+      "en": "Fifteen dollars and it's yours. — Deal!",
+      "tr": "On beş dolar ve senindir. — Anlaştık!"
+    },
+    "placeIds": [
+      "shopping",
+      "social",
+      "work"
+    ]
+  },
+  {
+    "id": "self-checkout",
+    "kind": "pattern",
+    "text": "self-checkout",
+    "meaningTr": "self servis kasa",
+    "noteTr": "Ürünleri kendinizin okuttuğu kasa.",
+    "example": {
+      "en": "The self-checkout line is usually faster.",
+      "tr": "Self servis kasa sırası genelde daha hızlı."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "it-wont-let-me",
+    "kind": "pattern",
+    "text": "It won't let me …",
+    "meaningTr": "… yapmama izin vermiyor",
+    "noteTr": "Makine ya da uygulama bir şeyi yapmanıza izin vermediğinde.",
+    "example": {
+      "en": "The app won't let me log in.",
+      "tr": "Uygulama giriş yapmama izin vermiyor."
+    },
+    "placeIds": [
+      "shopping",
+      "work",
+      "phone"
+    ]
+  },
+  {
+    "id": "window-shopping",
+    "kind": "pattern",
+    "text": "window shopping",
+    "meaningTr": "vitrin gezmek",
+    "noteTr": "Almadan sadece bakmak için mağaza gezmek.",
+    "example": {
+      "en": "We went window shopping downtown on Saturday.",
+      "tr": "Cumartesi merkezde vitrin gezdik."
+    },
+    "placeIds": [
+      "shopping",
+      "social"
+    ]
+  },
+  {
+    "id": "cant-afford",
+    "kind": "pattern",
+    "text": "I can't afford it",
+    "meaningTr": "Param yetmez / Karşılayamam",
+    "noteTr": "Bir şeyi almaya bütçenizin yetmediğini söylemek.",
+    "example": {
+      "en": "I'd love a new car, but I can't afford one right now.",
+      "tr": "Yeni bir araba isterdim ama şu an param yetmez."
+    },
+    "placeIds": [
+      "shopping",
+      "travel",
+      "social"
+    ]
+  },
+  {
+    "id": "treat-yourself",
+    "kind": "idiom",
+    "text": "Treat yourself!",
+    "meaningTr": "Kendini şımart!",
+    "noteTr": "Birini kendine bir şey almaya teşvik etmek.",
+    "example": {
+      "en": "You worked hard this month. Treat yourself!",
+      "tr": "Bu ay çok çalıştın. Kendini şımart!"
+    },
+    "placeIds": [
+      "shopping",
+      "social"
+    ]
+  },
+  {
+    "id": "impulse-buy",
+    "kind": "pattern",
+    "text": "an impulse buy",
+    "meaningTr": "anlık alışveriş / düşünmeden alınan şey",
+    "noteTr": "Plansız, o an karar verip aldığınız şey.",
+    "example": {
+      "en": "This sweater was a total impulse buy.",
+      "tr": "Bu kazak tamamen o anlık bir alışverişti."
+    },
+    "placeIds": [
+      "shopping"
+    ]
+  }
+]

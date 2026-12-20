@@ -1,0 +1,777 @@
+[
+  {
+    "id": "social-01",
+    "placeId": "social",
+    "titleTr": "Partide tanışma",
+    "level": "A2",
+    "speakers": {
+      "A": "Partideki kişi",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi, I'm Sam. I don't think we've met.",
+        "tr": "Selam, ben Sam. Sanırım tanışmadık."
+      },
+      {
+        "speaker": "B",
+        "en": "Hi Sam, I'm Defne. [[nice-to-meet-you|Nice to meet you]].",
+        "tr": "Selam Sam, ben Defne. Tanıştığıma memnun oldum."
+      },
+      {
+        "speaker": "A",
+        "en": "Nice to meet you too. So, [[how-do-you-know|how do you know]] Emma?",
+        "tr": "Ben de memnun oldum. Eee, Emma'yı nereden tanıyorsun?"
+      },
+      {
+        "speaker": "B",
+        "en": "We work together. How about you?",
+        "tr": "Birlikte çalışıyoruz. Ya sen?"
+      },
+      {
+        "speaker": "A",
+        "en": "We went to college together. [[what-do-you-do|What do you do]] at the company?",
+        "tr": "Üniversiteye birlikte gittik. Şirkette ne iş yapıyorsun?"
+      },
+      {
+        "speaker": "B",
+        "en": "I'm a software engineer. And you?",
+        "tr": "Yazılım mühendisiyim. Ya sen?"
+      },
+      {
+        "speaker": "A",
+        "en": "I'm a teacher. High school math.",
+        "tr": "Öğretmenim. Lise matematik."
+      },
+      {
+        "speaker": "B",
+        "en": "Wow, brave man!",
+        "tr": "Vay, cesur adamsın!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Defne, Emma'yı nereden tanıyor?",
+        "options": [
+          "Üniversiteden",
+          "İş yerinden",
+          "Komşusu"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sam, Emma'yı nereden tanıyor?",
+        "options": [
+          "Üniversiteden",
+          "İş yerinden",
+          "Çocukluktan"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "promptTr": "Sam'in mesleği ne?",
+        "options": [
+          "Mühendis",
+          "Matematik öğretmeni",
+          "Doktor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "social-02",
+    "placeId": "social",
+    "titleTr": "Uzun zaman sonra",
+    "level": "A2",
+    "speakers": {
+      "A": "Eski arkadaşın Onur",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "[[long-time-no-see|Long time no see]]! How are you?",
+        "tr": "Görüşmeyeli uzun zaman oldu! Nasılsın?"
+      },
+      {
+        "speaker": "B",
+        "en": "Onur! I'm great! It's been, what, three years?",
+        "tr": "Onur! Harikayım! Ne oldu, üç yıl mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "At least! [[what-have-you-been-up-to|What have you been up to]]?",
+        "tr": "En az! Neler yapıyorsun?"
+      },
+      {
+        "speaker": "B",
+        "en": "I moved to Izmir and started my own business. You?",
+        "tr": "İzmir'e taşındım ve kendi işimi kurdum. Ya sen?"
+      },
+      {
+        "speaker": "A",
+        "en": "I got married last year!",
+        "tr": "Ben geçen yıl evlendim!"
+      },
+      {
+        "speaker": "B",
+        "en": "Congratulations! That's amazing.",
+        "tr": "Tebrikler! Bu harika."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks! Listen, I have to run, but [[keep-in-touch|let's keep in touch]].",
+        "tr": "Sağ ol! Bak, koşmam lazım ama iletişimi koparmayalım."
+      },
+      {
+        "speaker": "B",
+        "en": "Definitely. I'll add you on Instagram.",
+        "tr": "Kesinlikle. Seni Instagram'da eklerim."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "En son ne zaman görüşmüşler?",
+        "options": [
+          "Geçen ay",
+          "Bir yıl önce",
+          "En az üç yıl önce"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "promptTr": "Onur'un haberi ne?",
+        "options": [
+          "Taşınmış",
+          "Evlenmiş",
+          "İş değiştirmiş"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "İletişimde kalmak için ne yapılacak?",
+        "options": [
+          "Telefon numarası verilecek",
+          "Instagram'da eklenecek",
+          "E-posta atılacak"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "social-03",
+    "placeId": "social",
+    "titleTr": "Hafta sonu planı",
+    "level": "B1",
+    "speakers": {
+      "A": "Arkadaşın Tolga",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, [[are-you-free|are you free]] on Saturday?",
+        "tr": "Selam, cumartesi boş musun?"
+      },
+      {
+        "speaker": "B",
+        "en": "I think so. What's up?",
+        "tr": "Sanırım. Ne oldu?"
+      },
+      {
+        "speaker": "A",
+        "en": "A few of us want to [[hang-out|hang out]] at the beach and have a barbecue.",
+        "tr": "Birkaçımız sahilde takılıp mangal yapmak istiyoruz."
+      },
+      {
+        "speaker": "B",
+        "en": "That sounds awesome. [[im-down|I'm down]]!",
+        "tr": "Harika görünüyor. Ben varım!"
+      },
+      {
+        "speaker": "A",
+        "en": "Great. We're meeting at the pier at noon.",
+        "tr": "Süper. Öğlen iskelede buluşuyoruz."
+      },
+      {
+        "speaker": "B",
+        "en": "[[should-i-bring|Should I bring anything]]?",
+        "tr": "Bir şey getireyim mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Maybe some drinks and chips.",
+        "tr": "Belki biraz içecek ve cips."
+      },
+      {
+        "speaker": "B",
+        "en": "No problem. [[ill-text-you|I'll text you]] if anything changes.",
+        "tr": "Sorun değil. Bir şey değişirse sana mesaj atarım."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Plan ne?",
+        "options": [
+          "Sinema",
+          "Sahilde mangal",
+          "Konser"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Buluşma saat ve yeri neresi?",
+        "options": [
+          "Akşam, parkta",
+          "Öğlen, iskelede",
+          "Sabah, istasyonda"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Senden ne getirmen isteniyor?",
+        "options": [
+          "Et",
+          "İçecek ve cips",
+          "Hiçbir şey"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "social-04",
+    "placeId": "social",
+    "titleTr": "Daveti nazikçe reddetmek",
+    "level": "B1",
+    "speakers": {
+      "A": "İş arkadaşın Mia",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "We're going for drinks after work. Want to come?",
+        "tr": "İş çıkışı bir şeyler içmeye gidiyoruz. Gelmek ister misin?"
+      },
+      {
+        "speaker": "B",
+        "en": "I'd love to, but [[cant-make-it|I can't make it]] tonight.",
+        "tr": "Çok isterdim ama bu akşam gelemeyeceğim."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, that's too bad.",
+        "tr": "Ah, ne yazık."
+      },
+      {
+        "speaker": "B",
+        "en": "I promised to help my sister move. Can I [[rain-check|take a rain check]]?",
+        "tr": "Kız kardeşime taşınmada yardım edeceğime söz verdim. Başka bir zamana bırakabilir miyiz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Of course! How about next Friday?",
+        "tr": "Tabii ki! Gelecek cumaya ne dersin?"
+      },
+      {
+        "speaker": "B",
+        "en": "[[sounds-good|Sounds good]]. Have fun tonight!",
+        "tr": "Olur. Bu akşam iyi eğlenceler!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Davet ne için?",
+        "options": [
+          "Akşam yemeği",
+          "İş çıkışı içki",
+          "Doğum günü"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Neden gelemiyorsun?",
+        "options": [
+          "Hastasın",
+          "Kız kardeşine taşınmada yardım edeceksin",
+          "Çalışıyorsun"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Yeni plan ne zaman?",
+        "options": [
+          "Yarın",
+          "Gelecek cuma",
+          "Bilinmiyor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "social-05",
+    "placeId": "social",
+    "titleTr": "Hobiler",
+    "level": "A2",
+    "speakers": {
+      "A": "Yeni tanıştığın Jake",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "So, [[what-do-you-do-for-fun|what do you do for fun]]?",
+        "tr": "Eee, boş zamanlarında ne yaparsın?"
+      },
+      {
+        "speaker": "B",
+        "en": "[[im-into|I'm really into]] photography. I take my camera everywhere.",
+        "tr": "Fotoğrafa çok meraklıyım. Fotoğraf makinemi her yere götürürüm."
+      },
+      {
+        "speaker": "A",
+        "en": "Cool! What do you like to take pictures of?",
+        "tr": "Güzel! Neyin fotoğrafını çekmeyi seversin?"
+      },
+      {
+        "speaker": "B",
+        "en": "Mostly street life and old buildings. What about you?",
+        "tr": "Çoğunlukla sokak hayatı ve eski binalar. Ya sen?"
+      },
+      {
+        "speaker": "A",
+        "en": "I play basketball, and I love cooking. But I don't like running.",
+        "tr": "Basketbol oynarım, bir de yemek yapmayı severim. Ama koşmayı sevmem."
+      },
+      {
+        "speaker": "B",
+        "en": "[[me-neither|Me neither]]! It's so boring.",
+        "tr": "Ben de sevmem! Çok sıkıcı."
+      },
+      {
+        "speaker": "A",
+        "en": "Ha! Finally, someone who agrees with me.",
+        "tr": "Ha! Sonunda bana katılan biri."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Senin hobin ne?",
+        "options": [
+          "Basketbol",
+          "Fotoğrafçılık",
+          "Koşu"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Neyin fotoğrafını çekmeyi seviyorsun?",
+        "options": [
+          "Doğanın",
+          "Sokak hayatı ve eski binaların",
+          "İnsanların portrelerinin"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "İkinizin de sevmediği şey ne?",
+        "options": [
+          "Yemek yapmak",
+          "Koşmak",
+          "Basketbol"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "social-06",
+    "placeId": "social",
+    "titleTr": "Ev partisine gitmek",
+    "level": "B1",
+    "speakers": {
+      "A": "Ev sahibi Anna",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi! You made it! Come in.",
+        "tr": "Selam! Gelebildin! Gir içeri."
+      },
+      {
+        "speaker": "B",
+        "en": "[[thanks-for-having-me|Thanks for having me]]. I brought some dessert.",
+        "tr": "Davet ettiğin için sağ ol. Biraz tatlı getirdim."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, [[you-shouldnt-have|you shouldn't have]]! Please, [[make-yourself-at-home|make yourself at home]].",
+        "tr": "Ah, hiç zahmet etmeseydin! Lütfen kendi evin gibi rahat ol."
+      },
+      {
+        "speaker": "B",
+        "en": "Your apartment is so nice.",
+        "tr": "Dairen çok güzel."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks! The food is in the kitchen and drinks are on the balcony. [[help-yourself|Help yourself]]!",
+        "tr": "Teşekkürler! Yemekler mutfakta, içecekler balkonda. Çekinmeden al!"
+      },
+      {
+        "speaker": "B",
+        "en": "Great. Do you need a hand with anything?",
+        "tr": "Harika. Bir şey için yardım lazım mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "No, no, just relax and have fun.",
+        "tr": "Yok yok, sadece rahatla ve eğlen."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Misafir ne getirmiş?",
+        "options": [
+          "Çiçek",
+          "Tatlı",
+          "İçecek"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "İçecekler nerede?",
+        "options": [
+          "Mutfakta",
+          "Balkonda",
+          "Salonda"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Ev sahibi yardım istiyor mu?",
+        "options": [
+          "Evet, mutfakta",
+          "Hayır, rahatlamasını söylüyor",
+          "Evet, masayı kurmak için"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "social-07",
+    "placeId": "social",
+    "titleTr": "İyi bir haber",
+    "level": "B1",
+    "speakers": {
+      "A": "Arkadaşın Dilara",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Guess what? I got into the master's program in Amsterdam!",
+        "tr": "Bil bakalım ne oldu? Amsterdam'daki yüksek lisans programına kabul edildim!"
+      },
+      {
+        "speaker": "B",
+        "en": "[[no-way|No way]]! [[for-real|For real]]?",
+        "tr": "Hadi ya! Cidden mi?"
+      },
+      {
+        "speaker": "A",
+        "en": "For real! I got the email this morning.",
+        "tr": "Cidden! E-postası bu sabah geldi."
+      },
+      {
+        "speaker": "B",
+        "en": "[[congrats|Congrats]]! [[happy-for-you|I'm so happy for you]].",
+        "tr": "Tebrikler! Senin adına çok mutluyum."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you! I can't believe it.",
+        "tr": "Teşekkürler! İnanamıyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "When do you start?",
+        "tr": "Ne zaman başlıyorsun?"
+      },
+      {
+        "speaker": "A",
+        "en": "In September. We have to celebrate before I leave!",
+        "tr": "Eylülde. Gitmeden önce kutlamamız lazım!"
+      },
+      {
+        "speaker": "B",
+        "en": "Absolutely. Dinner's on me.",
+        "tr": "Kesinlikle. Yemek benden."
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Dilara nereye kabul edilmiş?",
+        "options": [
+          "Bir işe",
+          "Amsterdam'da yüksek lisansa",
+          "Londra'da bir kursa"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Haberi nasıl öğrenmiş?",
+        "options": [
+          "Telefonla",
+          "E-postayla",
+          "Mektupla"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Program ne zaman başlıyor?",
+        "options": [
+          "Haziranda",
+          "Eylülde",
+          "Ocakta"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "social-08",
+    "placeId": "social",
+    "titleTr": "Vedalaşmak",
+    "level": "A2",
+    "speakers": {
+      "A": "Yeni tanıştığın Leo",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Oh, look at the time. Sorry, [[gotta-go|I gotta go]].",
+        "tr": "Ah, saate bak. Kusura bakma, gitmem lazım."
+      },
+      {
+        "speaker": "A",
+        "en": "Already? It was really fun talking to you.",
+        "tr": "Şimdiden mi? Seninle konuşmak gerçekten keyifliydi."
+      },
+      {
+        "speaker": "B",
+        "en": "Same here. Are you coming to the language exchange next week?",
+        "tr": "Bence de. Gelecek haftaki dil değişim buluşmasına geliyor musun?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, I go every Thursday.",
+        "tr": "Evet, her perşembe giderim."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. Give me your number, and [[ill-text-you|I'll text you]] before.",
+        "tr": "Harika. Numaranı ver, öncesinde sana mesaj atarım."
+      },
+      {
+        "speaker": "A",
+        "en": "Sure, here. [[see-you-around|See you around]]!",
+        "tr": "Tabii, al. Görüşürüz!"
+      },
+      {
+        "speaker": "B",
+        "en": "Bye, Leo!",
+        "tr": "Hoşça kal Leo!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Neden ayrılıyorsun?",
+        "options": [
+          "Sıkıldın",
+          "Saat geç oldu",
+          "Telefon geldi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Dil değişim buluşması ne zaman?",
+        "options": [
+          "Her salı",
+          "Her perşembe",
+          "Her cumartesi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "İletişim için ne yapılıyor?",
+        "options": [
+          "E-posta veriliyor",
+          "Telefon numarası alınıyor",
+          "Sosyal medya ekleniyor"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "social-09",
+    "placeId": "social",
+    "titleTr": "Ortak tanıdık",
+    "level": "B2",
+    "speakers": {
+      "A": "Düğündeki misafir",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "So you're from Ankara? My best friend from university is from Ankara.",
+        "tr": "Demek Ankaralısın? Üniversiteden en yakın arkadaşım da Ankaralı."
+      },
+      {
+        "speaker": "B",
+        "en": "Really? What's her name?",
+        "tr": "Gerçekten mi? Adı ne?"
+      },
+      {
+        "speaker": "A",
+        "en": "Ayşe Tuncer.",
+        "tr": "Ayşe Tuncer."
+      },
+      {
+        "speaker": "B",
+        "en": "Ayşe? We were in the same class in high school!",
+        "tr": "Ayşe mi? Lisede aynı sınıftaydık!"
+      },
+      {
+        "speaker": "A",
+        "en": "No way! [[small-world|It's a small world]]!",
+        "tr": "Hadi ya! Dünya ne kadar küçük!"
+      },
+      {
+        "speaker": "B",
+        "en": "Totally. I was nervous because I didn't know anyone here, but this definitely [[break-the-ice|breaks the ice]].",
+        "tr": "Kesinlikle. Burada kimseyi tanımadığım için gergindim ama bu kesinlikle buzları kırdı."
+      },
+      {
+        "speaker": "A",
+        "en": "Ha, I'm glad we [[hit-it-off|hit it off]]. Let's take a selfie and send it to her!",
+        "tr": "Ha, kaynaştığımıza sevindim. Bir selfie çekip ona gönderelim!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Ortak tanıdık kim?",
+        "options": [
+          "Gelin",
+          "Ayşe Tuncer",
+          "Damat"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen Ayşe'yi nereden tanıyorsun?",
+        "options": [
+          "Üniversiteden",
+          "Liseden",
+          "İş yerinden"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sonunda ne yapmaya karar veriyorlar?",
+        "options": [
+          "Ayşe'yi aramaya",
+          "Selfie çekip göndermeye",
+          "Dans etmeye"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "social-10",
+    "placeId": "social",
+    "titleTr": "Gürültü için komşuyla konuşmak",
+    "level": "B1",
+    "speakers": {
+      "A": "Komşu",
+      "B": "Sen"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi, sorry to bother you. I live downstairs.",
+        "tr": "Merhaba, rahatsız ettiğim için kusura bakmayın. Alt katta oturuyorum."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, hi! Is everything OK?",
+        "tr": "Ah, merhaba! Her şey yolunda mı?"
+      },
+      {
+        "speaker": "A",
+        "en": "The music last night was pretty loud. I have to get up at five for work.",
+        "tr": "Dün geceki müzik epey yüksekti. İş için saat beşte kalkmam gerekiyor."
+      },
+      {
+        "speaker": "B",
+        "en": "I'm so sorry! It was my birthday. We'll [[keep-it-down|keep it down]] from now on.",
+        "tr": "Çok özür dilerim! Doğum günümdü. Bundan sonra sesimizi kısarız."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks, I appreciate it. And happy birthday!",
+        "tr": "Teşekkürler, minnettarım. Ve doğum günün kutlu olsun!"
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you! Next time I'll give you a [[heads-up|heads-up]] before a party.",
+        "tr": "Teşekkürler! Bir dahaki sefere partiden önce size haber veririm."
+      },
+      {
+        "speaker": "A",
+        "en": "[[no-worries|No worries]]. Have a good day!",
+        "tr": "Dert değil. İyi günler!"
+      }
+    ],
+    "questions": [
+      {
+        "promptTr": "Komşu neden gelmiş?",
+        "options": [
+          "Ödünç bir şey istemeye",
+          "Dün geceki gürültü için",
+          "Tanışmaya"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Dün gece ne vardı?",
+        "options": [
+          "Toplantı",
+          "Doğum günü partisi",
+          "Film gecesi"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "promptTr": "Sen gelecekte ne yapacaksın?",
+        "options": [
+          "Taşınacaksın",
+          "Partiden önce haber vereceksin",
+          "Parti yapmayacaksın"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+]
