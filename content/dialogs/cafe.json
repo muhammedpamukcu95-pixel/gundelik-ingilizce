@@ -1,0 +1,25 @@
+[
+  {
+    "id": "cafe-01",
+    "placeId": "cafe",
+    "titleTr": "Götürmek için kahve",
+    "level": "A2",
+    "speakers": { "A": "Barista", "B": "Sen" },
+    "lines": [
+      { "speaker": "A", "en": "Hi there! [[what-can-i-get-you|What can I get you]]?", "tr": "Merhaba! Ne alırsınız?" },
+      { "speaker": "B", "en": "Hi. [[can-i-get|Can I get]] a medium latte, please?", "tr": "Merhaba. Orta boy bir latte alabilir miyim lütfen?" },
+      { "speaker": "A", "en": "Sure. [[for-here-or-to-go|For here or to go]]?", "tr": "Tabii. Burada mı, götürmek için mi?" },
+      { "speaker": "B", "en": "To go, please. And [[could-you-make-it|could you make it]] with oat milk?", "tr": "Götürmek için lütfen. Bir de yulaf sütüyle yapabilir misiniz?" },
+      { "speaker": "A", "en": "[[no-problem|No problem]]. [[anything-else|Anything else]]?", "tr": "Sorun değil. Başka bir şey?" },
+      { "speaker": "B", "en": "[[thats-it|That's it]], thanks.", "tr": "Bu kadar, teşekkürler." },
+      { "speaker": "A", "en": "That'll be five fifty. [[name-for-the-order|Can I get a name for the order]]?", "tr": "5,50 tutuyor. Sipariş için bir isim alabilir miyim?" },
+      { "speaker": "B", "en": "It's Deniz. D-E-N-I-Z.", "tr": "Deniz. D-E-N-İ-Z." },
+      { "speaker": "A", "en": "Great. It'll be ready [[in-a-sec|in a sec]].", "tr": "Harika. Birazdan hazır olur." }
+    ],
+    "questions": [
+      { "promptTr": "Deniz kahvesini nerede içecek?", "options": ["Kafede oturup", "Yanında götürecek", "Eve sipariş verdi"], "answerIndex": 1 },
+      { "promptTr": "Kahve hangi sütle yapılacak?", "options": ["Normal süt", "Yulaf sütü", "Badem sütü"], "answerIndex": 1 },
+      { "promptTr": "Kahve ne zaman hazır olacak?", "options": ["Birazdan", "Yarım saat sonra", "Yarın"], "answerIndex": 0 }
+    ]
+  }
+]

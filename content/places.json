@@ -1,0 +1,12 @@
+[
+  { "id": "cafe", "titleTr": "Kafe ve restoran", "icon": "☕", "order": 1 },
+  { "id": "directions", "titleTr": "Yol tarifi", "icon": "🧭", "order": 2 },
+  { "id": "transit", "titleTr": "Otobüs, metro, taksi", "icon": "🚇", "order": 3 },
+  { "id": "work", "titleTr": "İşyeri", "icon": "💼", "order": 4 },
+  { "id": "airport", "titleTr": "Havaalanı", "icon": "✈️", "order": 5 },
+  { "id": "travel", "titleTr": "Seyahat ve otel", "icon": "🧳", "order": 6 },
+  { "id": "shopping", "titleTr": "Alışveriş ve market", "icon": "🛒", "order": 7 },
+  { "id": "phone", "titleTr": "Telefon ve randevu", "icon": "📞", "order": 8 },
+  { "id": "health", "titleTr": "Eczane ve randevu", "icon": "💊", "order": 9 },
+  { "id": "social", "titleTr": "Sosyal ortam", "icon": "🙌", "order": 10 }
+]
