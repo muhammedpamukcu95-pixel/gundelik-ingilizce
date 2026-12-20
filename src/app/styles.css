@@ -38,3 +38,20 @@ a.card .title { flex: 1; font-weight: 600; }
 .streak { font-weight: 700; white-space: nowrap; }
 .badge { font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--phrase); color: var(--fg); }
 .back { display: inline-block; padding: 8px 0; text-decoration: none; }
+.tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px; margin: 8px 0 12px; }
+.tabs a { text-align: center; padding: 8px 2px; border-radius: 9px; text-decoration: none; color: var(--fg); font-size: 0.9rem; white-space: nowrap; }
+.tabs a.active { background: var(--accent); color: var(--accent-fg); font-weight: 600; }
+.bubble { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 10px 12px; margin: 8px 32px 8px 0; }
+.bubble.me { margin: 8px 0 8px 32px; border-color: var(--accent); }
+.speaker { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+.bubble p { margin: 4px 0; }
+.en { font-size: 1.05rem; }
+.tr { color: var(--muted); font-size: 0.95rem; }
+button.phrase { all: unset; background: var(--phrase); border-radius: 6px; padding: 0 3px; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.line-tools button { min-height: 36px; padding: 4px 10px; }
+.block { width: 100%; margin-top: 12px; }
+.sheet-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.35); display: flex; align-items: flex-end; z-index: 10; }
+.sheet { background: var(--bg); width: 100%; max-width: 640px; margin: 0 auto; border-radius: 18px 18px 0 0; padding: 16px 16px calc(env(safe-area-inset-bottom) + 20px); max-height: 85vh; overflow: auto; }
+.sheet h2 { margin: 0; }
+.meaning { font-size: 1.15rem; font-weight: 600; }
+.done-box { text-align: center; }

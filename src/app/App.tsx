@@ -7,11 +7,13 @@ import { useRoute, type Route } from './router';
 import { Home } from '../screens/Home';
 import { Place } from '../screens/Place';
 import { DeviceCheck } from '../screens/DeviceCheck';
+import { DialogScreen } from '../screens/dialog/DialogScreen';
 
 function Screen({ route }: { route: Route }) {
   switch (route.name) {
     case 'home': return <Home />;
     case 'place': return <Place placeId={route.placeId} />;
+    case 'dialog': return <DialogScreen dialogId={route.dialogId} step={route.step} />;
     case 'device-check': return <main><a class="back screen" href="#/settings">‹ Ayarlar</a><DeviceCheck recognizer={getRecognizer()} /></main>;
     default: return <Home />;
   }
