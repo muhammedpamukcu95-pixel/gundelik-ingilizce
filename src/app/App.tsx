@@ -10,7 +10,7 @@ import { DeviceCheck } from '../screens/DeviceCheck';
 import { DialogScreen } from '../screens/dialog/DialogScreen';
 import { Review } from '../screens/Review';
 import { Glossary } from '../screens/Glossary';
-import { Settings } from '../screens/Settings';
+import { Settings as SettingsScreen } from '../screens/Settings';
 import { About } from '../screens/About';
 
 function Screen({ route }: { route: Route }) {
@@ -20,7 +20,7 @@ function Screen({ route }: { route: Route }) {
     case 'dialog': return <DialogScreen dialogId={route.dialogId} step={route.step} />;
     case 'review': return <Review />;
     case 'glossary': return <Glossary />;
-    case 'settings': return <Settings />;
+    case 'settings': return <SettingsScreen />;
     case 'about': return <About />;
     case 'device-check': return <main><a class="back screen" href="#/settings">‹ Ayarlar</a><DeviceCheck recognizer={getRecognizer()} /></main>;
   }
