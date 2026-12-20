@@ -113,9 +113,11 @@ describe('Settings', () => {
     (globalThis as any).caches = { delete: del };
     const store = await testStore();
     await store.putSettings({ ...DEFAULT_SETTINGS, sttModelReady: 'base' });
-    await renderWithApp(<Settings />, { store });
+    const recognizer = { unload: vi.fn(), state: 'ready', size: 'base' } as any;
+    await renderWithApp(<Settings />, { store, recognizer });
     fireEvent.click(screen.getByRole('button', { name: 'Modeli sil' }));
     await waitFor(async () => expect((await store.getSettings()).sttModelReady).toBeNull());
+    expect(recognizer.unload).toHaveBeenCalled();
     expect(del).toHaveBeenCalledWith('transformers-cache');
     delete (globalThis as any).caches;
   });

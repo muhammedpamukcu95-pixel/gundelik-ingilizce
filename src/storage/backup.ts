@@ -7,7 +7,9 @@ export async function exportBackup(store: Store): Promise<string> {
   const [progress, cards, streak, settings] = await Promise.all([
     store.allProgress(), store.getCards(), store.getStreak(), store.getSettings(),
   ]);
-  return JSON.stringify({ app: APP, version: VERSION, exportedAt: new Date().toISOString(), progress, cards, streak, settings });
+  // Whether the speech model is downloaded belongs to this phone, not to the backup.
+  const { sttModelReady: _ignored, ...portable } = settings;
+  return JSON.stringify({ app: APP, version: VERSION, exportedAt: new Date().toISOString(), progress, cards, streak, settings: portable });
 }
 
 export type ImportResult = { ok: true } | { ok: false; reason: 'invalid' | 'wrong_app' | 'newer_version' };
@@ -35,7 +37,7 @@ export async function importBackup(store: Store, json: string): Promise<ImportRe
     progress: d.progress as StoreData['progress'],
     cards: d.cards as StoreData['cards'],
     streak: { current: 0, best: 0, lastDay: null, ...(d.streak as object) },
-    settings: { ...DEFAULT_SETTINGS, ...(d.settings as object) },
+    settings: { ...DEFAULT_SETTINGS, ...(d.settings as object), sttModelReady: (await store.getSettings()).sttModelReady },
   };
   try {
     await store.replaceAll(data);

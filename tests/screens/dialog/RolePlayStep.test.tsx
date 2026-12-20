@@ -2,6 +2,7 @@ import { fireEvent, screen, waitFor } from '@testing-library/preact';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 vi.mock('../../../src/speech/tts', () => ({
+  unlockSpeech: vi.fn(),
   isTtsAvailable: () => true,
   getVoices: () => Promise.resolve([{ name: 'Samantha', lang: 'en-US', localService: true }]),
   pickVoices: (v: any[]) => ({ A: v[0], B: v[0] }),
@@ -101,5 +102,38 @@ describe('Role-play step', () => {
     }
     await waitFor(async () => expect((await store.getProgress('cafe-01')).done.roleplay).toBe(true));
     expect(await screen.findByText('Tamamlandı ✓')).toBeInTheDocument();
+  });
+});
+
+describe('Role-play robustness', () => {
+  it('unlocks speech from the Başla tap (iOS needs a tap before speaking)', async () => {
+    await start({ modelReady: true, recognizer: readyRecognizer('') });
+    expect(tts.unlockSpeech).toHaveBeenCalled();
+  });
+
+  it('lets the user skip a line the app is stuck speaking', async () => {
+    vi.mocked(tts.speak).mockImplementation(() => new Promise(() => {}));
+    await start({ modelReady: true, recognizer: readyRecognizer('') });
+    fireEvent.click(await screen.findByRole('button', { name: 'Geç' }));
+    expect(tts.cancelSpeech).toHaveBeenCalled();
+    expect(await screen.findByRole('button', { name: /Basılı tut ve söyle/ })).toBeInTheDocument();
+    vi.mocked(tts.speak).mockImplementation(() => Promise.resolve());
+  });
+
+  it('does not offer the next line while the recording is still being checked', async () => {
+    const rec = { state: 'ready', size: 'base', load: vi.fn(() => Promise.resolve()), transcribe: vi.fn(() => new Promise(() => {})) } as unknown as SpeechRecognizer;
+    await start({ modelReady: true, recognizer: rec });
+    await say();
+    expect(await screen.findByText('Yazıya dökülüyor…')).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Sıradaki' })).toBeNull();
+  });
+
+  it('asks to download again when the saved model is missing', async () => {
+    const rec = { state: 'none', size: null, load: vi.fn(() => Promise.reject(new Error('offline'))), transcribe: vi.fn() } as unknown as SpeechRecognizer;
+    const { store } = await start({ modelReady: true, recognizer: rec });
+    await say();
+    expect(await screen.findByRole('button', { name: 'Modeli indir' })).toBeInTheDocument();
+    expect((await store.getSettings()).sttModelReady).toBeNull();
+    expect(screen.getByRole('button', { name: 'Sıradaki' })).toBeInTheDocument();
   });
 });

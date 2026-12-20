@@ -56,3 +56,22 @@ describe('isTtsAvailable', () => {
     expect(isTtsAvailable()).toBe(true);
   });
 });
+
+import { speak } from '../../src/speech/tts';
+import { vi } from 'vitest';
+
+describe('speak', () => {
+  it('still finishes when the browser never reports the end of speech', async () => {
+    vi.useFakeTimers();
+    (globalThis as any).SpeechSynthesisUtterance = class { text: string; constructor(t: string) { this.text = t; } };
+    Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: { speak: vi.fn(), cancel: vi.fn() } });
+    let done = false;
+    speak('Hello there, how are you?', { voice: null, rate: 1 }).then(() => { done = true; });
+    await vi.advanceTimersByTimeAsync(2000);
+    expect(done).toBe(false);
+    await vi.advanceTimersByTimeAsync(10000);
+    expect(done).toBe(true);
+    vi.useRealTimers();
+    delete (window as any).speechSynthesis;
+  });
+});

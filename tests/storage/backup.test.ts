@@ -56,3 +56,15 @@ describe('backup', () => {
     expect((await s.getProgress('cafe-01')).done.read).toBe(true);
   });
 });
+
+describe('speech model flag', () => {
+  it('is not carried between phones', async () => {
+    const src = await fresh();
+    await src.putSettings({ ...DEFAULT_SETTINGS, sttModelReady: 'base', rate: 1.25 });
+    const json = await exportBackup(src);
+    expect(JSON.parse(json).settings).not.toHaveProperty('sttModelReady');
+    const target = await fresh();
+    expect(await importBackup(target, JSON.stringify({ ...JSON.parse(json), settings: { ...JSON.parse(json).settings, sttModelReady: 'base' } }))).toEqual({ ok: true });
+    expect(await target.getSettings()).toMatchObject({ sttModelReady: null, rate: 1.25 });
+  });
+});

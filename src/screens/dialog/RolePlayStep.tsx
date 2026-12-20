@@ -8,7 +8,7 @@ import { compareSpoken, type SpokenResult } from '../../practice/compare';
 import { blobToPcm16k } from '../../speech/audio';
 import { MicError } from '../../speech/recorder';
 import { MODEL_MB } from '../../speech/stt';
-import { cancelSpeech, speak } from '../../speech/tts';
+import { cancelSpeech, speak, unlockSpeech } from '../../speech/tts';
 import { NextStep } from './NextStep';
 
 const VERDICT = { great: 'Harika!', good: 'İyi', retry: 'Tekrar dene' } as const;
@@ -29,6 +29,8 @@ export function RolePlayStep({ dialog }: { dialog: Dialog }) {
   const [finished, setFinished] = useState(false);
   const alive = useRef(true);
   const audio = useRef<HTMLAudioElement | null>(null);
+  // Changes whenever the line moves on or a new attempt starts, so late results are dropped.
+  const turn = useRef(0);
 
   const modelReady = settings.sttModelReady !== null;
   const line = dialog.lines[index];
@@ -39,15 +41,16 @@ export function RolePlayStep({ dialog }: { dialog: Dialog }) {
   // The app speaks the other role's lines, then moves on.
   useEffect(() => {
     if (!started || finished || !line || line.speaker === role) return;
-    let cancelled = false;
+    const myTurn = turn.current;
     speak(plainText(line.en), { voice: voices[line.speaker], rate: settings.rate }).then(() => {
-      if (!cancelled && alive.current) advance();
+      if (turn.current === myTurn && alive.current) advance();
     });
-    return () => { cancelled = true; };
   }, [started, index, finished]);
 
   const advance = () => {
+    turn.current++;
     setAttempt(null);
+    setBusy(false);
     if (index + 1 >= dialog.lines.length) {
       setFinished(true);
       completeStep(dialog.id, 'roleplay');
@@ -68,20 +71,36 @@ export function RolePlayStep({ dialog }: { dialog: Dialog }) {
   };
 
   const onRecorded = async (blob: Blob) => {
+    const myTurn = ++turn.current;
+    const current = () => alive.current && turn.current === myTurn;
     const url = URL.createObjectURL(blob);
     const ext = blob.type.includes('webm') ? 'webm' : 'm4a';
     setAttempt({ url, ext, result: null });
     if (!modelReady) return;
     setBusy(true);
     try {
-      if (recognizer.state !== 'ready' || recognizer.size !== settings.sttModelReady) await recognizer.load(settings.sttModelReady!, () => {});
+      if (recognizer.state !== 'ready' || recognizer.size !== settings.sttModelReady) {
+        try {
+          await recognizer.load(settings.sttModelReady!, () => {});
+        } catch {
+          // The saved model is gone (deleted, cleared by the phone, or never on this phone).
+          await setSettings({ ...settings, sttModelReady: null });
+          if (current()) setAttempt({ url, ext, result: null, error: 'Konuşma modeli bu telefonda bulunamadı. Değerlendirme için modeli yeniden indirin.' });
+          return;
+        }
+      }
       const { text } = await recognizer.transcribe(await blobToPcm16k(blob));
-      if (alive.current) setAttempt({ url, ext, result: compareSpoken(plainText(line.en), text) });
+      if (current()) setAttempt({ url, ext, result: compareSpoken(plainText(line.en), text) });
     } catch {
-      if (alive.current) setAttempt({ url, ext, result: null, error: 'Ses yazıya dökülemedi. Bir daha deneyin.' });
+      if (current()) setAttempt({ url, ext, result: null, error: 'Ses yazıya dökülemedi. Bir daha deneyin.' });
     } finally {
-      if (alive.current) setBusy(false);
+      if (current()) setBusy(false);
     }
+  };
+
+  const skipSpeaking = () => {
+    cancelSpeech();
+    advance();
   };
 
   const onMicError = (e: MicError) => setMicDenied(e.reason);
@@ -100,7 +119,7 @@ export function RolePlayStep({ dialog }: { dialog: Dialog }) {
           ))}
         </div>
         {modelNotice()}
-        <button class="primary block" disabled={!role} onClick={() => setStarted(true)}>Başla</button>
+        <button class="primary block" disabled={!role} onClick={() => { unlockSpeech(); setStarted(true); }}>Başla</button>
       </section>
     );
   }
@@ -134,6 +153,12 @@ export function RolePlayStep({ dialog }: { dialog: Dialog }) {
           </div>
         );
       })}
+      {started && !finished && line && line.speaker !== role && (
+        <div class="row" style="justify-content:flex-end">
+          <span class="muted">🔊 Dinleyin…</span>
+          <button onClick={skipSpeaking}>Geç</button>
+        </div>
+      )}
       {myTurn && (
         <div class="card answer-box">
           <label class="row muted"><input type="checkbox" checked={!showText} onChange={() => setShowText(!showText)} /> Metni gizle</label>
@@ -163,10 +188,10 @@ export function RolePlayStep({ dialog }: { dialog: Dialog }) {
               <button onClick={() => { audio.current?.pause(); audio.current = new Audio(attempt.url); audio.current.play().catch(() => {}); }}>Kaydımı dinle</button>
               <button onClick={() => speak(plainText(line.en), { voice: voices[line.speaker], rate: settings.rate })}>Doğrusunu dinle</button>
               <a class="button" href={attempt.url} download={`kayit-${dialog.id}-${index + 1}.${attempt.ext}`}>Kaydı telefona kaydet</a>
-              <button onClick={() => setAttempt(null)}>Yeniden söyle</button>
+              {!busy && <button onClick={() => { turn.current++; setAttempt(null); }}>Yeniden söyle</button>}
             </div>
           )}
-          {(attempt || micDenied) && <button class="primary block" onClick={advance}>Sıradaki</button>}
+          {(attempt || micDenied) && !busy && <button class="primary block" onClick={() => { unlockSpeech(); advance(); }}>Sıradaki</button>}
         </div>
       )}
     </section>

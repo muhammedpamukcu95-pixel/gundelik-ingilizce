@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { shuffle } from '../../practice/blanks';
 import { useApp } from '../../app/AppContext';
 import { useVoices } from '../../app/useVoices';
 import { parseLine, plainText } from '../../content/markup';
@@ -18,6 +19,8 @@ export function ListenStep({ dialog }: { dialog: Dialog }) {
   const [playing, setPlaying] = useState<number | null>(null);
   const run = useRef(0);
   const [answers, setAnswers] = useState<(number | null)[]>(() => dialog.questions.map(() => null));
+  // Show options in a random order so the right answer is not always in the same place.
+  const orders = useMemo(() => dialog.questions.map((q) => shuffle(q.options.map((_, i) => i), Math.random)), [dialog]);
   const allAnswered = answers.every((a) => a !== null);
   const correct = answers.filter((a, i) => a === dialog.questions[i].answerIndex).length;
 
@@ -76,7 +79,8 @@ export function ListenStep({ dialog }: { dialog: Dialog }) {
         <div class="card" key={qi}>
           <p><strong>{q.promptTr}</strong></p>
           <div class="options">
-            {q.options.map((o, oi) => {
+            {orders[qi].map((oi) => {
+              const o = q.options[oi];
               const picked = answers[qi];
               const state = picked === null ? '' : oi === q.answerIndex ? 'right' : oi === picked ? 'wrong' : '';
               return (

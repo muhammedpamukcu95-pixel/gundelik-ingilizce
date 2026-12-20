@@ -70,3 +70,14 @@ describe('Listen step', () => {
     expect(screen.getByRole('button', { name: 'Birazdan' })).toBeEnabled();
   });
 });
+
+describe('Listen quiz options', () => {
+  it('are shuffled so the right answer is not always in the same place', async () => {
+    const rnd = vi.spyOn(Math, 'random').mockReturnValue(0);
+    await renderWithApp(<DialogScreen dialogId="cafe-01" step="listen" />);
+    const firstCard = screen.getByText('Deniz kahvesini nerede içecek?').closest('.card')!;
+    const shown = [...firstCard.querySelectorAll('button.option')].map((b) => b.textContent);
+    expect(shown).toEqual(['Yanında götürecek', 'Eve sipariş verdi', 'Kafede oturup']);
+    rnd.mockRestore();
+  });
+});

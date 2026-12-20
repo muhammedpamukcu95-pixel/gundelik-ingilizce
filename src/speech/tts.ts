@@ -36,9 +36,26 @@ export function getVoices(timeoutMs = 1500): Promise<SpeechSynthesisVoice[]> {
   });
 }
 
+/**
+ * Call from a tap handler. iOS only lets a page speak after it has spoken once
+ * during a user gesture; a silent utterance unlocks later speech.
+ */
+export function unlockSpeech(): void {
+  if (!isTtsAvailable()) return;
+  try {
+    const u = new SpeechSynthesisUtterance(' ');
+    u.volume = 0;
+    window.speechSynthesis.speak(u);
+  } catch { /* nothing to unlock */ }
+}
+
+/** Speaks the text; always resolves, even if the browser never reports the end. */
 export function speak(text: string, opts: { voice: SpeechSynthesisVoice | null; rate: number }): Promise<void> {
   if (!isTtsAvailable()) return Promise.resolve();
   return new Promise((resolve) => {
+    const words = text.split(/\s+/).length;
+    const timer = setTimeout(() => resolve(), Math.max(4000, (words * 600) / (opts.rate || 1) + 3000));
+    const done = () => { clearTimeout(timer); resolve(); };
     const u = new SpeechSynthesisUtterance(text);
     if (opts.voice) {
       u.voice = opts.voice;
@@ -47,8 +64,8 @@ export function speak(text: string, opts: { voice: SpeechSynthesisVoice | null; 
       u.lang = 'en-US';
     }
     u.rate = opts.rate;
-    u.onend = () => resolve();
-    u.onerror = () => resolve();
+    u.onend = done;
+    u.onerror = done;
     window.speechSynthesis.speak(u);
   });
 }

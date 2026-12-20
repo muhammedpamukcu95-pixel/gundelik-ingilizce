@@ -120,3 +120,16 @@ describe('ortWasmPaths', () => {
     expect(ortWasmPaths(base, ua, false).wasm).toBe(base + 'ort-wasm-simd-threaded.asyncify.wasm');
   });
 });
+
+describe('SpeechRecognizer.unload', () => {
+  it('forgets the loaded model', async () => {
+    const { rec, last } = setup();
+    const p = rec.load('tiny', () => {});
+    last().reply({ type: 'ready' });
+    await p;
+    rec.unload();
+    expect(rec.state).toBe('none');
+    expect(rec.size).toBeNull();
+    await expect(rec.transcribe(new Float32Array(1))).rejects.toThrow();
+  });
+});

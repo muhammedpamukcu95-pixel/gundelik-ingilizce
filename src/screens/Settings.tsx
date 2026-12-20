@@ -12,7 +12,7 @@ const IMPORT_ERRORS = {
 };
 
 export function Settings() {
-  const { settings, setSettings, store, refresh } = useApp();
+  const { settings, setSettings, store, refresh, recognizer } = useApp();
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
   const set = (patch: Partial<S>) => setSettings({ ...settings, ...patch });
 
@@ -41,6 +41,7 @@ export function Settings() {
   };
 
   const deleteModel = async () => {
+    recognizer.unload();
     try { await (globalThis as any).caches?.delete('transformers-cache'); } catch { /* nothing cached */ }
     await set({ sttModelReady: null });
   };

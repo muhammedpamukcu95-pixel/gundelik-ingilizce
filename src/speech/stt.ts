@@ -35,6 +35,17 @@ export class SpeechRecognizer {
     });
   }
 
+  /** Forgets the loaded model (e.g. after it was deleted from the phone). */
+  unload(): void {
+    this.worker?.terminate();
+    this.worker = null;
+    this.rejectAll(new Error('unloaded'));
+    this.loadWaiter?.reject(new Error('unloaded'));
+    this.loadWaiter = null;
+    this.state = 'none';
+    this.size = null;
+  }
+
   transcribe(pcm: Float32Array): Promise<{ text: string; ms: number }> {
     if (this.state !== 'ready' || !this.worker) return Promise.reject(new Error('model not ready'));
     const id = this.nextId++;

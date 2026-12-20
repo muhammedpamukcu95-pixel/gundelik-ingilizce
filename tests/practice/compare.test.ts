@@ -5,9 +5,20 @@ describe('normalize', () => {
   it('lowercases, drops punctuation, expands contractions and unifies okay', () => {
     expect(normalize("I'm OK, thanks!")).toEqual(['i', 'am', 'okay', 'thanks']);
   });
-  it('turns small numbers into words', () => {
-    expect(normalize('Gate 2')).toEqual(['gate', 'two']);
-    expect(normalize('Platform 12')).toEqual(['platform', 'twelve']);
+  it('writes spoken numbers as digits', () => {
+    expect(normalize('Gate two')).toEqual(['gate', '2']);
+    expect(normalize('Platform 12')).toEqual(['platform', '12']);
+    expect(normalize('sixty dollars')).toEqual(['60', 'dollars']);
+    expect(normalize('twenty-five')).toEqual(['25']);
+    expect(normalize('twenty five')).toEqual(['25']);
+  });
+  it('reads currency, percent, times and a.m./p.m. like the words', () => {
+    expect(normalize("It's $60.")).toEqual(['it', 'is', '60', 'dollars']);
+    expect(normalize('30%')).toEqual(['30', 'percent']);
+    expect(normalize('at 6 p.m.')).toEqual(['at', '6', 'pm']);
+    expect(normalize('at 6 PM')).toEqual(['at', '6', 'pm']);
+    expect(normalize('4:30')).toEqual(['4', '30']);
+    expect(normalize('5.50')).toEqual(['5', '50']);
   });
   it('expands negative contractions', () => {
     expect(normalize("can't")).toEqual(['can', 'not']);
@@ -42,6 +53,10 @@ describe('compareSpoken', () => {
   });
   it('accepts digits Whisper writes for spoken numbers', () => {
     expect(compareSpoken('It leaves from gate two.', 'It leaves from gate 2.').score).toBe(1);
+    expect(compareSpoken("It's sixty dollars.", "It's $60.").score).toBe(1);
+    expect(compareSpoken('Everything is thirty percent off.', 'Everything is 30% off.').score).toBe(1);
+    expect(compareSpoken('I can do 6 p.m.', 'I can do 6 PM.').score).toBe(1);
+    expect(compareSpoken("That'll be five fifty.", "That'll be $5.50.").score).toBe(1);
   });
   it('handles empty input', () => {
     expect(compareSpoken('Hello there', '').verdict).toBe('retry');
