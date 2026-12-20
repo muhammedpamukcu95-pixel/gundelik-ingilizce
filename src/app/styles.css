@@ -55,3 +55,14 @@ button.phrase { all: unset; background: var(--phrase); border-radius: 6px; paddi
 .sheet h2 { margin: 0; }
 .meaning { font-size: 1.15rem; font-weight: 600; }
 .done-box { text-align: center; }
+.segmented { display: inline-flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 8px 0; }
+.segmented.wide { display: flex; } .segmented.wide button { flex: 1; }
+.segmented button { border: 0; border-radius: 0; min-height: 40px; padding: 6px 10px; }
+.segmented button.on { background: var(--accent); color: var(--accent-fg); }
+.bubble.playing { outline: 2px solid var(--accent); }
+.blank { letter-spacing: 1px; color: var(--accent); font-weight: 700; }
+.options { display: grid; gap: 6px; }
+.option { text-align: left; }
+.option.right { border-color: var(--ok); color: var(--ok); font-weight: 600; }
+.option.wrong { border-color: var(--bad); color: var(--bad); text-decoration: line-through; }
+.score { text-align: center; font-weight: 700; font-size: 1.1rem; }

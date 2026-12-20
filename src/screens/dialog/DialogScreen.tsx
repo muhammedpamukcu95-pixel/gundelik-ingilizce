@@ -1,7 +1,8 @@
 import { useApp, useStored } from '../../app/AppContext';
 import { toHash } from '../../app/router';
-import { STEPS, type StepName } from '../../storage/db';
+import type { StepName } from '../../storage/db';
 import { ReadStep } from './ReadStep';
+import { ListenStep } from './ListenStep';
 
 const TABS: [StepName, string][] = [['read', 'Oku'], ['listen', 'Dinle'], ['complete', 'Tamamla'], ['roleplay', 'Rol yap']];
 
@@ -27,7 +28,7 @@ export function DialogScreen({ dialogId, step }: { dialogId: string; step: StepN
         ))}
       </nav>
       {step === 'read' && <ReadStep dialog={dialog} key={dialogId} />}
-      {step !== 'read' && !STEPS.includes(step) && null}
+      {step === 'listen' && <ListenStep dialog={dialog} key={dialogId} />}
     </main>
   );
 }
