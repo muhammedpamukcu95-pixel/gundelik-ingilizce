@@ -1,0 +1,49 @@
+import { useEffect, useState } from 'preact/hooks';
+import { STEPS, type StepName } from '../storage/db';
+
+export type Route =
+  | { name: 'home' }
+  | { name: 'place'; placeId: string }
+  | { name: 'dialog'; dialogId: string; step: StepName }
+  | { name: 'review' }
+  | { name: 'glossary' }
+  | { name: 'settings' }
+  | { name: 'about' }
+  | { name: 'device-check' };
+
+const SIMPLE = ['review', 'glossary', 'settings', 'about', 'device-check'] as const;
+
+export function parseHash(h: string): Route {
+  const parts = h.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
+  const [head, a, b] = parts;
+  if (head === 'place' && a) return { name: 'place', placeId: a };
+  if (head === 'dialog' && a) return { name: 'dialog', dialogId: a, step: STEPS.includes(b as StepName) ? (b as StepName) : 'read' };
+  if ((SIMPLE as readonly string[]).includes(head)) return { name: head as (typeof SIMPLE)[number] };
+  return { name: 'home' };
+}
+
+export function toHash(r: Route): string {
+  switch (r.name) {
+    case 'home': return '#/';
+    case 'place': return `#/place/${encodeURIComponent(r.placeId)}`;
+    case 'dialog': return `#/dialog/${encodeURIComponent(r.dialogId)}/${r.step}`;
+    default: return `#/${r.name}`;
+  }
+}
+
+export function navigate(r: Route): void {
+  location.hash = toHash(r);
+}
+
+export function useRoute(): Route {
+  const [route, setRoute] = useState(() => parseHash(location.hash));
+  useEffect(() => {
+    const on = () => {
+      setRoute(parseHash(location.hash));
+      window.scrollTo?.(0, 0);
+    };
+    addEventListener('hashchange', on);
+    return () => removeEventListener('hashchange', on);
+  }, []);
+  return route;
+}
