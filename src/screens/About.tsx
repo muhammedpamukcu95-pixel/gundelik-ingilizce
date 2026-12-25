@@ -1,4 +1,5 @@
 import { useApp } from '../app/AppContext';
+import { VERSION } from '../app/version';
 
 export function About() {
   const { content } = useApp();
@@ -8,7 +9,7 @@ export function About() {
       <a class="back" href="#/settings">‹ Ayarlar</a>
       <h1>Hakkında</h1>
       <section class="card">
-        <p><strong>MPenG</strong> — sürüm 0.3.1</p>
+        <p><strong>MPenG</strong> — sürüm {VERSION}</p>
         <p>Bu uygulama hiçbir veri toplamaz. Reklam, hesap, analitik ya da izleme yoktur. İlerlemeniz, eklediğiniz PDF'ler ve ses kayıtlarınız yalnızca bu telefonda kalır; sesiniz hiçbir sunucuya gönderilmez.</p>
         <p class="muted">İnternet yalnızca uygulamanın kendisini ve isterseniz konuşma modelini indirmek için kullanılır.</p>
       </section>

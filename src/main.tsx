@@ -1,7 +1,7 @@
 import { render } from 'preact';
-import { registerSW } from 'virtual:pwa-register';
 import { App } from './app/App';
+import { startUpdates } from './app/update';
 import './app/styles.css';
 
-registerSW({ immediate: true });
+startUpdates();
 render(<App />, document.getElementById('app')!);
