@@ -1,0 +1,81 @@
+# kelime | tür | anlam | eş anlamlılar | örnek | çevirisi. Özgün: MPenG, CC BY 4.0.
+although | bağlaç | -e rağmen, -se de | though, even though | Although the shop was small, it sold almost everything. | Dükkân küçük olsa da neredeyse her şeyi satıyordu.
+even though | bağlaç | -e rağmen (güçlü vurgu) | although, though | Even though it was midnight, the streets were full. | Gece yarısı olmasına rağmen sokaklar doluydu.
+despite | bağlaç | -e rağmen (isim ya da -ing alır) | in spite of | Despite the rain, thousands of people joined the march. | Yağmura rağmen binlerce kişi yürüyüşe katıldı.
+in spite of | bağlaç | -e rağmen (isim ya da -ing alır) | despite | In spite of his injury, the runner finished the race. | Sakatlığına rağmen koşucu yarışı bitirdi.
+whereas | bağlaç | oysa, -iken (karşılaştırma) | while | Cats hunt alone, whereas wolves hunt in groups. | Kediler yalnız avlanır, oysa kurtlar sürüyle avlanır.
+while | bağlaç | -iken; oysa | whereas, when | While some birds fly south, others stay all winter. | Bazı kuşlar güneye uçarken bazıları bütün kış kalır.
+however | bağlaç | ancak, bununla birlikte | nevertheless, yet | The plan was cheap; however, nobody trusted it. | Plan ucuzdu; ancak kimse ona güvenmedi.
+nevertheless | bağlaç | yine de, buna rağmen | nonetheless, however | The road was dangerous; nevertheless, they kept driving. | Yol tehlikeliydi; yine de sürmeye devam ettiler.
+nonetheless | bağlaç | yine de, buna karşın | nevertheless, still | The film is long; nonetheless, it never feels slow. | Film uzun; yine de hiç ağır gelmiyor.
+on the other hand | bağlaç | öte yandan | conversely | City life is exciting; on the other hand, it is expensive. | Şehir hayatı heyecanlı; öte yandan pahalı.
+on the contrary | bağlaç | tam tersine | quite the opposite | The medicine did not help; on the contrary, it made him worse. | İlaç işe yaramadı; tam tersine onu kötüleştirdi.
+in contrast | bağlaç | buna karşılık | by comparison | The north is wet; in contrast, the south hardly sees rain. | Kuzey yağışlı; buna karşılık güney neredeyse hiç yağmur görmüyor.
+because | bağlaç | çünkü, -dığı için | as, since | The match was cancelled because the field was frozen. | Saha donduğu için maç iptal edildi.
+since | bağlaç | -dığı için; -den beri | because, as | Since the lift was broken, we took the stairs. | Asansör bozuk olduğu için merdivenden çıktık.
+because of | bağlaç | -den dolayı (isim alır) | due to, owing to | The airport closed because of thick fog. | Havaalanı yoğun sis yüzünden kapandı.
+due to | bağlaç | -den dolayı (isim alır) | because of, owing to | Many trains were late due to a power cut. | Birçok tren elektrik kesintisi yüzünden gecikti.
+owing to | bağlaç | -den dolayı, sebebiyle | due to, because of | Owing to a lack of funds, the museum closed two rooms. | Ödenek yetersizliği nedeniyle müze iki salonunu kapattı.
+thanks to | bağlaç | sayesinde | as a result of | Thanks to a neighbour, the fire was noticed early. | Bir komşu sayesinde yangın erken fark edildi.
+therefore | bağlaç | bu nedenle | thus, hence | The data were incomplete; therefore, the study was repeated. | Veriler eksikti; bu nedenle çalışma tekrarlandı.
+thus | bağlaç | böylece, bu nedenle | therefore, hence | The dam holds back the river, thus preventing floods. | Baraj nehri tutar, böylece selleri önler.
+hence | bağlaç | bu yüzden (resmî) | therefore, thus | The metal is rare, hence its high price. | Metal nadir bulunur, yüksek fiyatı da bundandır.
+consequently | bağlaç | sonuç olarak | as a result, therefore | The factory moved abroad; consequently, many jobs were lost. | Fabrika yurt dışına taşındı; sonuç olarak birçok iş kaybedildi.
+as a result | bağlaç | sonuç olarak | consequently | Nobody watered the plants, and as a result they died. | Bitkileri kimse sulamadı ve sonuç olarak kurudular.
+so that | bağlaç | -sin diye, -mesi için | in order that | She spoke slowly so that everyone could follow. | Herkes anlayabilsin diye yavaş konuştu.
+in order to | bağlaç | -mek için | so as to | He learned Spanish in order to read Cervantes. | Cervantes'i okumak için İspanyolca öğrendi.
+lest | bağlaç | -mesin diye (resmî) | for fear that | They whispered lest the baby should wake up. | Bebek uyanmasın diye fısıldadılar.
+unless | bağlaç | -medikçe, -mezse | if not | The plant will die unless it gets more light. | Daha çok ışık almazsa bitki ölür.
+provided that | bağlaç | -mesi şartıyla | as long as, on condition that | You may use the photos provided that you name the artist. | Sanatçının adını vermek şartıyla fotoğrafları kullanabilirsiniz.
+as long as | bağlaç | -dığı sürece | provided that | You can stay here as long as you keep quiet. | Sessiz olduğun sürece burada kalabilirsin.
+in case | bağlaç | -e karşı, olur da | for fear that | Take a torch in case the lights go out. | Işıklar sönerse diye yanına bir el feneri al.
+otherwise | bağlaç | aksi takdirde | or else, if not | Book early; otherwise, you will pay double. | Erken ayırt; aksi takdirde iki katını ödersin.
+even if | bağlaç | -se bile | regardless of whether | Even if we leave now, we will miss the start. | Şimdi çıksak bile başlangıcı kaçıracağız.
+whether | bağlaç | -ip -mediği; ister … ister | if | Nobody knows whether the painting is real. | Tablonun gerçek olup olmadığını kimse bilmiyor.
+as if | bağlaç | sanki, -mış gibi | as though | He walked past as if he had not seen us. | Bizi görmemiş gibi yanımızdan geçti.
+as soon as | bağlaç | -er -mez | once, the moment | Call me as soon as you land. | İner inmez beni ara.
+once | bağlaç | bir kez … -ince | as soon as, after | Once you understand the rule, the rest is easy. | Kuralı bir kez anlayınca gerisi kolay.
+until | bağlaç | -e kadar | till | The children waited until the snow stopped. | Çocuklar kar durana kadar bekledi.
+by the time | bağlaç | -dığında (o zamana dek) | when | By the time the police came, the thief had escaped. | Polis geldiğinde hırsız kaçmıştı.
+whenever | bağlaç | her ne zaman | every time | Whenever it rains, this road floods. | Ne zaman yağmur yağsa bu yolu su basar.
+moreover | bağlaç | dahası, üstelik | furthermore, in addition | The flat is bright; moreover, it is close to the station. | Daire aydınlık; üstelik istasyona yakın.
+furthermore | bağlaç | ayrıca, dahası | moreover, besides | The device is light; furthermore, its battery lasts for days. | Cihaz hafif; ayrıca pili günlerce gidiyor.
+in addition to | bağlaç | -e ek olarak | besides, as well as | In addition to teaching, she writes children's books. | Öğretmenliğe ek olarak çocuk kitapları yazıyor.
+as well as | bağlaç | -in yanı sıra | in addition to | The course covers history as well as art. | Ders sanatın yanı sıra tarihi de kapsıyor.
+besides | bağlaç | -den başka; ayrıca | in addition to, moreover | Besides English, he speaks two other languages. | İngilizceden başka iki dil daha konuşuyor.
+rather than | bağlaç | -mektense, -den çok | instead of | Repair the chair rather than buying a new one. | Yenisini almaktansa sandalyeyi onar.
+instead of | bağlaç | -in yerine | in place of | Use honey instead of sugar. | Şeker yerine bal kullan.
+in other words | bağlaç | başka bir deyişle | that is, namely | The river is seasonal; in other words, it dries up in summer. | Nehir mevsimliktir; başka bir deyişle yazın kurur.
+for instance | bağlaç | örneğin | for example | Some insects are useful; for instance, ladybirds eat pests. | Bazı böcekler yararlıdır; örneğin uğur böcekleri zararlıları yer.
+similarly | bağlaç | benzer biçimde | likewise | Adults need rest; similarly, children need regular sleep. | Yetişkinlerin dinlenmesi gerekir; benzer biçimde çocukların da düzenli uykuya ihtiyacı var.
+inasmuch as | bağlaç | -dığı için, -dığı ölçüde (resmî) | since, because | The test was fair inasmuch as everyone had the same time. | Herkese aynı süre verildiği için sınav adildi.
+no sooner | bağlaç | -er -mez (no sooner … than) | hardly, scarcely | No sooner had we sat down than the bell rang. | Oturur oturmaz zil çaldı.
+not only | bağlaç | yalnızca … değil (not only … but also) | - | The bridge is not only strong but also beautiful. | Köprü yalnızca sağlam değil, aynı zamanda güzel.
+according to | edat | -e göre | in the view of | According to the map, the lake is five kilometres away. | Haritaya göre göl beş kilometre uzakta.
+regardless of | edat | -e bakmaksızın | irrespective of | Everyone pays the same price regardless of age. | Yaşa bakılmaksızın herkes aynı ücreti öder.
+in terms of | edat | bakımından, açısından | with regard to | In terms of size, it is the smallest planet. | Büyüklük bakımından en küçük gezegendir.
+with regard to | edat | ile ilgili olarak | regarding, concerning | The letter says nothing with regard to payment. | Mektup ödemeyle ilgili hiçbir şey söylemiyor.
+on behalf of | edat | adına | in the name of | She accepted the prize on behalf of the whole team. | Ödülü bütün ekip adına kabul etti.
+in favour of | edat | lehine, -den yana | in support of | Most members voted in favour of the change. | Üyelerin çoğu değişiklik lehine oy verdi.
+in accordance with | edat | -e uygun olarak | in line with | The waste was removed in accordance with the law. | Atıklar yasaya uygun olarak kaldırıldı.
+by means of | edat | aracılığıyla, yoluyla | through, via | Bats find food by means of sound. | Yarasalar yiyeceği ses yoluyla bulur.
+in the absence of | edat | yokluğunda | without | In the absence of light, most plants stop growing. | Işık yokluğunda bitkilerin çoğu büyümeyi durdurur.
+at the expense of | edat | pahasına | at the cost of | The city grew at the expense of its forests. | Şehir ormanları pahasına büyüdü.
+on account of | edat | nedeniyle | because of | The show was delayed on account of a technical fault. | Gösteri teknik bir arıza nedeniyle gecikti.
+except for | edat | dışında, hariç | apart from | The house was empty except for an old piano. | Ev eski bir piyano dışında boştu.
+apart from | edat | -in dışında, -den başka | except for, besides | Apart from the noise, the hotel was excellent. | Gürültü dışında otel mükemmeldi.
+unlike | edat | -in aksine | in contrast to | Unlike most snakes, this one gives birth to live young. | Çoğu yılanın aksine bu yılan canlı yavru doğurur.
+throughout | edat | boyunca, her yerinde | all through | The shop is open throughout the year. | Dükkân yıl boyunca açık.
+within | edat | içinde (süre, sınır) | inside | The parcel will arrive within three days. | Paket üç gün içinde gelecek.
+beyond | edat | ötesinde | past, further than | The damage was beyond repair. | Hasar onarılamayacak ölçüdeydi.
+beneath | edat | altında | under, below | Archaeologists found a tunnel beneath the church. | Arkeologlar kilisenin altında bir tünel buldu.
+among | edat | arasında (ikiden çok) | amid | The song is popular among teenagers. | Şarkı gençler arasında popüler.
+towards | edat | -e doğru; -e karşı | in the direction of | Attitudes towards divorce have changed. | Boşanmaya karşı tutumlar değişti.
+prior to | edat | -den önce (resmî) | before | Passengers must arrive an hour prior to departure. | Yolcular kalkıştan bir saat önce gelmelidir.
+contrary to | edat | -in aksine | in opposition to | Contrary to popular belief, bulls cannot see red. | Yaygın inanışın aksine boğalar kırmızıyı göremez.
+in response to | edat | -e karşılık olarak | in reaction to | The rules were changed in response to complaints. | Kurallar şikâyetler üzerine değiştirildi.
+as opposed to | edat | -den farklı olarak | rather than | This is a fact, as opposed to an opinion. | Bu, görüşten farklı olarak bir olgudur.
+in the course of | edat | sırasında, süresince | during | Three witnesses changed their stories in the course of the trial. | Dava sırasında üç tanık ifadesini değiştirdi.
+in charge of | edat | -den sorumlu | responsible for | A young engineer was put in charge of the project. | Projenin başına genç bir mühendis getirildi.
+in line with | edat | -e uygun, paralel | in accordance with | Pay rises are in line with inflation this year. | Bu yıl zamlar enflasyonla uyumlu.
+in the wake of | edat | ardından, sonucunda | following, after | New safety rules came in the wake of the accident. | Kazanın ardından yeni güvenlik kuralları geldi.

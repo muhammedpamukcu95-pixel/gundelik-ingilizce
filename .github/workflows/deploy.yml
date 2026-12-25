@@ -26,6 +26,15 @@ jobs:
       - run: npm ci
       - run: npx vitest run
       - run: npm run build
+      - name: Yeni MPenG (/mpeng/)
+        working-directory: mpeng
+        run: |
+          npm ci
+          npm audit --audit-level=high
+          npm test
+          npm run build
+          cp -r dist ../dist/mpeng
+          node scripts/kopru.mjs ../dist/mpeng
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

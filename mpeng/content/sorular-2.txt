@@ -1,0 +1,262 @@
+# Deneme 1, soru 43-80. Özgün metin: MPenG, CC BY 4.0.
+
+@ paragraf
+P Cities are usually warmer than the countryside around them, a phenomenon known as the urban heat island effect. Dark surfaces such as asphalt absorb sunlight during the day and release the heat slowly at night, so that residents get little relief even after sunset. Planting trees is often presented as the simplest remedy. Trees cool the air not only by providing shade but also by releasing water vapour through their leaves. Yet the benefits are unevenly shared. In many cities, wealthier districts have far more trees than poorer ones, where people are also less likely to own air conditioning. Moreover, a young tree may need decades to develop a crown large enough to make a real difference. For this reason, some planners argue that protecting mature trees is at least as important as planting new ones, although the latter attracts far more publicity.
+Q It is stated in the passage that dark surfaces ----.
++ keep cities warm after the sun has gone down | “release the heat slowly at night … even after sunset”.
+- reflect most of the sunlight that reaches them | Metin “absorb” diyor: yansıtmaz, emer.
+- cool down faster than surfaces covered with plants | Isıyı yavaş bıraktıkları söyleniyor.
+- are found mainly in wealthy districts | Böyle bir bilgi yok; varlıklı semtlerde ağaç çok.
+- are being replaced with trees in most cities | Metinde geçmiyor.
+Q According to the passage, trees lower the temperature ----.
++ in more than one way | “not only by providing shade but also by releasing water vapour”: iki yol.
+- only when their leaves are dry | Metinde geçmiyor.
+- mostly during the night | Gece söz konusu olan asfalttır.
+- more effectively when they are young | Tam tersi: genç ağacın etkili olması on yıllar alır.
+- by absorbing water vapour from the air | “releasing”: emmez, bırakır.
+Q One can infer from the passage that people in poorer districts ----.
++ are likely to suffer more from hot weather | Hem ağaçları hem klimaları az; sıcaktan daha çok etkilenirler.
+- are opposed to the planting of new trees | Görüşlerinden söz edilmiyor.
+- prefer shade to air conditioning | Tercih değil, sahip olmama söz konusu.
+- have benefited most from recent planting projects | Yararın eşit dağılmadığı söyleniyor.
+- live farther from the city centre than wealthy people | Uzaklık bilgisi yok.
+Q The author points out that planting new trees ----.
++ receives more public attention than protecting old ones | “the latter attracts far more publicity”: the latter = yeni ağaç dikmek.
+- brings immediate results as long as enough trees are planted | Etkisi on yıllar alıyor.
+- is less expensive than caring for mature trees | Maliyetten söz edilmiyor.
+- should be stopped until old trees are protected | İkisi de önemli deniyor; durdurma önerilmiyor.
+- is the only remedy that planners agree on | Bazı plancılar başka şeyi vurguluyor.
+
+P Many structures built by the Romans, including harbour walls, are still standing after two thousand years, whereas modern concrete may need repair within decades. The difference lies partly in the ingredients. Roman builders mixed lime with volcanic ash, and the resulting material contains small white lumps. For a long time these lumps were dismissed as evidence of careless mixing. More recent studies, however, suggest that they may be one secret of the material's durability. When a tiny crack forms and water enters it, the lumps dissolve and then harden again, filling the gap before it can spread. Engineers hope to imitate this process today. Their aim is not merely to save money on repairs: producing cement releases large quantities of carbon dioxide, so structures that last longer would also reduce the damage done to the climate.
+Q It is clear from the passage that many Roman structures ----.
++ have lasted far longer than modern concrete often does | İki bin yıl ile on yıllar karşılaştırılıyor.
+- were repaired regularly by local builders | Onarımdan yalnızca modern yapılar için söz ediliyor.
+- were built without the use of lime | “mixed lime with volcanic ash”: kireç kullanıldı.
+- have never developed any cracks | Çatlak oluşuyor ama doluyor.
+- were designed to be taken down and rebuilt every few decades | Metinde geçmiyor.
+Q The white lumps in Roman concrete were once thought to ----.
++ result from poor workmanship | “dismissed as evidence of careless mixing”: özensiz karıştırma.
+- make the material stronger under water | Bu, eski değil yeni görüş.
+- come from sea water entering the walls | Metinde geçmiyor.
+- be pieces of volcanic rock | Kül kullanıldı; topakların kaya sanıldığı söylenmiyor.
+- have been added by modern repairers | Metinde geçmiyor.
+Q According to the passage, the lumps help the material because they ----.
++ can close small cracks before they spread | “filling the gap before it can spread”.
+- prevent water from ever reaching the wall | Su çatlağa giriyor; süreç böyle başlıyor.
+- make the concrete lighter and easier to mix | Metinde geçmiyor.
+- become softer as the concrete gets older | Çözünüp yeniden sertleşiyorlar.
+- reduce the amount of ash that is needed | Metinde geçmiyor.
+Q The passage is mainly about ----.
++ why an ancient material is durable and what it can teach us today | Hem dayanıklılığın nedenini hem bugünkü kullanımını kapsıyor.
+- how harbours were designed in the Roman world | Liman yalnızca örnek; tasarım anlatılmıyor.
+- the economic cost of repairing modern buildings | Tek bir ayrıntı.
+- why volcanic ash is no longer used by builders | Böyle bir açıklama yok.
+- the ways in which the production of cement harms the climate and the sea | Son cümledeki ayrıntı; denize zarardan da söz edilmiyor.
+
+P It is commonly believed that sign language is a single, universal system of gestures. In reality, there are many sign languages, and users of one may not understand users of another, even where the surrounding spoken language is the same: British and American signers, for instance, use quite different systems. Nor are sign languages simply spoken languages translated into hand movements. They have grammars of their own, in which facial expression and the use of space carry meaning. One remarkable case comes from Nicaragua, where schools for deaf children were opened in the late 1970s. The pupils, who had previously had little contact with other deaf people, began to combine the gestures they used at home. Within a few years, younger children had turned this mixture into a far more complex language. For linguists, it was a rare opportunity to watch a language being born.
+Q The example of British and American signers is given to show that ----.
++ a shared spoken language does not mean a shared sign language | “even where the surrounding spoken language is the same”.
+- sign languages are easier to learn than spoken ones | Öğrenme kolaylığından söz edilmiyor.
+- American signers use fewer gestures than British ones | Sayı karşılaştırması yok.
+- spoken languages develop from sign languages | Metinde geçmiyor.
+- the two countries have cooperated to create one system | Tam tersi: sistemleri farklı.
+Q It is stated in the passage that facial expression in sign languages ----.
++ is one of the elements that convey meaning | “facial expression and the use of space carry meaning”.
+- is used only to show emotions | Dil bilgisinin parçası olduğu söyleniyor.
+- makes grammar unnecessary | Kendi dil bilgileri var.
+- is the same all over the world, unlike grammar | Evrensellik düşüncesi reddediliyor.
+- was introduced by teachers | Metinde geçmiyor.
+Q What made the Nicaraguan case possible was that ----.
++ deaf children who had been isolated were brought together | Daha önce birbirleriyle teması olmayan çocuklar okulda buluştu.
+- teachers designed a new language for the schools | Dili çocuklar oluşturdu.
+- linguists encouraged the children to use gestures | Dilbilimciler yalnızca izledi.
+- parents had taught their children a common sign language | Evde kullanılan işaretler ortak değildi.
+- the pupils already knew a foreign sign language | Metinde geçmiyor.
+Q It can be inferred from the passage that the birth of a new language ----.
++ is something linguists seldom have the chance to observe | “a rare opportunity” = seldom.
+- always takes several centuries | Birkaç yılda olduğu anlatılıyor.
+- depends on the work of experts who plan it carefully | Çocuklar uzman olmadan yaptı.
+- usually begins among adults | Örnekte çocuklar var.
+- is no longer possible today | Böyle bir sonuç çıkmaz.
+
+P No flat map can represent the round surface of the Earth without some distortion; map-makers can only decide what to sacrifice. When Gerardus Mercator published his world map in 1569, he had sailors in mind. On his map, a straight line corresponds to a constant compass direction, which made it extremely useful for navigation. The price was size: areas far from the equator appear much larger than they really are. Greenland, for example, looks roughly as big as Africa, although Africa is about fourteen times larger. The problem was not that Mercator made a mistake, but that his map was later hung on classroom walls, a purpose it was never designed for. Critics claim that generations of pupils have thus gained a false impression of the relative importance of different regions. Alternatives that show areas correctly do exist, but they distort shapes instead.
+Q According to the passage, Mercator's map was valuable to sailors because it ----.
++ allowed them to follow a fixed direction easily | Düz çizgi, sabit pusula yönü demek.
+- showed the true size of countries far from the equator | Büyüklükler bozuk gösteriliyor.
+- was the first map to include Greenland | Metinde geçmiyor.
+- represented the Earth as a round object | Düz bir harita.
+- was small enough to be carried on a ship | Boyutundan söz edilmiyor.
+Q The author mentions Greenland and Africa in order to ----.
++ illustrate how the map exaggerates areas far from the equator | “for example” bir önceki cümleyi örnekliyor.
+- prove that Mercator had never visited the places he was drawing | Metinde geçmiyor.
+- explain why sailors avoided northern waters | Metinde geçmiyor.
+- show that older maps were more accurate | Eski haritalarla karşılaştırma yok.
+- compare the importance of two regions in trade | Ticaretten söz edilmiyor.
+Q The author's attitude towards Mercator can best be described as ----.
++ fair, since his map is judged by the purpose it was made for | “not that Mercator made a mistake”: suç yanlış kullanımda.
+- hostile, since he is accused of misleading pupils on purpose | Suçlama yok; harita okul için yapılmadı.
+- indifferent, since his work is said to have had no effect | Etkisi ayrıntılı anlatılıyor.
+- admiring, since his map is considered free of any fault | Bozulma açıkça söyleniyor.
+- suspicious, since he is thought to have copied others | Metinde geçmiyor.
+Q It can be understood from the passage that maps showing areas correctly ----.
++ are not free of distortion either | “they distort shapes instead”.
+- have replaced Mercator's map in all schools | Metinde geçmiyor.
+- were used by sailors before 1569 | Metinde geçmiyor.
+- are impossible to produce | “do exist”: varlar.
+- show the shapes of continents perfectly | Tam tersi: şekilleri bozuyorlar.
+
+P Intelligence is often linked to long lives and complex social groups, as in the case of elephants, apes and dolphins. The octopus does not fit this pattern. Most species live for only a year or two and spend that time largely alone, yet octopuses can open jars, find their way through mazes and, according to aquarium staff, recognise individual people. Their nervous system is equally unusual: about two thirds of their nerve cells are located in the arms rather than in the head, which allows each arm to explore and react to some extent on its own. One explanation for their abilities is that, having lost the protective shell of their ancestors, they became easy prey and had to rely on flexible behaviour to survive. If this is correct, intelligence may have more than one origin, and searching for it only in animals that resemble us would be a mistake.
+Q The octopus is described as an exception because it ----.
++ shows intelligence despite a short and solitary life | Zekâ uzun ömür ve toplulukla ilişkilendirilir; ahtapotta ikisi de yok.
+- lives longer than most other sea animals | Bir iki yıl yaşıyor.
+- learns by watching members of its group | Çoğunlukla yalnız yaşıyor.
+- has a larger head than other animals of its size | Baş büyüklüğünden söz edilmiyor.
+- can survive only in aquariums | Metinde geçmiyor.
+Q It is stated in the passage that the arms of an octopus ----.
++ can act partly independently | “react to some extent on its own”.
+- contain fewer nerve cells than its head | Hücrelerin üçte ikisi kollarda.
+- are covered by a protective shell | Kabuk, atalarında vardı.
+- are used only for catching food | “only” yok; kollar çevreyi de keşfediyor.
+- grow back when they are lost | Gerçekte doğru, ama metinde söylenmiyor. Yalnızca metne bak.
+Q According to one explanation, octopuses became intelligent because ----.
++ they needed new ways to stay alive without a shell | Kabuğu yitirince esnek davranışla hayatta kaldılar.
+- they had to compete with dolphins for food | Yunus yalnızca zekâ örneği.
+- they began to live in larger groups | Yalnız yaşıyorlar.
+- their ancestors were already highly intelligent | Metinde geçmiyor.
+- contact with people taught them to solve problems | Metinde geçmiyor.
+Q The author suggests that researchers ----.
++ should not look for intelligence only in animals similar to humans | Son cümle: yalnızca bize benzeyenlerde aramak hata olur.
+- have paid too much attention to octopuses and too little to apes | Böyle bir eleştiri yok.
+- should stop keeping octopuses in aquariums | Metinde geçmiyor.
+- have proved that intelligence has a single origin | “may have more than one origin”.
+- cannot compare the behaviour of different species | Yazar da karşılaştırma yapıyor.
+
+@ diyalog
+Q Emma: I've decided to sell my car and use only public transport. // Jack: ---- // Emma: Not really. The bus stops right outside my house, and it runs every ten minutes. // Jack: Lucky you! I have to walk twenty minutes to the nearest stop.
++ Won't that make it harder for you to get to work? | “Not really” bir evet/hayır sorusuna yanıt; ardından kolaylık anlatılıyor.
+- How much money do you expect to get for the car? | Yanıt bir fiyat olmalıydı.
+- When did you last have your car repaired? | Yanıt bir tarih olmalıydı.
+- Which bus do you usually take to work? | “Not really” bu soruya yanıt olmaz.
+- Why don't you sell it to your brother? | Yanıt otobüsün sıklığıyla ilgili olmazdı.
+
+Q Student: I've rewritten the introduction three times, but it still doesn't sound right. // Tutor: ---- // Student: That makes sense. Once I know exactly what I'm introducing, it should be much easier. // Tutor: Exactly. Most writers work that way.
++ Why don't you finish the rest of the essay first and come back to it? | “Once I know exactly what I'm introducing”: önce gövde yazılacak.
+- You should check the spelling of every paragraph before you hand it in. | Yanıt yazımla ilgili değil.
+- Introductions are usually shorter than conclusions. | Bir öneri değil; “That makes sense” ardından gelen bununla bağ kurmaz.
+- Could you ask a friend to type it for you? | Yanıt yazdırmayla ilgili değil.
+- I thought the deadline was next Friday. | Yanıt teslim tarihiyle ilgili değil.
+
+Q Doctor: Your blood pressure is still higher than I'd like. // Patient: But I've been taking the tablets every day. // Doctor: ---- // Patient: I suppose I do add it to almost everything I eat.
++ That's good, but have you cut down on salt as well? | “add it to everything I eat”: it = salt.
+- Then let's double the dose from tomorrow and see what happens. | “add it to” ile bağ kurmaz.
+- How many hours do you sleep at night? | Yanıt yemekle ilgili.
+- Do you have any trouble swallowing them? | Yanıtta “them” değil “it” var; konu yemek.
+- Have you been exercising regularly? | Yanıt yemekle ilgili.
+
+Q Ali: Did you hear that the library is going to stay open until midnight? // Mia: Yes, but I'm not sure it's a good idea. // Ali: ---- // Mia: True, but someone has to pay for the extra staff and electricity.
++ Why not? It would help students who have nowhere quiet to study. | “True, but”: Mia yararı kabul edip maliyeti hatırlatıyor.
+- I agree. Nobody reads books at that hour, so it would be a waste. | Mia “but” ile karşı çıkmazdı; ikisi aynı görüşte olurdu.
+- Do you know who made the decision? | “True” bu soruya yanıt olmaz.
+- When will the new hours begin? | “True” bu soruya yanıt olmaz.
+- I've already returned all my books. | Konuyla bağı yok.
+
+Q Reporter: Your team lost the first four matches, yet you've just won the league. What changed? // Coach: ---- // Reporter: So it was more about trust than tactics? // Coach: Exactly. The way we played hardly changed at all.
++ We started talking openly, and the players began to believe in one another. | “more about trust than tactics”: güven anlatılmış olmalı.
+- We bought two new strikers in January. | Güven değil, transfer.
+- We switched to a more defensive style of play and stopped giving away easy goals. | “The way we played hardly changed” ile çelişir.
+- The other teams had several injured players. | Takımın içindeki güvenle ilgisi yok.
+- We doubled the number of training sessions. | Güvenle ilgisi yok.
+
+@ yakin
+Q Few people realise how much water is needed to produce a single cotton shirt.
++ Most people are unaware of the amount of water used in making one cotton shirt. | Few … realise = most … are unaware.
+- Some people do not know that water is used in producing cotton shirts. | Bilinmeyen suyun kullanılması değil, miktarı.
+- People who know how much water a shirt needs rarely buy cotton. | Satın almaktan söz edilmiyor.
+- It is hardly possible to calculate the amount of water needed for one cotton shirt. | Hesaplanamaz denmiyor.
+- Cotton shirts need less water than most people realise. | Karşılaştırma yok; ima edilen de ters.
+
+Q The bridge would have collapsed if the engineers had not noticed the crack in time.
++ The bridge did not collapse, because the engineers saw the crack early enough. | Type 3: fark ettiler, köprü yıkılmadı.
+- The bridge collapsed, although the engineers had noticed the crack. | Köprü yıkılmadı.
+- The engineers noticed the crack only after the bridge had collapsed. | “in time”: zamanında fark ettiler.
+- The bridge may still collapse unless the engineers repair the crack. | Gelecek değil, geçmiş anlatılıyor.
+- If the crack is noticed in time, the engineers can prevent the bridge from collapsing. | Genel koşul; asıl cümle olmuş bitmiş bir olay.
+
+Q No other invention has changed the way we store food as much as the refrigerator.
++ The refrigerator has had a greater effect on how we store food than any other invention. | No other … as much as = en çok o.
+- The refrigerator is one of several inventions that have changed how we store food equally. | Eşitlik değil, birincilik var.
+- Food could not be stored before the refrigerator was invented. | Saklanamıyordu denmiyor.
+- The refrigerator has changed less than other inventions used for storing food. | Değişen buzdolabı değil.
+- The way we store food has changed little despite the invention of the refrigerator. | Tam tersi: çok değişti.
+
+Q You need not have booked a table, as the restaurant was almost empty.
++ You booked a table, but this turned out to be unnecessary because there were hardly any customers. | need not have done: yapıldı ama gerekmiyordu.
+- You did not book a table because you had been told that the restaurant would be almost empty. | Masa ayırtıldı.
+- You should have booked a table even though the restaurant was almost empty. | “should have” yapılmadığını ve gerektiğini söyler.
+- You cannot have booked a table, since there were hardly any customers. | Ayırtmış olamazsın demek; tahmin.
+- You do not need to book a table when the restaurant is almost empty. | Genel kural; asıl cümle geçmişteki tek olay.
+
+@ parcatamamlama
+Q Many languages are disappearing because parents no longer pass them on to their children. ---- Recordings, dictionaries and online courses can preserve words and grammar. What they cannot replace, however, is a family that uses the language at the dinner table.
++ Technology is often seen as the solution to this problem. | “this problem” öncekine, teknoloji sonraki araçlara bağlanır.
+- Children learn their first language without any formal teaching. | Kayıt ve sözlüklere geçişi hazırlamaz.
+- English is spoken as a second language by over a billion people. | Konu yok olan diller.
+- Dictionaries were once written entirely by hand. | Sözlüğün tarihi konu dışı.
+- Some parents prefer to move to larger cities. | Sonraki cümleyle bağı yok.
+
+Q Coffee was not always accepted as an everyday drink. When it first reached some European cities in the seventeenth century, certain doctors warned that it was harmful. ---- By the end of the century, coffee houses had become popular places for business and debate.
++ Such warnings, however, did little to reduce its appeal. | Uyarılardan yaygınlaşmaya geçişi “however” kuruyor.
+- As a result, the drink was completely forgotten. | Sonraki cümleyle çelişir.
+- Tea is grown in regions with heavy rainfall. | Konu kahve.
+- Coffee plants need a warm climate and rich soil. | Yetiştirme konu dışı.
+- Doctors of the period were trained at universities for many years. | Konu doktorların eğitimi değil.
+
+Q Deserts are often imagined as lifeless places. In fact, many plants and animals have adapted to them in remarkable ways. ---- Others avoid the heat altogether by coming out only at night.
++ Some store water in their bodies or stems for months. | “Some … Others …” ikilisi.
+- Rain falls more often in forests than in deserts. | “Others” karşılığını bulamaz.
+- Deserts cover a large part of the Earth's land surface. | Uyum yollarını anlatmıyor.
+- People have crossed deserts with camels for centuries. | Konu bitki ve hayvanların uyumu.
+- That is why nothing can survive there for long. | Önceki cümleyle çelişir.
+
+Q When people work in an open-plan office, they are expected to talk to each other more. ---- Surrounded by noise and colleagues, many employees put on headphones and send messages instead of speaking. An arrangement designed to bring people together may thus end up keeping them apart.
++ Some research, however, suggests that the opposite can happen. | Beklentiden tersine geçiş; sonraki cümle bunu açıklıyor.
+- This is exactly what has been observed in every company so far. | Sonraki cümleyle çelişir.
+- Offices in city centres are more expensive to rent. | Kira konu dışı.
+- Headphones have become cheaper in recent years. | Kulaklığın fiyatı konu dışı.
+- Employees are usually paid at the end of the month. | Maaş konu dışı.
+
+@ butunluk
+S Bees are among the most important pollinators of food crops.
+S* Honey has been used as a natural sweetener since ancient times.
+S Without them, the harvest of many fruits and nuts would fall sharply.
+S In some regions, farmers even rent hives and place them in their orchards.
+S Protecting these insects is therefore a matter of food security.
+N Parça arıların tozlaşmadaki rolünü anlatıyor; balın tatlandırıcı olması konu dışı. III’teki “them” I’deki “Bees”e bağlanıyor.
+
+S Learning to play an instrument demands patience.
+S Progress is slow at first, and beginners may feel discouraged.
+S Short, regular practice sessions tend to work better than one long session a week.
+S* The piano was developed in Italy around the year 1700.
+S With time, movements that once required concentration become automatic.
+N Parça çalgı öğrenme sürecini anlatıyor; piyanonun tarihi konu dışı.
+
+S Volcanic eruptions can affect the climate far beyond the area where they occur.
+S Large eruptions send fine particles and gases high into the atmosphere.
+S* Some volcanoes attract thousands of tourists every year.
+S There they reflect part of the sunlight back into space.
+S As a result, average temperatures may drop slightly for a year or two.
+N IV’teki “There” ve “they” II’deki atmosfere ve parçacıklara bağlanıyor; turistler araya giriyor.
+
+S Many early public street lighting systems used oil lamps.
+S These had to be lit and cleaned by hand every day.
+S Gas lamps, which spread in the early nineteenth century, gave a much brighter light.
+S They were in turn replaced by electric lamps, which needed no one to light them.
+S* Candles are still used today to create a romantic atmosphere.
+N Parça sokak aydınlatmasının gelişimini sırayla anlatıyor; mum ve romantik ortam konu dışı.
+
+S Reading aloud to young children has benefits that go beyond entertainment.
+S It introduces them to words they would seldom hear in daily conversation.
+S It also teaches them to listen and to follow a story.
+S* Children's books are generally printed on thicker paper than novels.
+S For these reasons, many doctors advise parents to begin in the first year of life.
+N V’teki “these reasons” II ve III’teki yararları topluyor; kâğıdın kalınlığı bir yarar değil.

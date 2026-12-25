@@ -1,0 +1,416 @@
+# kelime | tür | anlam | eş anlamlılar | örnek | çevirisi. Özgün: MPenG, CC BY 4.0.
+come up with | phrasal verb | (fikir, çözüm) bulmak, ortaya atmak | devise, think of | Engineers came up with a cheaper filter. | Mühendisler daha ucuz bir filtre buldu.
+accurately | zarf | doğru, hatasız biçimde | precisely, correctly | Satellites can now measure sea levels accurately. | Uydular artık deniz seviyesini doğru biçimde ölçebiliyor.
+fundamentally | zarf | temelden, esasen | essentially, basically | The printing press fundamentally changed how ideas spread. | Matbaa, fikirlerin yayılma biçimini temelden değiştirdi.
+enhance | fiil | geliştirmek, artırmak | improve, boost | Regular exercise enhances concentration. | Düzenli egzersiz konsantrasyonu artırır.
+prevalent | sıfat | yaygın | widespread, common | Asthma is more prevalent in crowded cities. | Astım kalabalık şehirlerde daha yaygındır.
+bring about | phrasal verb | -e yol açmak, neden olmak | cause, lead to | The new law brought about important social changes. | Yeni yasa önemli toplumsal değişikliklere yol açtı.
+make up for | phrasal verb | telafi etmek | compensate for | Nothing can make up for a lost childhood. | Kaybedilmiş bir çocukluğu hiçbir şey telafi edemez.
+carry out | phrasal verb | yürütmek, gerçekleştirmek | conduct, perform | Scientists carried out the experiment twice. | Bilim insanları deneyi iki kez yaptı.
+increasingly | zarf | giderek artan biçimde | more and more | Farmers are increasingly dependent on weather apps. | Çiftçiler hava durumu uygulamalarına giderek daha çok bağımlı hâle geliyor.
+foster | fiil | teşvik etmek, geliştirmek | encourage, promote | Team sports foster trust among children. | Takım sporları çocuklar arasında güveni geliştirir.
+exploitation | isim | sömürme; (kaynaktan) yararlanma | abuse, utilisation | The exploitation of forests threatens many species. | Ormanların sömürülmesi birçok türü tehdit ediyor.
+stimulate | fiil | uyarmak, canlandırmak, teşvik etmek | encourage, trigger | Bright colours stimulate a baby's vision. | Canlı renkler bebeğin görme duyusunu uyarır.
+cope with | phrasal verb | ile başa çıkmak | deal with, handle | Camels cope with extreme heat remarkably well. | Develer aşırı sıcakla şaşırtıcı ölçüde iyi başa çıkar.
+draw on | phrasal verb | (bilgi, deneyimden) yararlanmak | make use of | The novelist drew on her childhood memories. | Romancı çocukluk anılarından yararlandı.
+crucial | sıfat | çok önemli, belirleyici | vital, essential | Early diagnosis is crucial in treating cancer. | Kanser tedavisinde erken teşhis çok önemlidir.
+boost | fiil | artırmak, güçlendirmek | increase, enhance | Sunlight boosts the body's vitamin D level. | Güneş ışığı vücudun D vitamini düzeyini artırır.
+promote | fiil | teşvik etmek, desteklemek; terfi ettirmek | encourage, foster | Green spaces promote mental well-being. | Yeşil alanlar ruhsal iyiliği destekler.
+transmit | fiil | iletmek; (hastalık) bulaştırmak | pass on, spread | Mosquitoes transmit the virus to humans. | Virüsü insanlara sivrisinekler bulaştırır.
+trigger | fiil | tetiklemek | set off, cause | Certain foods can trigger migraines. | Bazı yiyecekler migreni tetikleyebilir.
+extensively | zarf | kapsamlı biçimde, geniş çapta | widely, thoroughly | The drug was tested extensively before its release. | İlaç piyasaya çıkmadan önce kapsamlı biçimde test edildi.
+significantly | zarf | önemli ölçüde | considerably, substantially | Wages have risen significantly since 2010. | Ücretler 2010'dan beri önemli ölçüde arttı.
+precisely | zarf | tam olarak, kesin biçimde | exactly, accurately | Nobody knows precisely when the temple was built. | Tapınağın tam olarak ne zaman yapıldığını kimse bilmiyor.
+trait | isim | (kişilik, genetik) özellik | characteristic, feature | Curiosity is a trait shared by great scientists. | Merak, büyük bilim insanlarının ortak özelliğidir.
+notably | zarf | özellikle; dikkate değer biçimde | particularly, especially | Several countries, notably Finland, reformed their schools. | Başta Finlandiya olmak üzere birkaç ülke okullarında reform yaptı.
+prevalence | isim | yaygınlık, görülme sıklığı | frequency | The prevalence of obesity has doubled in thirty years. | Obezitenin yaygınlığı otuz yılda iki katına çıktı.
+proliferation | isim | hızla çoğalma, yayılma | rapid growth, spread | The proliferation of fake accounts worries researchers. | Sahte hesapların hızla çoğalması araştırmacıları endişelendiriyor.
+encompass | fiil | kapsamak, içermek | include, cover | The course encompasses both theory and practice. | Ders hem kuramı hem uygulamayı kapsıyor.
+susceptibility | isim | yatkınlık, duyarlılık | vulnerability | Stress increases our susceptibility to colds. | Stres, soğuk algınlığına yatkınlığımızı artırır.
+adoption | isim | benimseme; evlat edinme | acceptance | The rapid adoption of smartphones surprised economists. | Akıllı telefonların hızla benimsenmesi ekonomistleri şaşırttı.
+account for | phrasal verb | 1) açıklamak 2) (oranını) oluşturmak | explain, constitute | Tourism accounts for a third of the island's income. | Turizm, adanın gelirinin üçte birini oluşturuyor.
+consequence | isim | sonuç | result, outcome | Losing sleep has serious consequences for memory. | Uykusuz kalmanın bellek üzerinde ciddi sonuçları vardır.
+inseparable | sıfat | ayrılmaz | indivisible | For the poet, art and nature were inseparable. | Şaire göre sanat ve doğa ayrılmazdı.
+rest on | phrasal verb | -e dayanmak | be based on | The argument rests on a false assumption. | Sav yanlış bir varsayıma dayanıyor.
+result in | phrasal verb | ile sonuçlanmak, -e yol açmak | lead to, cause | Careless driving results in thousands of deaths. | Dikkatsiz araç kullanmak binlerce ölümle sonuçlanıyor.
+stem from | phrasal verb | -den kaynaklanmak | arise from, result from | His fear of dogs stems from a childhood accident. | Köpek korkusu çocukluktaki bir kazadan kaynaklanıyor.
+utilisation | isim | kullanım, yararlanma | use, application | Better utilisation of rainwater could solve the shortage. | Yağmur suyundan daha iyi yararlanmak kıtlığı çözebilir.
+give up | phrasal verb | vazgeçmek, bırakmak | quit, abandon | He gave up smoking after the operation. | Ameliyattan sonra sigarayı bıraktı.
+hinder | fiil | engellemek, güçleştirmek | hamper, impede | Strong winds hindered the rescue work. | Güçlü rüzgâr kurtarma çalışmasını güçleştirdi.
+tendency | isim | eğilim | inclination, trend | People have a tendency to trust familiar faces. | İnsanlar tanıdık yüzlere güvenme eğilimindedir.
+vulnerable | sıfat | savunmasız, kolay zarar gören | defenceless, susceptible | Newborn babies are vulnerable to infection. | Yeni doğan bebekler enfeksiyona karşı savunmasızdır.
+deterioration | isim | bozulma, kötüleşme | decline, worsening | Humidity causes the deterioration of old manuscripts. | Nem, eski el yazmalarının bozulmasına neden olur.
+alleviate | fiil | hafifletmek, azaltmak | ease, relieve | Massage can alleviate back pain. | Masaj sırt ağrısını hafifletebilir.
+alteration | isim | değişiklik | change, modification | Even a small alteration in diet can lower blood pressure. | Beslenmedeki küçük bir değişiklik bile tansiyonu düşürebilir.
+exception | isim | istisna | exclusion | With one exception, all the samples were clean. | Biri dışında tüm örnekler temizdi.
+implication | isim | olası sonuç; ima | consequence, suggestion | The discovery has wide implications for medicine. | Keşfin tıp için geniş çaplı sonuçları var.
+call for | phrasal verb | gerektirmek; talep etmek | require, demand | The crisis calls for international cooperation. | Kriz uluslararası iş birliği gerektiriyor.
+take on | phrasal verb | üstlenmek; (özellik) kazanmak; işe almak | undertake, assume | The word has taken on a new meaning online. | Kelime internette yeni bir anlam kazandı.
+reveal | fiil | ortaya çıkarmak, açığa vurmak | disclose, uncover | X-rays revealed a hidden portrait under the paint. | Röntgen, boyanın altında gizli bir portreyi ortaya çıkardı.
+intervention | isim | müdahale | interference, involvement | Early intervention prevents reading problems. | Erken müdahale okuma sorunlarını önler.
+excessive | sıfat | aşırı | extreme, too much | Excessive use of fertiliser pollutes rivers. | Aşırı gübre kullanımı nehirleri kirletir.
+threaten | fiil | tehdit etmek | endanger | Rising seas threaten coastal cities. | Yükselen denizler kıyı şehirlerini tehdit ediyor.
+challenge | isim | zorluk; meydan okuma | difficulty | Feeding ten billion people is a major challenge. | On milyar insanı beslemek büyük bir zorluktur.
+estimate | fiil | tahmin etmek | calculate roughly, judge | Experts estimate that the statue is 3,000 years old. | Uzmanlar heykelin 3.000 yıllık olduğunu tahmin ediyor.
+approximately | zarf | yaklaşık olarak | roughly, about | The journey takes approximately four hours. | Yolculuk yaklaşık dört saat sürüyor.
+observation | isim | gözlem | examination | The theory is based on years of careful observation. | Kuram, yıllar süren dikkatli gözleme dayanıyor.
+regulate | fiil | düzenlemek, denetlemek | control, govern | The kidneys regulate the amount of water in the body. | Böbrekler vücuttaki su miktarını düzenler.
+constantly | zarf | sürekli | continually | Languages are constantly changing. | Diller sürekli değişir.
+division | isim | bölünme; bölüm | separation, split | The division of labour increased production. | İş bölümü üretimi artırdı.
+requirement | isim | gereklilik, şart | necessity, condition | A valid passport is a basic requirement. | Geçerli bir pasaport temel bir şarttır.
+exclusion | isim | dışlama, hariç tutma | omission, elimination | The exclusion of women from voting lasted for centuries. | Kadınların oy hakkından dışlanması yüzyıllarca sürdü.
+figure out | phrasal verb | çözmek, anlamak | work out, understand | It took years to figure out how the machine worked. | Makinenin nasıl çalıştığını anlamak yıllar aldı.
+hand down | phrasal verb | kuşaktan kuşağa aktarmak | pass down | The recipe was handed down from mother to daughter. | Tarif anneden kıza aktarıldı.
+put up with | phrasal verb | katlanmak, tahammül etmek | tolerate, bear | Residents had to put up with the noise for months. | Sakinler gürültüye aylarca katlanmak zorunda kaldı.
+set off | phrasal verb | başlatmak, tetiklemek; yola çıkmak | trigger, depart | The speech set off a wave of protests. | Konuşma bir protesto dalgası başlattı.
+set out | phrasal verb | yola çıkmak; (amaçla) işe koyulmak | depart, intend | The explorers set out before sunrise. | Kâşifler gün doğmadan yola çıktı.
+severe | sıfat | şiddetli, ağır | serious, harsh | The region suffered a severe drought. | Bölge şiddetli bir kuraklık yaşadı.
+dramatically | zarf | çarpıcı biçimde, büyük ölçüde | sharply, drastically | Prices rose dramatically during the war. | Savaş sırasında fiyatlar büyük ölçüde arttı.
+essential | sıfat | gerekli, temel | vital, indispensable | Iron is essential for healthy blood. | Demir, sağlıklı kan için gereklidir.
+rapidly | zarf | hızla | quickly, swiftly | Bacteria multiply rapidly in warm food. | Bakteriler sıcak yiyecekte hızla çoğalır.
+ensure | fiil | sağlamak, garanti etmek | guarantee, make sure | Regular checks ensure that the bridge is safe. | Düzenli kontroller köprünün güvenli olmasını sağlar.
+release | isim | salınım, serbest bırakma; piyasaya çıkış | discharge | Exercise triggers the release of endorphins. | Egzersiz endorfin salınımını tetikler.
+distribution | isim | dağıtım; dağılım | allocation, spread | The unequal distribution of wealth causes tension. | Servetin eşitsiz dağılımı gerginliğe yol açar.
+distinguish | fiil | ayırt etmek | differentiate, tell apart | It is hard to distinguish the copy from the original. | Kopyayı aslından ayırt etmek zordur.
+initially | zarf | başlangıçta | at first, originally | Initially, critics hated the building. | Başlangıçta eleştirmenler binadan nefret etti.
+threat | isim | tehdit | danger, menace | Plastic waste is a serious threat to turtles. | Plastik atık kaplumbağalar için ciddi bir tehdittir.
+diversity | isim | çeşitlilik | variety | Coral reefs support an amazing diversity of life. | Mercan resifleri şaşırtıcı bir canlı çeşitliliğini barındırır.
+challenging | sıfat | zorlu | demanding, difficult | Deep-sea exploration is technically challenging. | Derin deniz araştırmaları teknik açıdan zorludur.
+sustainable | sıfat | sürdürülebilir | viable | Sustainable farming protects the soil. | Sürdürülebilir tarım toprağı korur.
+recognition | isim | tanınma, takdir; tanıma | acknowledgement | Her work received recognition only after her death. | Eserleri ancak ölümünden sonra takdir gördü.
+diminish | fiil | azalmak, azaltmak | decrease, reduce | The pain diminished after a few days. | Ağrı birkaç gün sonra azaldı.
+dimension | isim | boyut | aspect | The conflict has an economic dimension as well. | Çatışmanın ekonomik bir boyutu da var.
+permanently | zarf | kalıcı olarak | forever, for good | The factory closed permanently in 1998. | Fabrika 1998'de kalıcı olarak kapandı.
+firmly | zarf | sıkıca, kesin biçimde | strongly, securely | The tradition is firmly rooted in village life. | Gelenek, köy yaşamına sıkıca kök salmıştır.
+legitimate | sıfat | meşru, yasal; haklı | lawful, valid | Parents have legitimate concerns about screen time. | Ebeveynlerin ekran süresiyle ilgili haklı endişeleri var.
+notoriously | zarf | kötü ünüyle bilinir biçimde | infamously | Rare diseases are notoriously hard to diagnose. | Nadir hastalıkların teşhisi, bilindiği üzere çok zordur.
+transmission | isim | iletim; bulaşma | spread | Hand washing slows the transmission of germs. | El yıkamak mikropların bulaşmasını yavaşlatır.
+prospect | isim | olasılık, beklenti | possibility, outlook | Job prospects for nurses are excellent. | Hemşireler için iş olanakları mükemmel.
+resilience | isim | dayanıklılık, çabuk toparlanma gücü | toughness, strength | The community showed great resilience after the flood. | Topluluk selden sonra büyük bir dayanıklılık gösterdi.
+uniquely | zarf | benzersiz biçimde, yalnızca | exclusively, distinctively | Complex grammar seems to be uniquely human. | Karmaşık dil bilgisi yalnızca insana özgü görünüyor.
+commitment | isim | bağlılık, adanmışlık; taahhüt | dedication, devotion | The minister repeated his commitment to free education. | Bakan, ücretsiz eğitime bağlılığını yineledi.
+covertly | zarf | gizlice | secretly | The army was covertly preparing for war. | Ordu gizlice savaşa hazırlanıyordu.
+cut off | phrasal verb | kesmek; bağlantısını koparmak | isolate, disconnect | Heavy snow cut off the village for a week. | Yoğun kar, köyün bağlantısını bir hafta boyunca kesti.
+depend on | phrasal verb | -e bağlı olmak; güvenmek | rely on | The harvest depends on spring rainfall. | Hasat ilkbahar yağışına bağlıdır.
+go through | phrasal verb | (zorluk) yaşamak, geçirmek; incelemek | experience, undergo | Caterpillars go through several stages before becoming butterflies. | Tırtıllar kelebek olmadan önce birkaç evreden geçer.
+keep up with | phrasal verb | -e ayak uydurmak | keep pace with | Schools struggle to keep up with technology. | Okullar teknolojiye ayak uydurmakta zorlanıyor.
+rely on | phrasal verb | -e güvenmek, bağlı olmak | depend on, count on | Bats rely on sound to find their prey. | Yarasalar avlarını bulmak için sese güvenir.
+remnant | isim | kalıntı, arta kalan | remains, trace | The wall is a remnant of a Roman fortress. | Duvar bir Roma kalesinin kalıntısıdır.
+set up | phrasal verb | kurmak | establish, found | The charity set up clinics in rural areas. | Yardım kuruluşu kırsal bölgelerde klinikler kurdu.
+show off | phrasal verb | gösteriş yapmak; sergilemek | boast, display | He bought the car just to show off. | Arabayı sırf gösteriş yapmak için aldı.
+take up | phrasal verb | (hobi, iş) başlamak; yer kaplamak | begin, occupy | She took up painting after retirement. | Emekli olduktan sonra resme başladı.
+underpin | fiil | temelini oluşturmak, desteklemek | support, form the basis of | Trust underpins every successful team. | Güven, her başarılı ekibin temelini oluşturur.
+yield | fiil | (ürün, sonuç) vermek; boyun eğmek | produce, generate | The experiment yielded surprising results. | Deney şaşırtıcı sonuçlar verdi.
+evidence | isim | kanıt | proof | Archaeologists found evidence of an ancient market. | Arkeologlar antik bir pazarın kanıtını buldu.
+impact | isim | etki | effect, influence | Noise has a harmful impact on whales. | Gürültünün balinalar üzerinde zararlı bir etkisi vardır.
+significant | sıfat | önemli, kayda değer | important, considerable | The study found no significant difference. | Çalışma kayda değer bir fark bulmadı.
+widely | zarf | yaygın olarak, geniş ölçüde | broadly, commonly | The theory is widely accepted today. | Kuram bugün yaygın olarak kabul görüyor.
+advance | isim | ilerleme, gelişme | progress, development | Advances in surgery have shortened hospital stays. | Cerrahideki ilerlemeler hastanede kalış süresini kısalttı.
+relatively | zarf | nispeten, görece | comparatively, fairly | The method is relatively simple. | Yöntem nispeten basittir.
+identify | fiil | tespit etmek, tanımlamak | recognise, detect | Researchers identified the gene in 2003. | Araştırmacılar geni 2003'te tespit etti.
+access | isim | erişim, giriş | entry | Millions of children lack access to clean water. | Milyonlarca çocuğun temiz suya erişimi yok.
+completely | zarf | tamamen | entirely, totally | The old harbour was completely rebuilt. | Eski liman tamamen yeniden yapıldı.
+particularly | zarf | özellikle | especially, notably | Older people are particularly at risk in heatwaves. | Yaşlılar sıcak hava dalgalarında özellikle risk altındadır.
+supply | isim | arz, tedarik | provision, stock | The city's water supply comes from the mountains. | Şehrin suyu dağlardan sağlanıyor.
+extinction | isim | neslin tükenmesi, yok olma | disappearance | The tiger is on the edge of extinction. | Kaplan, neslinin tükenmesinin eşiğinde.
+display | fiil | sergilemek, göstermek | exhibit, show | Some birds display bright feathers to attract mates. | Bazı kuşlar eş çekmek için parlak tüylerini sergiler.
+relief | isim | rahatlama; yardım | ease, aid | The new drug brings quick relief from pain. | Yeni ilaç ağrıyı çabucak rahatlatıyor.
+considerable | sıfat | hatırı sayılır, önemli miktarda | substantial, significant | The project requires a considerable amount of money. | Proje hatırı sayılır miktarda para gerektiriyor.
+dramatic | sıfat | çarpıcı, ani ve büyük | striking, sharp | There was a dramatic fall in infant deaths. | Bebek ölümlerinde çarpıcı bir düşüş oldu.
+reliable | sıfat | güvenilir | dependable, trustworthy | We need a more reliable source of energy. | Daha güvenilir bir enerji kaynağına ihtiyacımız var.
+adequate | sıfat | yeterli | sufficient, enough | Few villages have adequate medical facilities. | Çok az köyde yeterli sağlık tesisi var.
+stretch | fiil | uzanmak; germek | extend | The forest stretches for hundreds of kilometres. | Orman yüzlerce kilometre boyunca uzanır.
+shift | isim | değişim, kayma | change, move | There has been a shift towards online shopping. | Çevrim içi alışverişe doğru bir kayma oldu.
+combination | isim | birleşim, bileşim | mixture, blend | A combination of heat and wind spread the fire. | Sıcaklık ve rüzgârın birleşimi yangını yaydı.
+convey | fiil | iletmek, aktarmak | communicate, express | A single gesture can convey deep respect. | Tek bir hareket derin bir saygıyı iletebilir.
+expansion | isim | genişleme, büyüme | growth, enlargement | Urban expansion is destroying farmland. | Kentsel genişleme tarım arazilerini yok ediyor.
+conclusion | isim | sonuç, varılan yargı | inference, judgement | The two studies reached the same conclusion. | İki çalışma aynı sonuca vardı.
+accompany | fiil | eşlik etmek, birlikte görülmek | go with, escort | Headaches often accompany a high fever. | Yüksek ateşe çoğu zaman baş ağrısı eşlik eder.
+achievement | isim | başarı | accomplishment, success | Landing on the Moon was a remarkable achievement. | Ay'a inmek olağanüstü bir başarıydı.
+competition | isim | rekabet; yarışma | rivalry | Competition between airlines has lowered prices. | Hava yolları arasındaki rekabet fiyatları düşürdü.
+considerably | zarf | önemli ölçüde, epey | significantly, substantially | Coastal towns are considerably warmer in winter. | Kıyı kasabaları kışın epey daha sıcaktır.
+entertain | fiil | eğlendirmek; (fikri) aklında tutmak | amuse, consider | Few politicians entertained the idea of reform. | Çok az siyasetçi reform fikrini değerlendirdi.
+massive | sıfat | devasa, çok büyük | huge, enormous | A massive explosion destroyed the volcano's peak. | Devasa bir patlama yanardağın zirvesini yok etti.
+resistant | sıfat | dirençli, dayanıklı | immune | Some bacteria are now resistant to antibiotics. | Bazı bakteriler artık antibiyotiklere dirençli.
+accomplish | fiil | başarmak, gerçekleştirmek | achieve, attain | The team accomplished its mission in two days. | Ekip görevini iki günde başardı.
+efficacy | isim | (ilaç, yöntem için) etkinlik | effectiveness | The efficacy of the vaccine falls after a year. | Aşının etkinliği bir yıl sonra azalıyor.
+necessarily | zarf | ille de, mutlaka | inevitably | Expensive tools are not necessarily better. | Pahalı aletler ille de daha iyi değildir.
+composition | isim | bileşim, yapı; kompozisyon | structure, make-up | The composition of the soil affects the taste of the grapes. | Toprağın bileşimi üzümün tadını etkiler.
+constitute | fiil | oluşturmak, teşkil etmek | make up, form | Women constitute half of the workforce. | Kadınlar iş gücünün yarısını oluşturuyor.
+distinct | sıfat | ayrı, belirgin | different, clear | The island has two distinct seasons. | Adanın iki belirgin mevsimi vardır.
+maintenance | isim | bakım; sürdürme | upkeep, preservation | Old bridges require constant maintenance. | Eski köprüler sürekli bakım gerektirir.
+objective | isim | amaç, hedef | aim, goal | The main objective is to reduce poverty. | Asıl amaç yoksulluğu azaltmaktır.
+substantially | zarf | önemli ölçüde | considerably, significantly | Insulation substantially reduces heating costs. | Yalıtım ısınma giderlerini önemli ölçüde azaltır.
+confront | fiil | yüzleştirmek; karşı karşıya gelmek | face | Doctors were confronted with an unknown disease. | Doktorlar bilinmeyen bir hastalıkla karşı karşıya kaldı.
+eager | sıfat | istekli, hevesli | keen, enthusiastic | Students were eager to share their results. | Öğrenciler sonuçlarını paylaşmaya hevesliydi.
+expenditure | isim | harcama, gider | spending | Military expenditure fell after the treaty. | Antlaşmadan sonra askerî harcamalar azaldı.
+purely | zarf | sadece, tamamen | solely, entirely | The decision was purely financial. | Karar tamamen maliydi.
+remarkably | zarf | dikkate değer biçimde, son derece | strikingly, extremely | The colours are remarkably well preserved. | Renkler son derece iyi korunmuş.
+discriminate | fiil | ayırt etmek; ayrımcılık yapmak | distinguish, differentiate | Bees can discriminate between different flower scents. | Arılar farklı çiçek kokularını ayırt edebilir.
+inevitably | zarf | kaçınılmaz olarak | unavoidably | Rapid growth inevitably creates new problems. | Hızlı büyüme kaçınılmaz olarak yeni sorunlar yaratır.
+emergence | isim | ortaya çıkış | appearance, rise | The emergence of cities transformed human society. | Şehirlerin ortaya çıkışı insan toplumunu dönüştürdü.
+immense | sıfat | çok büyük, muazzam | huge, enormous | The library holds an immense collection of maps. | Kütüphanede muazzam bir harita koleksiyonu var.
+immensely | zarf | son derece, çok | extremely, enormously | The series became immensely popular in Asia. | Dizi Asya'da son derece popüler oldu.
+inhabit | fiil | -de yaşamak, ikamet etmek | live in, occupy | Few people inhabit the northern islands. | Kuzey adalarında çok az insan yaşar.
+pinpoint | fiil | tam yerini ya da nedenini saptamak | identify, locate | Doctors could not pinpoint the cause of the pain. | Doktorlar ağrının nedenini tam olarak saptayamadı.
+profoundly | zarf | derinden | deeply | The famine profoundly affected the country's literature. | Kıtlık, ülkenin edebiyatını derinden etkiledi.
+detection | isim | tespit, saptama | discovery, identification | Early detection of earthquakes can save lives. | Depremlerin erken tespiti hayat kurtarabilir.
+evident | sıfat | açık, belli | obvious, apparent | Her talent was evident from an early age. | Yeteneği küçük yaştan beri belliydi.
+scarce | sıfat | kıt, az bulunan | rare, insufficient | Water is scarce in desert regions. | Çöl bölgelerinde su kıttır.
+sufficiently | zarf | yeterince | adequately, enough | The ice is not sufficiently thick to walk on. | Buz üzerinde yürünecek kadar kalın değil.
+viable | sıfat | uygulanabilir, yaşayabilir | feasible, workable | Solar power is now a viable alternative to coal. | Güneş enerjisi artık kömüre uygulanabilir bir alternatif.
+advent | isim | ortaya çıkış, gelişi (yeni bir şeyin) | arrival, emergence | With the advent of railways, trade grew quickly. | Demir yollarının ortaya çıkışıyla ticaret hızla büyüdü.
+compelling | sıfat | ikna edici; ilgi çekici | convincing, persuasive | There is compelling evidence that sleep protects the heart. | Uykunun kalbi koruduğuna dair ikna edici kanıtlar var.
+consent | isim | rıza, onay | permission, approval | Patients must give written consent before surgery. | Hastalar ameliyattan önce yazılı onay vermelidir.
+deterrent | isim | caydırıcı unsur | disincentive | High fines act as a deterrent to speeding. | Yüksek cezalar hız yapmaya karşı caydırıcı olur.
+identifiable | sıfat | tanınabilir, ayırt edilebilir | recognisable | The bird is easily identifiable by its red beak. | Kuş, kırmızı gagasıyla kolayca tanınabilir.
+inconclusive | sıfat | kesin sonuç vermeyen | indecisive, uncertain | The test results were inconclusive, so it was repeated. | Test sonuçları kesin değildi, bu yüzden test tekrarlandı.
+inherently | zarf | doğası gereği | intrinsically, naturally | Mining is inherently dangerous. | Madencilik doğası gereği tehlikelidir.
+observable | sıfat | gözlemlenebilir | visible, noticeable | The planet is observable without a telescope. | Gezegen teleskop olmadan gözlemlenebilir.
+obsolete | sıfat | modası geçmiş, kullanılmayan | outdated, out of date | Email has made the fax machine obsolete. | E-posta, faks makinesini kullanım dışı bıraktı.
+occurrence | isim | olay, meydana gelme | event, incident | Fog is a common occurrence in autumn. | Sis, sonbaharda sık görülen bir olaydır.
+pervasive | sıfat | her yere yayılmış | widespread, prevalent | Advertising has a pervasive influence on children. | Reklamların çocuklar üzerinde her yere yayılmış bir etkisi var.
+recovery | isim | iyileşme, toparlanma | improvement, healing | Laughter may speed up recovery from illness. | Gülmek hastalıktan iyileşmeyi hızlandırabilir.
+revive | fiil | yeniden canlandırmak | restore, renew | Artists are trying to revive traditional weaving. | Sanatçılar geleneksel dokumacılığı canlandırmaya çalışıyor.
+succession | isim | art arda gelme, dizi | series, sequence | A succession of bad harvests led to famine. | Art arda gelen kötü hasatlar kıtlığa yol açtı.
+thorough | sıfat | kapsamlı, titiz | comprehensive, careful | The police made a thorough search of the house. | Polis evi titizlikle aradı.
+tremendous | sıfat | muazzam | enormous, huge | The internet has had a tremendous effect on music. | İnternetin müzik üzerinde muazzam bir etkisi oldu.
+worthwhile | sıfat | zahmete değer | rewarding, valuable | Learning a second language is always worthwhile. | İkinci bir dil öğrenmek her zaman zahmete değer.
+absolutely | zarf | kesinlikle, tamamen | completely, utterly | Silence is absolutely necessary during the recording. | Kayıt sırasında sessizlik kesinlikle gereklidir.
+accept | fiil | kabul etmek | agree to, admit | The committee accepted the proposal without changes. | Komite öneriyi değişiklik yapmadan kabul etti.
+attributable to | kalıp | -e bağlanabilir, -den kaynaklanan | due to, caused by | Most of the errors were attributable to fatigue. | Hataların çoğu yorgunluktan kaynaklanıyordu.
+centre on | phrasal verb | -e odaklanmak, etrafında dönmek | focus on | The debate centred on the cost of housing. | Tartışma konut maliyetine odaklandı.
+charge with | phrasal verb | ile görevlendirmek; ile suçlamak | entrust with, accuse of | The agency is charged with protecting wildlife. | Kurum, yaban hayatını korumakla görevlidir.
+consist of | phrasal verb | -den oluşmak | be made up of, comprise | The human skeleton consists of 206 bones. | İnsan iskeleti 206 kemikten oluşur.
+credit with | phrasal verb | (bir başarıyı) birine atfetmek | attribute to | Al-Jazari is credited with inventing early automatic machines. | İlk otomatik makinelerin icadı Cezerî'ye atfedilir.
+determinant | isim | belirleyici etken | factor | Income is a key determinant of health. | Gelir, sağlığın temel belirleyicilerinden biridir.
+embark on | phrasal verb | (yeni, zor bir işe) girişmek | start, undertake | The university embarked on an ambitious building plan. | Üniversite iddialı bir yapı projesine girişti.
+end up with | phrasal verb | sonunda (bir şeyle) kalmak, elde etmek | finish with | Without a plan, you may end up with huge debts. | Plan yapmazsan sonunda büyük borçlarla kalabilirsin.
+endorse | fiil | desteklemek, onaylamak | support, approve | Several experts endorsed the new treatment. | Birkaç uzman yeni tedaviyi destekledi.
+engage in | phrasal verb | ile uğraşmak, -e katılmak | take part in | Dolphins engage in complex social play. | Yunuslar karmaşık sosyal oyunlar oynar.
+enquiry | isim | araştırma, soruşturma | investigation, inquiry | Scientific enquiry begins with a good question. | Bilimsel araştırma iyi bir soruyla başlar.
+evoke | fiil | (duygu, anı) uyandırmak | arouse, elicit | The smell of bread evokes memories of home. | Ekmek kokusu evle ilgili anıları uyandırır.
+excuse | isim | bahane, mazeret | pretext | Lack of time is a common excuse for not exercising. | Zaman yokluğu, spor yapmamak için yaygın bir bahanedir.
+extend | fiil | uzatmak; uzanmak | stretch, prolong | The mountain range extends across three countries. | Dağ sırası üç ülke boyunca uzanır.
+fluctuate | fiil | dalgalanmak, inip çıkmak | vary, change | Oil prices fluctuate throughout the year. | Petrol fiyatları yıl boyunca dalgalanır.
+get rid of | phrasal verb | -den kurtulmak | dispose of, eliminate | The body gets rid of toxins through the liver. | Vücut toksinlerden karaciğer aracılığıyla kurtulur.
+herald | fiil | müjdelemek, habercisi olmak | signal, announce | The invention heralded a new age of travel. | Bu icat, yeni bir seyahat çağının habercisi oldu.
+impressively | zarf | etkileyici biçimde | remarkably | The young pianist played impressively. | Genç piyanist etkileyici biçimde çaldı.
+incorporation | isim | dahil etme, bünyeye katma | inclusion, integration | The incorporation of music into therapy helps patients relax. | Müziğin terapiye dahil edilmesi hastaların rahatlamasına yardımcı olur.
+indicative of | kalıp | -in göstergesi olan | suggestive of | A sudden silence is often indicative of danger. | Ani bir sessizlik çoğu zaman tehlikenin göstergesidir.
+inextricably | zarf | ayrılmaz biçimde | inseparably | Culture and language are inextricably linked. | Kültür ve dil birbirine ayrılmaz biçimde bağlıdır.
+intensify | fiil | yoğunlaşmak, şiddetlen(dir)mek | strengthen, increase | The storm intensified during the night. | Fırtına gece boyunca şiddetlendi.
+intricately | zarf | karmaşık ve ince ayrıntılarla | elaborately | The doors were intricately carved by local artists. | Kapılar yerel sanatçılar tarafından ince ayrıntılarla oyulmuştu.
+jeopardy | isim | tehlike, risk | danger, peril | The strike put the whole project in jeopardy. | Grev tüm projeyi tehlikeye attı.
+lay down | phrasal verb | (kural) koymak, belirlemek | establish, set | The treaty laid down strict rules for fishing. | Antlaşma balıkçılık için katı kurallar koydu.
+participate in | phrasal verb | -e katılmak | take part in | Over 200 schools participated in the study. | Çalışmaya 200'den fazla okul katıldı.
+pass down | phrasal verb | kuşaktan kuşağa aktarmak | hand down | Folk songs are passed down orally. | Halk şarkıları sözlü olarak kuşaktan kuşağa aktarılır.
+perishable | sıfat | çabuk bozulan | easily spoiled | Perishable goods must be kept cold. | Çabuk bozulan ürünler soğukta tutulmalıdır.
+remote | sıfat | uzak, ücra | distant, isolated | Doctors rarely visit the remote villages. | Doktorlar ücra köylere nadiren gider.
+revitalise | fiil | canlandırmak | revive, renew | The festival revitalised the old town. | Festival eski kasabayı canlandırdı.
+rule out | phrasal verb | (ihtimali) elemek, dışlamak | exclude, eliminate | Police have ruled out an accident. | Polis kaza ihtimalini eledi.
+seek | fiil | aramak; çabalamak | look for, try | Many graduates seek jobs abroad. | Birçok mezun yurt dışında iş arıyor.
+set aside | phrasal verb | (para, zaman) ayırmak; bir kenara bırakmak | reserve, save | Set aside twenty minutes a day for reading. | Okumak için günde yirmi dakika ayır.
+surge | isim | ani artış, dalga | sudden increase, rise | A surge in demand caused power cuts. | Talepteki ani artış elektrik kesintilerine neden oldu.
+thoroughly | zarf | iyice, baştan sona | completely, carefully | Wash the vegetables thoroughly. | Sebzeleri iyice yıkayın.
+threshold | isim | eşik, sınır | limit, starting point | Some people have a high pain threshold. | Bazı insanların ağrı eşiği yüksektir.
+uninhabitable | sıfat | yaşanmaz | unlivable | Radiation made the town uninhabitable. | Radyasyon kasabayı yaşanmaz hâle getirdi.
+watch over | phrasal verb | gözetmek, korumak | guard, protect | Older elephants watch over the young. | Yaşlı filler yavruları gözetir.
+severely | zarf | şiddetle, ağır biçimde | seriously, badly | The church was severely damaged by fire. | Kilise yangında ağır biçimde zarar gördü.
+fluctuation | isim | dalgalanma | variation, change | Fluctuations in temperature damage the paintings. | Sıcaklık dalgalanmaları tablolara zarar verir.
+alter | fiil | değiştirmek | change, modify | Dams alter the natural flow of rivers. | Barajlar nehirlerin doğal akışını değiştirir.
+accessible | sıfat | erişilebilir | reachable, available | The museum is easily accessible by tram. | Müzeye tramvayla kolayca erişilebilir.
+adversely | zarf | olumsuz biçimde | negatively, unfavourably | Lack of rain adversely affected the crops. | Yağmur azlığı ekinleri olumsuz etkiledi.
+precaution | isim | önlem | safeguard | Take the usual precautions against sunburn. | Güneş yanığına karşı bilinen önlemleri alın.
+cut down on | phrasal verb | (tüketimi) azaltmak | reduce | We should cut down on single-use plastic. | Tek kullanımlık plastiği azaltmalıyız.
+put off | phrasal verb | ertelemek; caydırmak | postpone, discourage | We put off the trip until spring. | Geziyi ilkbahara erteledik.
+take over | phrasal verb | devralmak, ele geçirmek | assume control of | Robots may take over dangerous jobs. | Robotlar tehlikeli işleri devralabilir.
+turn down | phrasal verb | reddetmek; (ses, ısı) kısmak | reject, refuse | She turned down a better-paid job. | Daha yüksek maaşlı bir işi reddetti.
+elaborate | sıfat | ayrıntılı, özenle hazırlanmış | detailed, complex | The Egyptians built elaborate tombs. | Mısırlılar özenli mezarlar inşa etti.
+obstacle | isim | engel | barrier, hindrance | Language can be an obstacle to finding work. | Dil, iş bulmanın önünde bir engel olabilir.
+surpass | fiil | aşmak, geride bırakmak | exceed, outdo | Sales surpassed all expectations. | Satışlar tüm beklentileri aştı.
+incidentally | zarf | bu arada, tesadüfen | by the way, by chance | The cave was discovered incidentally by a shepherd. | Mağara bir çoban tarafından tesadüfen bulundu.
+mutually | zarf | karşılıklı olarak | reciprocally | The agreement was mutually beneficial. | Anlaşma karşılıklı olarak yararlıydı.
+violation | isim | ihlal | breach | Reading private letters is a violation of trust. | Özel mektupları okumak güvenin ihlalidir.
+call off | phrasal verb | iptal etmek | cancel | The match was called off because of fog. | Maç sis nedeniyle iptal edildi.
+conventionally | zarf | geleneksel olarak, alışıldığı üzere | traditionally | Conventionally, maps place north at the top. | Haritalarda alışıldığı üzere kuzey üsttedir.
+externally | zarf | dışarıdan, haricen | outwardly | The project is externally funded. | Proje dışarıdan finanse ediliyor.
+run out of | phrasal verb | (bir şeyi) tüketmek, bitirmek | use up | The climbers ran out of oxygen. | Dağcıların oksijeni bitti.
+suspiciously | zarf | şüpheli ya da kuşkulu biçimde | doubtfully | The two essays were suspiciously similar. | İki makale şüphe uyandıracak kadar benzerdi.
+eliminate | fiil | ortadan kaldırmak, elemek | remove, get rid of | Online banking has eliminated long queues. | İnternet bankacılığı uzun kuyrukları ortadan kaldırdı.
+gradually | zarf | yavaş yavaş, kademeli olarak | slowly, little by little | The lake is gradually drying up. | Göl yavaş yavaş kuruyor.
+reverse | fiil | tersine çevirmek | overturn, undo | The court reversed the decision. | Mahkeme kararı tersine çevirdi.
+tackle | fiil | (sorunu) ele almak, mücadele etmek | deal with, address | Governments must tackle child poverty. | Hükümetler çocuk yoksulluğuyla mücadele etmelidir.
+coincidentally | zarf | tesadüfen | by chance | Coincidentally, both inventors were born in 1847. | Tesadüfen iki mucit de 1847'de doğmuş.
+detrimental | sıfat | zararlı | harmful, damaging | Too much salt is detrimental to health. | Fazla tuz sağlığa zararlıdır.
+abandon | fiil | terk etmek, vazgeçmek | give up, desert | The crew abandoned the sinking ship. | Mürettebat batan gemiyi terk etti.
+incentive | isim | teşvik, özendirici unsur | motivation, encouragement | Tax cuts are an incentive to invest. | Vergi indirimleri yatırım için bir teşviktir.
+ambiguity | isim | belirsizlik, çok anlamlılık | vagueness, uncertainty | The ambiguity of the contract led to a court case. | Sözleşmedeki belirsizlik davaya yol açtı.
+justification | isim | haklı gerekçe | reason, grounds | There is no justification for violence. | Şiddetin haklı bir gerekçesi yoktur.
+promptly | zarf | hemen, vaktinde | immediately, quickly | The infection must be treated promptly. | Enfeksiyon hemen tedavi edilmelidir.
+do away with | phrasal verb | kaldırmak, son vermek | abolish, get rid of | Many schools have done away with uniforms. | Birçok okul üniformayı kaldırdı.
+elimination | isim | ortadan kaldırma, eleme | removal, eradication | The elimination of malaria is a global aim. | Sıtmanın ortadan kaldırılması küresel bir hedeftir.
+give away | phrasal verb | bedava vermek; (sırrı) ele vermek | donate, reveal | His accent gave away his origin. | Aksanı nereli olduğunu ele verdi.
+interfere with | phrasal verb | müdahale etmek, engel olmak | hinder, disrupt | Caffeine interferes with sleep. | Kafein uykuyu engeller.
+leave out | phrasal verb | dışarıda bırakmak, atlamak | omit, exclude | You left out an important detail. | Önemli bir ayrıntıyı atladın.
+make up | phrasal verb | oluşturmak; uydurmak; barışmak | constitute, invent | Immigrants make up a fifth of the population. | Göçmenler nüfusun beşte birini oluşturuyor.
+put on | phrasal verb | giymek; (kilo) almak; sahnelemek | wear, gain, stage | The students put on a play in English. | Öğrenciler İngilizce bir oyun sahneledi.
+suspend | fiil | askıya almak, geçici durdurmak | halt, postpone | Flights were suspended because of the ash cloud. | Kül bulutu nedeniyle uçuşlar askıya alındı.
+termination | isim | sona erdirme, fesih | ending | Both sides agreed on the termination of the contract. | İki taraf da sözleşmenin feshinde anlaştı.
+eventually | zarf | sonunda, nihayetinde | finally, in the end | The two companies eventually merged. | İki şirket sonunda birleşti.
+acquire | fiil | edinmek, kazanmak | obtain, gain | Children acquire language without formal lessons. | Çocuklar dili resmî ders almadan edinir.
+overcome | fiil | üstesinden gelmek | defeat, conquer | She overcame her fear of flying. | Uçma korkusunun üstesinden geldi.
+hazardous | sıfat | tehlikeli | dangerous, risky | Workers wear masks when handling hazardous waste. | İşçiler tehlikeli atıklarla uğraşırken maske takar.
+assumption | isim | varsayım | presumption, supposition | The plan is based on the assumption that prices will fall. | Plan, fiyatların düşeceği varsayımına dayanıyor.
+consistent | sıfat | tutarlı | steady, compatible | The findings are consistent with earlier research. | Bulgular önceki araştırmalarla tutarlı.
+reduction | isim | azalma, indirim | decrease, cut | A reduction in speed saves fuel. | Hızın azaltılması yakıt tasarrufu sağlar.
+deprivation | isim | yoksunluk | lack | Sleep deprivation slows our reactions. | Uyku yoksunluğu tepkilerimizi yavaşlatır.
+eradicate | fiil | kökünü kazımak, yok etmek | wipe out, eliminate | Smallpox was eradicated by 1980. | Çiçek hastalığının kökü 1980'e kadar kazındı.
+fragile | sıfat | kırılgan | delicate, breakable | The desert has a fragile ecosystem. | Çölün kırılgan bir ekosistemi var.
+steadily | zarf | istikrarlı biçimde | constantly, gradually | The population has grown steadily since 1950. | Nüfus 1950'den beri istikrarlı biçimde arttı.
+susceptible | sıfat | yatkın, kolay etkilenen | vulnerable, prone | Young plants are susceptible to frost. | Genç bitkiler dondan kolay etkilenir.
+convenience | isim | kolaylık, rahatlık | ease, comfort | People pay more for the convenience of home delivery. | İnsanlar eve teslim kolaylığı için daha fazla ödüyor.
+exceed | fiil | aşmak, geçmek | surpass, go beyond | Do not exceed the recommended dose. | Önerilen dozu aşmayın.
+suspension | isim | askıya alma, durdurma | interruption | The scandal led to the suspension of two players. | Skandal iki oyuncunun kadro dışı kalmasına yol açtı.
+dependence | isim | bağımlılık | reliance | Europe wants to reduce its dependence on imported gas. | Avrupa ithal gaza bağımlılığını azaltmak istiyor.
+impair | fiil | bozmak, zayıflatmak | damage, weaken | Alcohol impairs judgement. | Alkol muhakemeyi bozar.
+restriction | isim | kısıtlama | limitation, constraint | Travel restrictions were lifted in May. | Seyahat kısıtlamaları mayısta kaldırıldı.
+subtle | sıfat | ince, güç fark edilen | slight, delicate | There is a subtle difference between the two sounds. | İki ses arasında ince bir fark var.
+fulfil | fiil | yerine getirmek, gerçekleştirmek | accomplish, satisfy | She fulfilled her dream of becoming a pilot. | Pilot olma hayalini gerçekleştirdi.
+inferiority | isim | aşağı olma, aşağılık duygusu | lower status | Constant comparison creates a sense of inferiority. | Sürekli kıyaslama aşağılık duygusu yaratır.
+peculiar | sıfat | tuhaf; -e özgü | strange, unique | The custom is peculiar to this region. | Bu gelenek bu bölgeye özgüdür.
+proportion | isim | oran, orantı | ratio, share | A large proportion of the budget goes to defence. | Bütçenin büyük bir oranı savunmaya gidiyor.
+undermine | fiil | zayıflatmak, sarsmak | weaken, damage | Lies undermine public trust. | Yalanlar kamuoyunun güvenini sarsar.
+abandonment | isim | terk etme, bırakma | desertion | War led to the abandonment of many villages. | Savaş birçok köyün terk edilmesine yol açtı.
+arguably | zarf | tartışmaya açık olsa da, belki de | possibly | He is arguably the greatest poet of his age. | Belki de çağının en büyük şairidir.
+compulsion | isim | zorlama; karşı konulmaz istek | obligation, urge | He felt a compulsion to check his phone. | Telefonuna bakmak için karşı konulmaz bir istek duydu.
+deteriorate | fiil | bozulmak, kötüleşmek | worsen, decline | His eyesight deteriorated after the accident. | Kazadan sonra görme yetisi kötüleşti.
+redundant | sıfat | gereksiz, fazlalık | unnecessary, superfluous | Delete any redundant words from your essay. | Yazınızdan gereksiz kelimeleri silin.
+reluctance | isim | isteksizlik | unwillingness | His reluctance to speak was obvious. | Konuşmaktaki isteksizliği belliydi.
+retention | isim | akılda tutma; muhafaza | keeping, preservation | Regular review improves the retention of new words. | Düzenli tekrar, yeni kelimelerin akılda kalmasını artırır.
+temporarily | zarf | geçici olarak | briefly, for the time being | The road is temporarily closed. | Yol geçici olarak kapalı.
+vigorous | sıfat | dinç, gayretli, kuvvetli | energetic, strong | Vigorous exercise raises the heart rate. | Kuvvetli egzersiz kalp atışını hızlandırır.
+applicable | sıfat | uygulanabilir, geçerli | relevant, appropriate | The discount is not applicable to books. | İndirim kitaplar için geçerli değil.
+desperately | zarf | umutsuzca, çaresizce; çok fazla | urgently, badly | The hospital desperately needs new equipment. | Hastanenin yeni ekipmana çok fazla ihtiyacı var.
+disruption | isim | aksama, kesinti | disturbance, interruption | The strike caused serious disruption to train services. | Grev, tren seferlerinde ciddi aksamalara yol açtı.
+distinction | isim | ayrım, fark; üstünlük | difference | The law makes a clear distinction between the two crimes. | Yasa iki suç arasında net bir ayrım yapar.
+evacuation | isim | tahliye | removal, clearance | The fire alarm led to the evacuation of the building. | Yangın alarmı binanın tahliyesine yol açtı.
+implicit | sıfat | örtük, ima edilen | implied, unspoken | There was an implicit criticism in his words. | Sözlerinde örtük bir eleştiri vardı.
+jointly | zarf | ortaklaşa, birlikte | together, collectively | The bridge was jointly built by two countries. | Köprü iki ülke tarafından ortaklaşa yapıldı.
+vague | sıfat | belirsiz, muğlak | unclear, imprecise | He gave only a vague answer. | Yalnızca muğlak bir cevap verdi.
+withdraw | fiil | geri çekmek, çekilmek | pull out, remove | The army withdrew from the city. | Ordu şehirden çekildi.
+adjustment | isim | ayarlama, uyum | modification, adaptation | The engine needs a small adjustment. | Motorun küçük bir ayara ihtiyacı var.
+contradict | fiil | çelişmek, yalanlamak | conflict with, deny | The witness contradicted her earlier statement. | Tanık önceki ifadesiyle çelişti.
+corruption | isim | yolsuzluk; bozulma | dishonesty, fraud | The mayor promised to fight corruption. | Belediye başkanı yolsuzlukla mücadele sözü verdi.
+debatable | sıfat | tartışmaya açık | questionable, arguable | Whether the policy worked is debatable. | Politikanın işe yarayıp yaramadığı tartışmaya açık.
+dedication | isim | adanmışlık, özveri | commitment, devotion | The nurses were praised for their dedication. | Hemşireler özverileri için övüldü.
+dispose of | phrasal verb | elden çıkarmak, atmak | get rid of, throw away | Dispose of old batteries safely. | Eski pilleri güvenli biçimde atın.
+entitle | fiil | hak tanımak; başlık vermek | authorise, name | The card entitles you to free entry. | Kart size ücretsiz giriş hakkı tanır.
+exhaustion | isim | tükenme, bitkinlik | fatigue, tiredness | The runner collapsed from exhaustion. | Koşucu bitkinlikten yere yığıldı.
+fall behind | phrasal verb | geride kalmak | lag behind | Pupils who miss lessons quickly fall behind. | Dersleri kaçıran öğrenciler çabuk geride kalır.
+get along with | phrasal verb | ile iyi geçinmek | be on good terms with | Cats rarely get along with strangers. | Kediler yabancılarla nadiren iyi geçinir.
+get away with | phrasal verb | (yaptığının) cezasız kalması | escape punishment for | Nobody should get away with cheating. | Kopya çekmek kimsenin yanına kalmamalı.
+give in | phrasal verb | boyun eğmek, pes etmek | surrender, yield | The government gave in to public pressure. | Hükümet kamuoyu baskısına boyun eğdi.
+hindrance | isim | engel | obstacle, barrier | Poor roads are a hindrance to trade. | Kötü yollar ticaretin önünde bir engeldir.
+initiate | fiil | başlatmak | start, launch | The school initiated a recycling programme. | Okul bir geri dönüşüm programı başlattı.
+make out | phrasal verb | (güçlükle) seçmek, anlamak | discern, understand | I could barely make out the number plate. | Plakayı zar zor seçebildim.
+obligation | isim | yükümlülük | duty, responsibility | Employers have an obligation to protect their staff. | İşverenlerin çalışanlarını koruma yükümlülüğü vardır.
+prevail over | phrasal verb | -e üstün gelmek | overcome, triumph over | Reason finally prevailed over anger. | Sonunda akıl öfkeye üstün geldi.
+recklessly | zarf | pervasızca, dikkatsizce | carelessly | He spent the money recklessly. | Parayı pervasızca harcadı.
+restrain | fiil | dizginlemek, engel olmak | hold back, control | He could not restrain his anger. | Öfkesini dizginleyemedi.
+take off | phrasal verb | havalanmak; çıkarmak; hızla başarı kazanmak | depart, remove, succeed | Her career took off after the prize. | Kariyeri ödülden sonra hızla yükseldi.
+urgency | isim | aciliyet | necessity, pressure | The report stressed the urgency of the problem. | Rapor sorunun aciliyetini vurguladı.
+work out | phrasal verb | çözmek; hesaplamak; egzersiz yapmak | solve, calculate, exercise | They worked out the total cost together. | Toplam maliyeti birlikte hesapladılar.
+deficiency | isim | eksiklik | lack, shortage | Vitamin C deficiency causes tiredness. | C vitamini eksikliği yorgunluğa neden olur.
+outcome | isim | sonuç | result, consequence | The outcome of the vote surprised everyone. | Oylamanın sonucu herkesi şaşırttı.
+insight | isim | içgörü, derin kavrayış | understanding | The diary offers insight into life at sea. | Günlük, denizdeki yaşama dair içgörü sunuyor.
+prominent | sıfat | önde gelen; göze çarpan | leading, noticeable | A prominent historian wrote the introduction. | Önsözü önde gelen bir tarihçi yazdı.
+acknowledge | fiil | kabul etmek, tanımak | admit, recognise | The company acknowledged its mistake. | Şirket hatasını kabul etti.
+misleading | sıfat | yanıltıcı | deceptive | The graph gives a misleading picture of growth. | Grafik büyümeyle ilgili yanıltıcı bir tablo çiziyor.
+substantial | sıfat | önemli miktarda, kayda değer | considerable, large | The museum received a substantial donation. | Müze önemli miktarda bağış aldı.
+identical | sıfat | tıpatıp aynı | the same, alike | The twins wear identical coats. | İkizler tıpatıp aynı paltoları giyiyor.
+virtually | zarf | neredeyse, hemen hemen | almost, nearly | The disease has virtually disappeared. | Hastalık neredeyse ortadan kalktı.
+acquisition | isim | edinim, kazanım | gaining, obtaining | Vocabulary acquisition takes time. | Kelime edinimi zaman alır.
+equivalent | sıfat | eşdeğer, denk | equal, identical | One mile is equivalent to 1.6 kilometres. | Bir mil 1,6 kilometreye denktir.
+facilitate | fiil | kolaylaştırmak | ease, make easier | Good maps facilitate navigation. | İyi haritalar yön bulmayı kolaylaştırır.
+insufficient | sıfat | yetersiz | inadequate, lacking | There was insufficient light for the photograph. | Fotoğraf için ışık yetersizdi.
+irreversible | sıfat | geri döndürülemez | permanent | The disease causes irreversible damage to the lungs. | Hastalık akciğerlerde geri döndürülemez hasar yaratır.
+predictable | sıfat | tahmin edilebilir | foreseeable, expected | The plot of the film is too predictable. | Filmin konusu fazla tahmin edilebilir.
+relevant | sıfat | ilgili, konuyla bağlantılı | related, pertinent | Include only relevant information. | Yalnızca konuyla ilgili bilgileri ekleyin.
+speculation | isim | spekülasyon, varsayım | guesswork, conjecture | There is much speculation about his health. | Sağlığı hakkında çok spekülasyon var.
+unprecedented | sıfat | eşi görülmemiş | unparalleled, exceptional | The team enjoyed unprecedented success. | Ekip eşi görülmemiş bir başarı yakaladı.
+indispensable | sıfat | vazgeçilmez | essential, vital | Bees are indispensable to agriculture. | Arılar tarım için vazgeçilmezdir.
+intact | sıfat | bozulmamış, sağlam | undamaged, whole | The vase was found completely intact. | Vazo tamamen sağlam bulundu.
+accumulate | fiil | birik(tir)mek | gather, collect | Dust accumulates quickly in empty rooms. | Boş odalarda toz çabuk birikir.
+compromise | isim | uzlaşma, ödün | agreement, concession | After hours of talks, they reached a compromise. | Saatler süren görüşmelerden sonra uzlaşmaya vardılar.
+deliberately | zarf | kasten, bilerek | intentionally, on purpose | The fire was started deliberately. | Yangın kasten çıkarıldı.
+intentionally | zarf | kasıtlı olarak | deliberately, on purpose | The author intentionally left the question open. | Yazar soruyu kasıtlı olarak yanıtsız bıraktı.
+simultaneously | zarf | aynı anda | at the same time | The show was broadcast simultaneously in ten countries. | Program on ülkede aynı anda yayımlandı.
+undoubtedly | zarf | kuşkusuz | certainly, without doubt | Penicillin has undoubtedly saved millions. | Penisilin kuşkusuz milyonları kurtardı.
+disparity | isim | eşitsizlik, farklılık | inequality, gap | The disparity between rich and poor is growing. | Zengin ile yoksul arasındaki uçurum büyüyor.
+drastically | zarf | büyük ölçüde, köklü biçimde | dramatically, radically | The company drastically reduced its staff. | Şirket personelini büyük ölçüde azalttı.
+empirical | sıfat | deneysel, gözleme dayalı | experimental, observed | There is little empirical support for the claim. | İddia için çok az deneysel destek var.
+notorious | sıfat | kötü şöhretli | infamous | The city was once notorious for its air pollution. | Şehir bir zamanlar hava kirliliğiyle kötü ün salmıştı.
+proximity | isim | yakınlık | closeness, nearness | The hotel's proximity to the airport is an advantage. | Otelin havaalanına yakınlığı bir avantajdır.
+subsequently | zarf | sonradan, ardından | later, afterwards | He was arrested and subsequently released. | Tutuklandı ve ardından serbest bırakıldı.
+tedious | sıfat | sıkıcı, yorucu | boring, monotonous | Data entry is a tedious job. | Veri girişi sıkıcı bir iştir.
+comprehensible | sıfat | anlaşılır | understandable, clear | The manual is written in comprehensible language. | Kılavuz anlaşılır bir dille yazılmış.
+contradiction | isim | çelişki | inconsistency, conflict | There is a contradiction between his words and actions. | Sözleri ile davranışları arasında çelişki var.
+deduction | isim | çıkarım; kesinti | inference, subtraction | The detective solved the case by simple deduction. | Dedektif davayı basit bir çıkarımla çözdü.
+deviation | isim | sapma | departure, variation | Any deviation from the route wastes fuel. | Rotadan her sapma yakıt israfıdır.
+explicit | sıfat | açık, net ifade edilmiş | clear, direct | The doctor gave explicit instructions. | Doktor açık talimatlar verdi.
+impartially | zarf | tarafsızca | fairly, objectively | A judge must act impartially. | Bir yargıç tarafsız davranmalıdır.
+inheritance | isim | miras; kalıtım | legacy, heritage | The brothers argued over their inheritance. | Kardeşler miras yüzünden tartıştı.
+offensive | sıfat | kırıcı, saldırgan | insulting, rude | The advert was withdrawn because it was offensive. | Reklam kırıcı olduğu için geri çekildi.
+retrieve | fiil | geri almak, geri getirmek | recover, regain | Divers retrieved coins from the wreck. | Dalgıçlar batıktan sikkeler çıkardı.
+scarcely | zarf | neredeyse hiç, güçlükle | hardly, barely | There was scarcely any food left. | Neredeyse hiç yiyecek kalmamıştı.
+transition | isim | geçiş | change, shift | The transition to renewable energy will be costly. | Yenilenebilir enerjiye geçiş maliyetli olacak.
+abide by | phrasal verb | (kurala) uymak | comply with, obey | All players must abide by the rules. | Tüm oyuncular kurallara uymalıdır.
+abruptly | zarf | aniden, birdenbire | suddenly | The meeting ended abruptly. | Toplantı aniden sona erdi.
+adherence | isim | bağlılık, uyma | compliance, devotion | Strict adherence to the diet is necessary. | Diyete sıkı sıkıya uymak gereklidir.
+aggravate | fiil | kötüleştirmek, ağırlaştırmak | worsen, exacerbate | Cold air can aggravate asthma. | Soğuk hava astımı kötüleştirebilir.
+ambiguous | sıfat | belirsiz, iki anlamlı | unclear, vague | The ending of the film is deliberately ambiguous. | Filmin sonu bilerek belirsiz bırakılmış.
+arbitrarily | zarf | keyfî olarak, rastgele | randomly | The borders were drawn arbitrarily. | Sınırlar keyfî olarak çizildi.
+arduous | sıfat | meşakkatli, çok zor | difficult, exhausting | The pilgrims completed an arduous journey. | Hacılar meşakkatli bir yolculuğu tamamladı.
+comply with | phrasal verb | -e uymak, riayet etmek | abide by, obey | Factories must comply with the new standards. | Fabrikalar yeni standartlara uymak zorundadır.
+constraint | isim | kısıtlama, sınırlama | restriction, limitation | Budget constraints delayed the project. | Bütçe kısıtlamaları projeyi geciktirdi.
+contaminate | fiil | kirletmek, bulaştırmak | pollute | Chemicals contaminated the river. | Kimyasallar nehri kirletti.
+convincingly | zarf | ikna edici biçimde | persuasively | She argued convincingly for a new library. | Yeni bir kütüphane için ikna edici biçimde savunma yaptı.
+derive from | phrasal verb | -den türemek, kaynaklanmak | come from, originate from | Many English words derive from Latin. | Birçok İngilizce kelime Latinceden türemiştir.
+designate | fiil | belirlemek, atamak | appoint, assign | The area was designated a national park. | Bölge millî park olarak belirlendi.
+differentiate | fiil | ayırt etmek | distinguish | Infants can differentiate between voices. | Bebekler sesleri ayırt edebilir.
+disperse | fiil | dağıtmak, yaymak | scatter, spread | The wind disperses the seeds. | Rüzgâr tohumları dağıtır.
+distortion | isim | çarpıtma, bozulma | misrepresentation | The article is a distortion of the facts. | Yazı gerçeklerin çarpıtılmasıdır.
+dubious | sıfat | şüpheli, kuşkulu | doubtful, questionable | The website makes dubious health claims. | Site, sağlıkla ilgili şüpheli iddialarda bulunuyor.
+eligible | sıfat | uygun, hak sahibi | qualified, entitled | Students are eligible for a discount. | Öğrenciler indirimden yararlanabilir.
+enforce | fiil | (yasa) uygulamak, yürürlüğe koymak | impose, implement | The ban is difficult to enforce. | Yasağı uygulamak zor.
+envisage | fiil | öngörmek, hayal etmek | imagine, foresee | The plan envisages a car-free centre. | Plan, araçsız bir şehir merkezi öngörüyor.
+erroneously | zarf | yanlışlıkla, hatalı olarak | mistakenly, wrongly | The painting was erroneously attributed to Raphael. | Tablo hatalı olarak Raffaello'ya atfedildi.
+escalate | fiil | tırmanmak, şiddetlenmek | intensify, rise | The argument quickly escalated into a fight. | Tartışma hızla kavgaya dönüştü.
+exemption | isim | muafiyet | immunity, exception | Charities enjoy an exemption from this tax. | Hayır kurumları bu vergiden muaftır.
+fall back on | phrasal verb | (zor durumda) -e başvurmak | resort to, rely on | We had savings to fall back on. | Zor durumda başvuracak birikimimiz vardı.
+fatally | zarf | ölümcül biçimde | mortally | Two soldiers were fatally wounded. | İki asker ölümcül biçimde yaralandı.
+hamper | fiil | engellemek, zorlaştırmak | hinder, impede | Fog hampered the search for survivors. | Sis, kurtulanların aranmasını zorlaştırdı.
+hostile | sıfat | düşmanca, saldırgan | unfriendly, aggressive | The speaker faced a hostile audience. | Konuşmacı düşmanca bir dinleyici kitlesiyle karşılaştı.
+implementation | isim | uygulama, hayata geçirme | execution, application | The implementation of the plan took two years. | Planın uygulanması iki yıl sürdü.
+inexplicable | sıfat | açıklanamaz | mysterious, unexplainable | The plane's disappearance remains inexplicable. | Uçağın kayboluşu hâlâ açıklanamıyor.
+jeopardise | fiil | tehlikeye atmak | endanger, threaten | One mistake could jeopardise the peace talks. | Tek bir hata barış görüşmelerini tehlikeye atabilir.
+liability | isim | yükümlülük, sorumluluk; dezavantaj | responsibility, disadvantage | The firm accepted liability for the accident. | Şirket kazanın sorumluluğunu kabul etti.
+look down on | phrasal verb | hor görmek, küçümsemek | despise, scorn | Critics once looked down on comic books. | Eleştirmenler bir zamanlar çizgi romanları küçümserdi.
+look up to | phrasal verb | hayranlık duymak, örnek almak | admire, respect | Many young players look up to him. | Birçok genç oyuncu ona hayranlık duyar.
+negligible | sıfat | yok denecek kadar az | insignificant, tiny | The risk to humans is negligible. | İnsanlar için risk yok denecek kadar az.
+postpone | fiil | ertelemek | put off, delay | The concert was postponed until June. | Konser hazirana ertelendi.
+ramification | isim | (dolaylı, karmaşık) sonuç | consequence | The ruling has serious legal ramifications. | Kararın ciddi hukuki sonuçları var.
+refrain from | phrasal verb | -den kaçınmak, uzak durmak | avoid, abstain from | Please refrain from using flash. | Lütfen flaş kullanmaktan kaçının.
+reminiscent of | kalıp | -i andıran | suggestive of | The melody is reminiscent of old folk songs. | Ezgi eski halk şarkılarını andırıyor.
+resign | fiil | istifa etmek | step down, quit | The director resigned after the scandal. | Müdür skandaldan sonra istifa etti.
+retain | fiil | korumak, elinde tutmak | keep, preserve | The house has retained its original character. | Ev özgün karakterini korumuş.
+stand up to | phrasal verb | -e karşı koymak, direnmek | resist, confront | The villagers stood up to the company. | Köylüler şirkete karşı koydu.
+substitute for | phrasal verb | yerine geçmek, yerine koymak | replace | Honey can substitute for sugar in this recipe. | Bu tarifte şekerin yerine bal kullanılabilir.
+suppression | isim | bastırma | repression, control | The suppression of the revolt was brutal. | İsyanın bastırılması acımasız oldu.
+verify | fiil | doğrulamak | confirm, check | Journalists must verify their sources. | Gazeteciler kaynaklarını doğrulamalıdır.
+violate | fiil | ihlal etmek | break, breach | The company violated safety rules. | Şirket güvenlik kurallarını ihlal etti.
+reluctant | sıfat | isteksiz, gönülsüz | unwilling, hesitant | Banks are reluctant to lend to small firms. | Bankalar küçük şirketlere borç vermekte isteksiz.
+compensate for | phrasal verb | telafi etmek | make up for | Higher sales compensated for the lower price. | Daha yüksek satışlar düşük fiyatı telafi etti.
+indifferent | sıfat | kayıtsız, ilgisiz | uninterested, unconcerned | Voters seem indifferent to the scandal. | Seçmenler skandala kayıtsız görünüyor.
+persistent | sıfat | ısrarcı, sürekli | constant, continuing | A persistent cough should not be ignored. | Sürekli öksürük göz ardı edilmemelidir.

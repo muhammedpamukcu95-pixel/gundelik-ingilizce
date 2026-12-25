@@ -41,6 +41,8 @@ export default defineConfig({
         globIgnores: ['ort/**'],
         maximumFileSizeToCacheInBytes: 30 * 1024 * 1024,
         navigateFallback: 'index.html',
+        // The new MPenG lives in a folder of this site and has its own service worker.
+        navigateFallbackDenylist: [/\/mpeng(\/|$)/],
         clientsClaim: true,
         skipWaiting: true,
         runtimeCaching: [

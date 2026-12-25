@@ -1,0 +1,97 @@
+# = id | konu | seviye | başlık | karşıdaki. Satırlar: kişi: İngilizce = Türkçe. Özgün: MPenG, CC BY 4.0.
+
+= cafe-05 | Kafe ve restoran | B1 | Yanlış gelen sipariş | Garson
+Sen: Excuse me, I think there's been a mix-up. = Affedersiniz, sanırım bir karışıklık olmuş.
+O: Oh no, what's wrong? = Eyvah, sorun nedir?
+Sen: I ordered the veggie burger, not the beef one. = Dana burger değil, sebzeli burger sipariş etmiştim.
+O: I'm so sorry about that. I'll take it back right away. = Çok özür dilerim. Hemen geri götürüyorum.
+Sen: Thanks. How long will it take? = Teşekkürler. Ne kadar sürer?
+O: About ten minutes. And your drink is on the house today. = Yaklaşık on dakika. Bugün içeceğiniz de bizden.
+Sen: Oh, that's very kind of you. = Ah, çok naziksiniz.
+O: Again, sorry for the trouble. = Tekrar, rahatsızlık için özür dileriz.
+
+= transit-07 | Yol ve ulaşım | B1 | Tren rötarı | İstasyon görevlisi
+Sen: Hi, is the 8:15 to Boston on time? = Merhaba, 8:15 Boston treni zamanında mı?
+O: I'm afraid it's delayed by forty minutes. = Maalesef kırk dakika rötarlı.
+Sen: Forty minutes? I'll miss my meeting. = Kırk dakika mı? Toplantımı kaçıracağım.
+O: There's an express at 8:30, but it's more expensive. = 8:30'da bir ekspres var ama daha pahalı.
+Sen: And if I miss that one too, when's the next one? = Peki onu da kaçırırsam, bir sonraki ne zaman?
+O: Every half hour, but they're all full during rush hour. = Yarım saatte bir, ama yoğun saatte hepsi dolu.
+Sen: OK, I'll take the express. Can I change my ticket here? = Tamam, ekspresi alayım. Biletimi burada değiştirebilir miyim?
+O: Yes, it's a ten-dollar difference. = Evet, on dolar fark var.
+
+= shopping-05 | Alışveriş | B1 | İade | Mağaza görevlisi
+Sen: Hi, I'd like to return this. It doesn't fit. = Merhaba, bunu iade etmek istiyorum. Olmadı.
+O: Sure. Do you have the receipt? = Tabii. Fişiniz var mı?
+Sen: I'm afraid I lost it. = Maalesef kaybettim.
+O: Without a receipt, I can't give you a refund, but I can give you store credit. = Fiş olmadan para iadesi yapamam ama mağaza kredisi verebilirim.
+Sen: Hmm. What if I find the receipt later? Can I get a refund then? = Hımm. Fişi sonra bulursam para iadesi alabilir miyim?
+O: Yes, within thirty days of purchase. = Evet, satın alma tarihinden itibaren otuz gün içinde.
+Sen: OK, I'll look for it at home and come back. = Tamam, evde arayıp geri gelirim.
+
+= phone-04 | Telefon | B1 | Randevu değiştirmek | Diş kliniği resepsiyonu
+Sen: Hi, this is Ali Demir. I have an appointment tomorrow at ten. = Merhaba, ben Ali Demir. Yarın saat onda randevum var.
+O: Yes, I see it. How can I help? = Evet, görüyorum. Nasıl yardımcı olabilirim?
+Sen: I'm sorry, something came up at work. Can I reschedule? = Kusura bakmayın, iş yerinde bir şey çıktı. Randevumu başka zamana alabilir miyim?
+O: No problem. We have Thursday at two or Monday at nine. = Sorun değil. Perşembe saat iki ya da pazartesi saat dokuz var.
+Sen: Monday at nine works for me. = Pazartesi dokuz bana uyar.
+O: Done. You'll get a text reminder the day before. = Tamamdır. Bir gün önce hatırlatma mesajı alacaksınız.
+Sen: Perfect. Sorry again for the short notice. = Harika. Son dakika haber verdiğim için tekrar kusura bakmayın.
+
+= work-03 | İş ve toplantı | B1 | Toplantı saatini değiştirmek | Müdür Karen
+Sen: Hi Karen, could we push back our meeting today? = Merhaba Karen, bugünkü toplantımızı biraz erteleyebilir miyiz?
+O: Sure. What's going on? = Tabii. Ne oldu?
+Sen: A client call came up at two. How about four o'clock? Does that work for you? = Saat ikide bir müşteri görüşmesi çıktı. Saat dört nasıl? Size uyar mı?
+O: Four works for me. = Dört bana uyar.
+Sen: Thanks. I'll send an updated invite. = Teşekkürler. Güncel bir davet gönderirim.
+O: And the report you mentioned, can you bring it? = Bahsettiğin raporu da getirebilir misin?
+Sen: It's almost done. Is it OK if I send it tomorrow morning? = Neredeyse bitti. Yarın sabah göndersem olur mu?
+O: No rush. Tomorrow is fine. = Acelesi yok. Yarın olur.
+
+= social-04 | Arkadaş sohbeti | B1 | Daveti nazikçe reddetmek | İş arkadaşın Mia
+O: We're going for drinks after work. Want to come? = İş çıkışı bir şeyler içmeye gidiyoruz. Gelmek ister misin?
+Sen: I'd love to, but I can't make it tonight. = Çok isterdim ama bu akşam gelemeyeceğim.
+O: Oh, that's too bad. = Ah, ne yazık.
+Sen: I promised to help my sister move. Can I take a rain check? = Kız kardeşime taşınmada yardım edeceğime söz verdim. Başka bir zamana bırakabilir miyiz?
+O: Of course! How about next Friday? = Tabii ki! Gelecek cumaya ne dersin?
+Sen: Sounds good. Have fun tonight! = Olur. Bu akşam iyi eğlenceler!
+
+= health-03 | Sağlık | B1 | Doktordan randevu almak | Klinik resepsiyonu (telefonda)
+Sen: Hi, I'd like to make an appointment. I'm a new patient. = Merhaba, randevu almak istiyorum. Yeni hastayım.
+O: Welcome. What's the reason for your visit? = Hoş geldiniz. Ziyaretinizin sebebi nedir?
+Sen: Just a general check-up. What's the earliest appointment you have? = Sadece genel bir kontrol. En erken randevunuz ne zaman?
+O: The earliest is next Wednesday at 9:30. = En erken önümüzdeki çarşamba 9:30.
+Sen: Nothing sooner? = Daha erken yok mu?
+O: Not for new patients, sorry. But we take walk-ins on Saturday mornings. = Yeni hastalar için yok, kusura bakmayın. Ama cumartesi sabahları randevusuz hasta kabul ediyoruz.
+Sen: OK, I'll take Wednesday. = Tamam, çarşambayı alayım.
+
+= travel-02 | Otel ve seyahat | B1 | Odada sorun | Resepsiyonist (telefonda)
+Sen: Hi, this is room 412. The air conditioning isn't working. = Merhaba, 412 numaralı odadan arıyorum. Klima çalışmıyor.
+O: I'm sorry about that. Have you tried the remote on the wall? = Bunun için üzgünüm. Duvardaki kumandayı denediniz mi?
+Sen: Yes, nothing happens. It's really hot in here. = Evet, hiçbir şey olmuyor. Burası gerçekten çok sıcak.
+O: I'll send someone up right away. = Hemen birini yukarı gönderiyorum.
+Sen: Thank you. And if they can't fix it, could I move to another room? = Teşekkürler. Tamir edemezlerse başka bir odaya geçebilir miyim?
+O: Of course. We have a room free on the fifth floor if you need it. = Elbette. İhtiyacınız olursa beşinci katta boş bir odamız var.
+Sen: Perfect. Thanks for your help. = Harika. Yardımınız için teşekkürler.
+
+= work-07 | İş ve toplantı | B2 | Proje güncellemesi | Müdür Karen
+Sen: Karen, just a heads-up: the website launch is a bit behind schedule. = Karen, önceden haber vereyim: web sitesi lansmanı planın biraz gerisinde.
+O: How far behind? = Ne kadar geride?
+Sen: About a week. The developers found some bugs during testing. = Yaklaşık bir hafta. Yazılımcılar test sırasında bazı hatalar buldu.
+O: Is everything else on track? = Geri kalan her şey yolunda mı?
+Sen: Yes, the design and content are ready. = Evet, tasarım ve içerik hazır.
+O: OK. Please loop in the marketing team so they can change their plans. = Tamam. Planlarını değiştirebilmeleri için pazarlama ekibini de haberdar et.
+Sen: Will do. I'll email them today. = Olur. Bugün onlara e-posta atarım.
+O: Thanks. And keep me posted. = Teşekkürler. Gelişmelerden beni haberdar et.
+
+= culture-04 | Arkadaş sohbeti | B2 | Seyahat anısı | Yeni tanıştığın Ben
+O: So, have you travelled much? = Peki, çok seyahat ettin mi?
+Sen: A bit. The best trip was Japan last spring. It was a once-in-a-lifetime experience. = Biraz. En iyisi geçen bahar Japonya'ydı. Hayatta bir kez yaşanacak bir deneyimdi.
+O: Wow. Was it a big culture shock? = Vay. Büyük bir kültür şoku oldu mu?
+Sen: Totally. Everything is so quiet and organised. Nobody talks on the train. = Kesinlikle. Her şey çok sessiz ve düzenli. Trende kimse konuşmuyor.
+O: I've heard that. And the food? = Bunu duymuştum. Peki yemekler?
+Sen: Incredible. But my favourite place wasn't Tokyo. It was a tiny mountain village. = İnanılmaz. Ama en sevdiğim yer Tokyo değildi. Küçücük bir dağ köyüydü.
+O: How did you find it? = Onu nasıl buldun?
+Sen: A local recommended it. It's a real hidden gem, no tourists, just hot springs and forests. = Bir yerli önerdi. Gerçek bir saklı cennet, turist yok, sadece kaplıcalar ve ormanlar.
+O: That sounds like the kind of place I'd love. = Tam seveceğim türden bir yer gibi görünüyor.
+Sen: I'll send you the name. Just don't tell too many people! = Sana adını gönderirim. Sadece çok kişiye söyleme!

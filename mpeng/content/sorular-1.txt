@@ -1,0 +1,295 @@
+# Deneme 1, soru 1-42. Özgün metin: MPenG, CC BY 4.0.
+# @ tip | P metin | Q soru | + doğru şık | açıklama | - yanlış şık | açıklama. Şıkların yeri derlemede karıştırılır.
+
+@ kelime
+Q Because the region depends on a single river for its drinking water, even a short drought can lead to a serious ---- of clean water.
++ shortage | kıtlık, eksiklik. Tek nehre bağlı bir bölgede kuraklık suyu azaltır.
+- abundance | bolluk. Kuraklığın sonucu bunun tam tersidir.
+- permission | izin. Suyla birlikte anlam kurmaz.
+- duration | süre. Suyun değil, olayın süresi olur.
+- density | yoğunluk. Kuraklıkla neden-sonuç bağı kurmaz.
+
+Q The committee found the evidence too ---- to support any firm conclusion, so it asked for further tests.
++ ambiguous | belirsiz, iki anlama gelebilen. Kesin sonuç çıkmadığı için yeni test isteniyor.
+- persuasive | ikna edici. Kanıt ikna edici olsaydı yeni test gerekmezdi.
+- abundant | bol. Kanıtın bolluğu sonuca varmayı engellemez.
+- contemporary | çağdaş. Kanıtın yeniliği sorun olarak gösterilmiyor.
+- generous | cömert. Kanıt için kullanılmaz.
+
+Q The two studies were carried out ----, yet they reached almost exactly the same result, which made the finding more convincing.
++ independently | birbirinden bağımsız olarak. Ayrı ayrı yapılıp aynı sonuca varmaları bulguyu güçlendirir.
+- reluctantly | isteksizce. Sonucun inandırıcılığını artırmaz.
+- temporarily | geçici olarak. “yet” ile kurulan karşıtlığa uymaz.
+- excessively | aşırı derecede. Çalışma yürütmek için kullanılmaz.
+- accidentally | kazara. Kazara yapılan çalışma inandırıcılık katmaz.
+
+Q Engineers had to ---- the old bridge with steel supports so that it could carry modern traffic.
++ reinforce | güçlendirmek. Çelik destek köprüyü daha çok yük taşıyacak hâle getirir.
+- abandon | terk etmek. Terk edilen köprü trafik taşımaz.
+- imitate | taklit etmek. Destekle taklit edilmez.
+- postpone | ertelemek. Köprü değil, bir iş ertelenir.
+- resemble | benzemek. “with steel supports” ile kullanılmaz.
+
+Q The company had planned to open three new branches this year, but it ---- the idea when interest rates rose.
++ gave up | vazgeçti. “but” plandan dönüldüğünü gösterir.
+- set up | kurdu. Karşıtlık bozulur; fikir de kurulmaz.
+- took after | (aileden birine) benzedi. Şirket ve fikir için kullanılmaz.
+- ran into | (sorunla) karşılaştı. Zaten kendi fikirleriydi.
+- came across | rastladı. Önceden planlanan bir fikre rastlanmaz.
+
+Q Rising sea temperatures ---- the loss of coral reefs, which in turn deprives many fish of shelter.
++ bring about | yol açmak. Isınma mercan kaybının nedenidir.
+- make up for | telafi etmek. Isınma kaybı telafi etmez, yaratır.
+- do away with | ortadan kaldırmak. Kaybı ortadan kaldırsa balıklar barınaksız kalmazdı.
+- put up with | katlanmak. Öznesi canlı olmalıdır.
+- get over | atlatmak. Sıcaklık bir kaybı atlatamaz.
+
+@ dilbilgisi
+Q By the time the rescue team ---- the village, the villagers ---- a temporary shelter out of wood and plastic sheets.
++ reached / had built | “By the time” + past simple, ana cümlede past perfect: ekip vardığında barınak çoktan yapılmıştı.
+- reaches / had built | “reaches” geniş zaman; “had built” ile zaman uyumu yok.
+- reached / have built | Geçmişteki bir andan önce biten iş present perfect ile anlatılmaz.
+- had reached / build | “build” geniş zaman; geçmiş anlatıya uymaz.
+- was reaching / will build | “will build” gelecek zaman; geçmiş anlatıya uymaz.
+
+Q Since the new tram line ---- last spring, the number of cars entering the city centre ---- steadily.
++ opened / has fallen | “Since” + past simple başlangıcı, present perfect bugüne süren sonucu verir.
+- has opened / fell | “last spring” bitmiş zamandır, present perfect almaz.
+- opens / is falling | “last spring” geniş zamanla kullanılmaz.
+- had opened / falls | “since” ile ana cümlede geniş zaman kullanılmaz.
+- was opening / will have fallen | Açılış tek seferlik olaydır; sonuç da gelecekte değildir.
+
+Q The ancient manuscripts ---- far better condition today if they ---- away from direct sunlight.
++ would be in / had been kept | Karma koşul: geçmişte korunmadılar (type 3), sonucu bugün görülüyor (type 2, “today”).
+- would have been in / are kept | “today” sonucu bugüne bağlar; “are kept” da gerçek dışı geçmişi vermez.
+- are in / would be kept | “if” cümleciğinde “would” kullanılmaz.
+- will be in / had been kept | Gerçek dışı geçmiş koşul “will” ile sonuçlanmaz.
+- had been in / were kept | Ana cümlede “would” gerekir.
+
+Q The lights are off and nobody is answering the door; they ---- for their holiday already.
++ must have left | Kanıta dayalı güçlü tahmin, geçmiş için: gitmiş olmalılar.
+- should leave | Öğüt bildirir; “already” ile uyuşmaz.
+- cannot have left | Gitmiş olamazlar demektir; kanıtlar tersini gösteriyor.
+- need not have left | Gitmelerine gerek yoktu demektir; tahmin değildir.
+- would leave | Alışkanlık ya da koşul bildirir; “already” ile uyuşmaz.
+
+Q The success of the campaign depended largely ---- volunteers, most of whom were responsible ---- distributing leaflets.
++ on / for | depend on: -e bağlı olmak; responsible for: -den sorumlu.
+- in / of | “depend in” ve “responsible of” kullanılmaz.
+- at / to | “responsible to” birine karşı sorumlu demektir; burada bir iş var.
+- from / with | “depend from” Türkçeden gelen yaygın hatadır.
+- by / about | İki yüklem de bu edatları almaz.
+
+Q Children who are exposed ---- two languages from birth usually cope well ---- switching between them.
++ to / with | be exposed to: -e maruz kalmak; cope with: ile başa çıkmak.
+- with / to | İki edat yer değiştirmiş.
+- by / for | “exposed by” ortaya çıkarılmak anlamına gelir.
+- at / in | İki yüklem de bu edatları almaz.
+- for / on | İki yüklem de bu edatları almaz.
+
+Q The museum has acquired a collection of letters, ---- reveal how ordinary soldiers saw the war.
++ many of which | Nesneler için “miktar + of which”; virgülden sonra cümleyi bağlar.
+- many of them | Bağlaç görevi görmez; virgülle iki ayrı cümle bağlanmış olur.
+- whose | Ardından bir isim gelmelidir.
+- that | Virgülden sonra gelen ek bilgi cümleciğinde kullanılmaz.
+- in which | Ardından özne ister; “reveal” öznesiz kalır.
+
+Q ---- solar panels have become much cheaper, many households still find the initial cost too high.
++ Although | -e rağmen. “still” ucuzlamaya karşın süren bir durumu gösterir.
+- Because | Ucuzlama, pahalı bulmanın nedeni olamaz.
+- Unless | -medikçe. Gerçekleşmiş bir durumla kullanılmaz.
+- As soon as | -er ermez. Karşıtlık vermez.
+- In case | -e karşı önlem olarak. Önlem anlatılmıyor.
+
+Q The medicine should be kept in a refrigerator; ----, it will lose its effect within a few days.
++ otherwise | aksi takdirde. Kurala uyulmazsa olacak sonucu verir.
+- moreover | dahası. Eklenen bir bilgi değil, uyulmamasının sonucu var.
+- similarly | benzer biçimde. Benzetme yok.
+- for instance | örneğin. İkinci cümle bir örnek değil.
+- in contrast | buna karşılık. İki ayrı şey karşılaştırılmıyor.
+
+Q ---- all night in the laboratory, the researcher fell asleep during the morning meeting.
++ Having worked | Önce biten eylem ve neden: bütün gece çalıştığı için.
+- To work | Amaç bildirir; uyuyakalmak çalışmak için yapılmaz.
+- Worked | Edilgen anlam verir; araştırmacı çalıştırılmıyor.
+- Being worked | Edilgendir; anlam bozulur.
+- To have worked | Burada zarf cümleciği olarak kullanılamaz.
+
+@ cloze
+P Sleep was once regarded (17)---- a passive state in which the brain simply rested. Research now suggests that the brain remains active, sorting and (18)---- the memories of the day. (19)----, people who sleep well after studying tend to remember more than those who stay awake. This does not mean that sleep can (20)---- hours of careless study; it works best when the material has already been understood. Students would therefore be wise not (21)---- their rest just before an exam.
+Q (17)
++ as | regard … as: … olarak görmek.
+- like | “regard” fiili “like” ile kurulmaz.
+- for | “regard” ile kullanılmaz.
+- to | “with regard to” kalıbıyla karıştırma; burada fiil var.
+- with | “regard … with” ancak bir duyguyla (with respect) kullanılır.
+Q (18)
++ strengthening | güçlendirmek. Uyku, anıları ayıklar ve pekiştirir.
+- forbidding | yasaklamak. Anılar yasaklanmaz.
+- borrowing | ödünç almak. Anlam kurmaz.
+- delaying | geciktirmek. Oluşmuş anı geciktirilmez.
+- imitating | taklit etmek. Ayıklamakla birlikte anlam kurmaz.
+Q (19)
++ As a result | sonuç olarak. Beyin gece bilgiyi pekiştirdiği için daha iyi hatırlanır.
+- Nevertheless | yine de. Karşıtlık yok.
+- On the contrary | tam tersine. İkinci cümle ilkini destekliyor.
+- Otherwise | aksi takdirde. Koşul anlatılmıyor.
+- By contrast | buna karşılık. İki cümle aynı yönde.
+Q (20)
++ make up for | telafi etmek. Uyku, özensiz çalışmanın yerini doldurmaz.
+- result from | -den kaynaklanmak. Neden-sonuç yönü bozulur.
+- turn into | -e dönüşmek. Uyku çalışmaya dönüşmez.
+- give rise to | -e yol açmak. Uyku özensiz çalışmaya yol açmaz.
+- look forward to | dört gözle beklemek. Öznesi insan olmalıdır.
+Q (21)
++ to sacrifice | be wise (not) to do: yapmamak akıllıca olur.
+- sacrificing | “be wise” ardından to’lu mastar ister.
+- sacrificed | Çekimli fiil gelmez.
+- having sacrificed | “be wise” ardından to’lu mastar ister.
+- sacrifice | “to” eksik.
+
+P Before electronic navigation, sailors relied on lighthouses to warn them (22)---- dangerous coasts. The earliest ones were little more than open fires (23)---- on hilltops. Special glass lenses, introduced in the nineteenth century, meant that a lamp could be seen from a (24)---- greater distance. Keepers had to live on the site, (25)---- the lamp needed constant attention. Today most lighthouses run automatically, and many of them (26)---- into museums or small hotels.
+Q (22)
++ of | warn somebody of something: birini bir şeye karşı uyarmak.
+- with | “warn” bu edatı almaz.
+- for | “warn … for” kullanılmaz.
+- to | “warn somebody to do” olabilir; ardından isim gelmez.
+- by | Uyaran şeyi verir, uyarılan tehlikeyi değil.
+Q (23)
++ lit | yakılan. “fires (which were) lit on hilltops”: edilgen kısaltma.
+- lighting | Etken anlam verir; ateş bir şey yakmıyor, yakılıyor.
+- to light | yakılacak. Geçmişteki durumu anlatmaz.
+- having lit | Etken ve öncelik bildirir.
+- light | Çekimli fiil ikinci yüklem olur, cümle bozulur.
+Q (24)
++ far | far greater: çok daha büyük. Karşılaştırmayı güçlendirir.
+- very | Karşılaştırma derecesiyle kullanılmaz.
+- so | “so greater” kullanılmaz.
+- too | “too greater” kullanılmaz.
+- such | Ardından sıfat + isim gelir, “a”dan sonra kullanılmaz.
+Q (25)
++ since | çünkü. Lamba bakım istediği için orada yaşıyorlardı.
+- although | -e rağmen. Karşıtlık değil, neden var.
+- unless | -medikçe. Koşul yok.
+- so that | -sin diye. Lambanın bakım istemesi amaç olamaz.
+- until | -e kadar. Zaman sınırı yok.
+Q (26)
++ have been turned | Edilgen ve bugüne ulaşan sonuç: “Today” ile uyumlu.
+- were being turned | Geçmişte süren iş; “Today” ile uyuşmaz.
+- had turned | Geçmişten önceki geçmiş; “Today” ile uyuşmaz.
+- would have been turned | Gerçekleşmemiş koşulun sonucu; koşul yok.
+- being turned | Yüklem olamaz.
+
+@ tamamlama
+Q Although the new vaccine proved highly effective in trials, ----.
++ it was difficult to transport because it had to be kept extremely cold | Etkili olmasına karşın bir sorun: beklenen karşıtlık.
+- scientists were pleased that it protected nearly everyone who was given it | Aynı yönde bilgi; “Although” karşıtlık ister.
+- so the company began producing it at once | “Although” ile “so” birlikte kullanılmaz.
+- it protected nearly all the volunteers who received it | Etkinliği tekrarlar, karşıtlık kurmaz.
+- because many countries ordered it immediately | Ana cümle yok; iki yan cümle kalır.
+
+Q ----, the farmers had to find crops that needed less water.
++ As rainfall had decreased steadily over the previous decade | Neden: yağış azaldığı için az su isteyen ürün arandı.
+- Unless the rainfall in the area decreases sharply in the coming years | Zaman uyumu yok; mantık da ters.
+- As soon as the rivers begin to overflow | Taşan nehir az su isteyen ürünü gerektirmez; zaman da uymaz.
+- In order that the rain falls more often | Ürün seçimi yağmuru artırmaz.
+- So that the fields would be flooded every spring | Az su isteyen ürün tarlayı su altında bırakmak için aranmaz.
+
+Q Unless urgent measures are taken to protect them, ----.
++ many coastal wetlands will disappear within a few decades | “Unless” + present, ana cümlede “will”: olası sonuç.
+- wetlands have always been home to thousands of bird species | Koşulun sonucu değil, genel bilgi.
+- the wetlands would have recovered long ago | Type 3 sonucu; koşul geniş zamanda.
+- birds were able to return to the area every winter | Geçmiş zaman; koşulla uyuşmaz.
+- local people had already noticed the change | Geçmiş zaman; sonuç bildirmez.
+
+Q The manager did not reject the proposal outright; ----.
++ instead, she asked the team to revise the budget | bunun yerine: reddetmek yerine düzeltme istedi.
+- therefore, she refused to read any part of it | Reddetmediğini söyleyen cümleyle çelişir.
+- for example, the proposal was written in two weeks | Reddetmemenin örneği değil.
+- otherwise, the team has submitted it on time | “aksi takdirde” bağı kurulmuyor.
+- similarly, nobody had ever made a proposal before | Benzerlik yok.
+
+Q Archaeologists were surprised to discover that ----.
++ the settlement was much older than they had assumed | “that” ardından tam cümle; şaşırtan bilgiyi verir.
+- whether the settlement had been abandoned suddenly | “that whether” olmaz.
+- to find tools made of volcanic glass in the lower layers | “that” ardından çekimli cümle gerekir.
+- the site which lies close to the river | Yüklemi eksik; cümle tamamlanmıyor.
+- how long people had lived there | “that how” olmaz.
+
+Q ---- that they no longer notice the noise of the trains.
++ The residents have become so used to living next to the railway | so + sıfat + that: öyle alıştılar ki.
+- The residents are too tired of living next to the railway | “too … that” kurulmaz.
+- The residents have lived next to the railway very long | “very … that” kurulmaz.
+- The residents complain to the authorities enough about the railway | “enough … that” kurulmaz; anlam da ters.
+- Few of the residents enjoy living next to the railway | “that” cümleciğini bağlayacak yapı yok.
+
+Q While some economists believe that robots will destroy millions of jobs, ----.
++ others argue that these machines will create new kinds of work | some … others: iki karşıt görüş.
+- robots have been used in car factories in many countries since the 1960s | Tarih bilgisi; karşı görüş değil.
+- many workers are afraid of losing their positions | Aynı yönde; karşıtlık yok.
+- the others had predicted the same result | “same” karşıtlığı bozar; zaman da uymaz.
+- it is because machines are becoming cheaper | “it” neyi karşılıyor belli değil; karşıtlık yok.
+
+Q The harbour had to be closed for three days ----.
++ after a cargo ship ran aground at its entrance | Kapanmanın nedeni ve zamanı.
+- as soon as the ships will have arrived | Zaman bağlacından sonra “will” gelmez.
+- so that more vessels could enter it than usual | Kapanan limana daha çok gemi giremez.
+- unless the storm damaged the pier | Fırtına zarar vermedikçe kapandı: mantıksız.
+- whereas it closes for maintenance tomorrow | Zaman ve karşıtlık uyuşmuyor.
+
+Q Not only does regular walking strengthen the heart, ----.
++ but it also improves mood and sleep | not only … but also: yalnızca … değil, aynı zamanda.
+- and it is neither expensive nor tiring | “Not only” karşılığı “but also” ister.
+- or people walk less than they did before | Kalıbı tamamlamaz; anlam da kopuk.
+- so doctors recommend it to older patients | Kalıbı tamamlamaz.
+- than any other form of exercise does | “than” için karşılaştırma gerekir.
+
+Q ----, most of the ancient city still lies beneath the sand.
++ Despite nearly a century of excavation | “still” ile karşıtlık: yüz yıla yakın kazıya rağmen.
+- Because the whole site has now been uncovered | Ortaya çıkarılan kent kum altında olamaz.
+- Thanks to the success of the recent digs | Başarılı kazı kenti kum altında bırakmaz.
+- In addition to being completely rebuilt | Yeniden kurulan kent kum altında olamaz.
+- As a result of its being fully excavated | Tümü kazılan kent kum altında olamaz.
+
+@ ceviri
+Q Although wind power is one of the cleanest sources of energy, it cannot meet demand on its own because the wind does not blow constantly.
++ Rüzgâr enerjisi en temiz enerji kaynaklarından biri olsa da rüzgâr sürekli esmediği için talebi tek başına karşılayamaz. | Karşıtlık, neden ve “on its own” eksiksiz.
+- Rüzgâr enerjisi en temiz enerji kaynağıdır, ancak rüzgâr sürekli esmediği için talebin tamamını karşılayamaz. | “one of” (biri) ve “on its own” (tek başına) kaybolmuş.
+- Rüzgâr sürekli esmediğinde, en temiz kaynaklardan biri olan rüzgâr enerjisi talebi karşılayamamaktadır. | Neden (because) zamana dönüşmüş.
+- En temiz enerji kaynaklarından biri olduğu için rüzgâr enerjisine talep artmakta, ancak rüzgâr sürekli esmemektedir. | Talebin arttığı söylenmiyor.
+- Rüzgâr sürekli esseydi, en temiz enerji kaynaklarından biri olan rüzgâr enerjisi talebi tek başına karşılayabilirdi. | Koşul cümlesi yok.
+
+Q The fact that a species is common today does not guarantee that it will survive the rapid changes expected in the coming century.
++ Bir türün bugün yaygın olması, önümüzdeki yüzyılda beklenen hızlı değişimleri atlatacağını garanti etmez. | Özne “the fact that …”, yüklem “does not guarantee”.
+- Bugün yaygın olan bir türün önümüzdeki yüzyılda hızlı değişimler geçirmesi beklenmektedir. | “garanti etmez” yok; değişen türün kendisi olmuş.
+- Önümüzdeki yüzyılda beklenen hızlı değişimleri yalnızca bugün yaygın olan türler atlatabilecektir. | “yalnızca” eklenmiş; anlam ters.
+- Bir tür bugün yaygın değilse, önümüzdeki yüzyılda beklenen hızlı değişimleri atlatması mümkün değildir. | Koşul ve olumsuzluk değişmiş.
+- Bir türün bugün yaygın olması, geçen yüzyıldaki hızlı değişimleri atlattığını gösterir. | Zaman (coming century) değişmiş.
+
+Q It was not until the invention of the printing press that books became affordable for people outside the wealthy classes.
++ Kitaplar ancak matbaanın icadından sonra varlıklı sınıfların dışındaki insanların satın alabileceği fiyatlara indi. | It was not until … that: ancak … sonra.
+- Matbaa icat edilmeden önce varlıklı sınıflar kitapları dışarıdaki insanlardan daha ucuza satın alabiliyordu. | Metinde varlıklılar için ayrı bir fiyat yok; matbaadan sonraki değişim de anlatılmıyor.
+- Matbaanın icadı, kitapların varlıklı sınıflar arasında yaygınlaşmasını sağladı. | “outside” (dışındaki) ters çevrilmiş.
+- Kitapların ucuzlaması, varlıklı sınıfların dışındaki insanların matbaayı icat etmesine yol açtı. | Neden ile sonuç yer değiştirmiş.
+- Matbaanın icadına kadar varlıklı sınıfların dışındaki insanlar kitaplarla ilgilenmiyordu. | İlgi değil, satın alma gücü anlatılıyor.
+
+Q Uzmanlar, ekran süresinin kendisinden çok, ekranda ne yapıldığının önemli olduğunu belirtiyor.
++ Experts point out that what is done on a screen matters more than screen time itself. | “-den çok” = matters more than.
+- Experts point out that screen time matters as much as what is done on a screen. | “as much as” eşitlik verir.
+- Experts point out that what is done on a screen determines how long people use it. | “determines” (belirler) cümlede yok.
+- Experts point out that people should care about both screen time and what they do on a screen. | “should” ve “both” cümlede yok.
+- According to experts, the more time one spends on a screen, the more important the content becomes. | “ne kadar … o kadar” yapısı cümlede yok.
+
+Q Kentteki tarihî evlerin çoğu restore edilmiş olsa da bazıları hâlâ yıkılma tehlikesiyle karşı karşıya.
++ Although most of the historic houses in the city have been restored, some are still in danger of collapsing. | çoğu = most, bazıları = some, hâlâ = still.
+- Although some of the historic houses in the city have been restored, most are still in danger of collapsing. | “most” ile “some” yer değiştirmiş.
+- Some of the historic houses in the city have been restored because most were in danger of collapsing. | Karşıtlık nedene dönüşmüş.
+- Unless the historic houses in the city are restored, most of them will be in danger of collapsing. | Koşul cümlesi yok.
+- Most of the historic houses in the city, which were once in danger of collapsing, have now been restored. | “bazıları hâlâ” kaybolmuş.
+
+Q Araştırma, düzenli olarak kitap okuyan yaşlıların belleklerini daha uzun süre koruyabildiğini ortaya koydu.
++ The research revealed that older people who read books regularly can preserve their memory for longer. | “okuyan yaşlılar” = older people who read.
+- The research revealed that older people have to read books regularly in order to preserve their memory. | Zorunluluk (have to) cümlede yok.
+- The research was carried out to find out whether reading regularly preserves the memory of older people. | Sonuç değil, amaç anlatılmış.
+- The research revealed that people who read regularly when young have a better memory in old age. | “when young” cümlede yok.
+- The research revealed that older people who preserve their memory for longer read books more regularly. | Neden ile sonuç yer değiştirmiş.

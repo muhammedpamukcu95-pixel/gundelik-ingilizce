@@ -1,0 +1,29 @@
+{
+  "name": "mpeng",
+  "private": true,
+  "version": "1.0.0-deneme.2",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "icerik": "node scripts/icerik.mjs",
+    "build": "npm run icerik && tsc --noEmit && vite build",
+    "preview": "vite preview --host localhost --port 4180 --strictPort",
+    "test": "vitest run",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/overpass": "^5.3.1",
+    "idb": "^8.0.4",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}
