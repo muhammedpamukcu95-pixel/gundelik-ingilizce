@@ -71,7 +71,7 @@ export function validateContent(b: ContentBundle): string[] {
   for (const r of b.readings) {
     const at = `reading ${r.id}`;
     if (!places.has(r.placeId)) errors.push(`${at}: unknown place "${r.placeId}"`);
-    if (!LEVELS.includes(r.level)) errors.push(`${at}: bad level "${r.level}"`);
+    if (!LEVELS.includes(r.level ?? '')) errors.push(`${at}: bad level "${r.level}"`);
     if (r.paragraphs.length < 2) errors.push(`${at}: needs at least 2 paragraphs`);
     if (r.questions.length < 2) errors.push(`${at}: needs at least 2 questions`);
     r.questions.forEach((q, i) => {
@@ -83,6 +83,14 @@ export function validateContent(b: ContentBundle): string[] {
       for (const t of tokenize(p)) if (!lookupWord(t, b.words, r.names)) missing.add(t.toLowerCase().replace(/’/g, "'"));
     }
     for (const m of missing) errors.push(`${at}: unknown word "${m}"`);
+  }
+
+  dup('exam word', b.examWords.map((w) => w.id));
+  for (const w of b.examWords) {
+    if (!w.text || !w.meaningTr) errors.push(`exam word ${w.id}: missing text or meaning`);
+    if (w.source !== 'mpeng') continue;
+    if (!w.kind || !w.synonyms.length || !w.example?.en || !w.example.tr) errors.push(`exam word ${w.id}: incomplete`);
+    if (profane(w.example?.en ?? '')) errors.push(`exam word ${w.id}: profanity`);
   }
 
   for (const s of b.practice) {

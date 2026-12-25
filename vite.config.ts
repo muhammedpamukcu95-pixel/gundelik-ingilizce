@@ -21,9 +21,9 @@ export default defineConfig({
       injectRegister: false,
       includeAssets: ['icons/*.png', 'icons/icon.svg'],
       manifest: {
-        name: 'Gündelik İngilizce',
-        short_name: 'Gündelik İng.',
-        description: 'Gündelik İngilizce diyaloglarla okuma, dinleme ve konuşma alıştırması.',
+        name: 'MPenG',
+        short_name: 'MPenG',
+        description: 'YDS kelimeleri, çıkmış soru çözümü, okuma, dinleme ve konuşma alıştırması.',
         lang: 'tr',
         display: 'standalone',
         start_url: './',
@@ -37,7 +37,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,json,svg,png,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,json,svg,png,webmanifest}', '**/pdf.worker*.mjs'],
         globIgnores: ['ort/**'],
         maximumFileSizeToCacheInBytes: 30 * 1024 * 1024,
         navigateFallback: 'index.html',

@@ -5,6 +5,7 @@ import { KIND_TR } from '../content/types';
 import { localDay } from '../progress/day';
 import { dueCards, review, type PhraseCard } from '../progress/srs';
 import { speak } from '../speech/tts';
+import { cardIdOf } from '../words/exam';
 
 export function Review() {
   const { content, store, settings, recordToday } = useApp();
@@ -21,14 +22,14 @@ export function Review() {
   if (!queue) return <main class="screen"><p class="muted">Yükleniyor…</p></main>;
 
   const back = <a class="back" href="#/">‹ Ana ekran</a>;
-  if (queue.length === 0) return <main class="screen">{back}<h1>Tekrar</h1><p>Bugün tekrar edilecek kalıp yok.</p></main>;
+  if (queue.length === 0) return <main class="screen">{back}<h1>Tekrar</h1><p>Bugün tekrar edilecek kart yok.</p></main>;
   if (i >= queue.length) {
     return (
       <main class="screen">
         {back}
         <h1>Tekrar</h1>
         <p class="score">Bugünlük bitti!</p>
-        <p class="muted" style="text-align:center">{`${queue.length} kalıptan ${known} tanesini bildiniz.`}</p>
+        <p class="muted" style="text-align:center">{`${queue.length} karttan ${known} tanesini bildiniz.`}</p>
         <a class="button primary block" href="#/">Ana ekrana dön</a>
       </main>
     );
@@ -36,7 +37,10 @@ export function Review() {
 
   const card = queue[i];
   const word = card.phraseId.startsWith('w:') ? content.words.find((w) => `w:${w.lemma}` === card.phraseId) : undefined;
-  const phrase = word
+  const exam = card.phraseId.startsWith('y:') ? content.examWords.find((w) => cardIdOf(w) === card.phraseId) : undefined;
+  const phrase = exam
+    ? { kind: null, kindLabel: exam.kind ?? 'YDS kelimesi', meaningTr: exam.meaningTr, text: exam.text, example: exam.example ?? { en: '', tr: '' } }
+    : word
     ? { kind: null, kindLabel: word.pos, meaningTr: word.everyday, text: word.lemma, example: word.example ?? { en: '', tr: word.formal ?? '' } }
     : (() => { const p = content.phrases.find((x) => x.id === card.phraseId); return p && { kind: p.kind, kindLabel: KIND_TR[p.kind], meaningTr: p.meaningTr, text: p.text, example: p.example }; })();
   const answer = async (correct: boolean) => {

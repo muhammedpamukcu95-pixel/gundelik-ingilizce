@@ -1,14 +1,18 @@
 import { useApp, useStored } from '../app/AppContext';
+import type { ExamWord } from '../content/types';
+import { cardIdOf } from '../words/exam';
 import type { Lookup } from '../content/words';
 import { localDay } from '../progress/day';
 import { newCard } from '../progress/srs';
 import { speak } from '../speech/tts';
 
-export function WordSheet({ token, found, voice, onClose }: { token: string; found: Lookup; voice: SpeechSynthesisVoice | null; onClose: () => void }) {
+export function WordSheet({ token, found, exam = null, voice, onClose }: { token: string; found: Lookup; exam?: ExamWord | null; voice: SpeechSynthesisVoice | null; onClose: () => void }) {
   const { store, settings, refresh } = useApp();
   const word = found?.kind === 'word' ? found.word : null;
-  const cardId = word ? `w:${word.lemma}` : '';
-  const inList = useStored(async () => !!word && (await store.getCards()).some((c) => c.phraseId === cardId), [cardId]);
+  // Words missing from the reading dictionary are looked up among the YDS cards.
+  const card = !found && exam ? exam : null;
+  const cardId = word ? `w:${word.lemma}` : card ? cardIdOf(card) : '';
+  const inList = useStored(async () => !!cardId && (await store.getCards()).some((c) => c.phraseId === cardId), [cardId]);
 
   return (
     <div class="sheet-backdrop" onClick={onClose}>
@@ -34,14 +38,15 @@ export function WordSheet({ token, found, voice, onClose }: { token: string; fou
                 <p class="muted">{word.example.tr}</p>
               </div>
             )}
-            {inList ? <p class="ok">Listede ✓</p> : (
-              <button class="primary" onClick={async () => { await store.putCard(newCard(cardId, localDay(new Date()))); refresh(); }}>Tekrar listeme ekle</button>
-            )}
           </>
         )}
+        {card && <><p>{card.kind && <span class="badge">{card.kind}</span>} <span lang="en">{card.text}</span></p><p class="meaning">{card.meaningTr}</p></>}
+        {cardId && (inList ? <p class="ok">Listede ✓</p> : (
+          <button class="primary" onClick={async () => { await store.putCard(newCard(cardId, localDay(new Date()))); refresh(); }}>Tekrar listeme ekle</button>
+        ))}
         {found?.kind === 'function' && <p><span class="badge">Dilbilgisi kelimesi</span><br />{found.meaning}</p>}
         {found?.kind === 'name' && <p><span class="badge">Özel isim</span><br />Kişi, yer ya da kurum adı.</p>}
-        {!found && <p class="muted">Bu kelime için henüz açıklama yok.</p>}
+        {!found && !card && <p class="muted">Bu kelime için henüz açıklama yok.</p>}
       </section>
     </div>
   );

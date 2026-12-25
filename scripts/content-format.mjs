@@ -117,3 +117,24 @@ export function parseWordsText(text) {
     return [{ lemma, pos, forms: forms === '-' ? [] : forms.split(',').map((s) => s.trim()).filter(Boolean), everyday, formal: none(formal), technical: none(technical), example }];
   });
 }
+
+const EXAM_KINDS = ['isim', 'fiil', 'sıfat', 'zarf', 'phrasal verb', 'kalıp', 'bağlaç'];
+
+//   exam-words.txt:  text | kind | meaning | synonyms | example = çeviri
+//   evidence: text → [times the correct answer, times an option, times in exam texts]
+export function parseExamWords(own, evidence) {
+  const rows = (t) => t.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')).map((l) => l.split(' | ').map((s) => s.trim()));
+  const make = (text, rest, source) => {
+    const [answered = 0, offered = 0, inTexts = 0] = evidence[text] ?? [];
+    return { id: text.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, ''), text, ...rest, answered, offered, inTexts, source };
+  };
+  const a = rows(own).map((r) => {
+    const [text, kind, meaningTr, syn, ex = ''] = r;
+    const i = ex.lastIndexOf(' = ');
+    if (r.length !== 5 || i < 0 || !EXAM_KINDS.includes(kind)) throw new Error(`exam-words.txt: cannot read "${text}"`);
+    return make(text, { kind, meaningTr, synonyms: syn.split(/[,;]/).map((s) => s.trim()).filter(Boolean), example: { en: ex.slice(0, i), tr: ex.slice(i + 3) } }, 'mpeng');
+  });
+  // Most useful first: real correct answers, then frequent options, then words frequent in exam texts.
+  const score = (w) => w.answered * 1000 + w.offered * 50 + Math.min(w.inTexts, 49);
+  return a.sort((x, y) => score(y) - score(x) || x.text.localeCompare(y.text, 'en'));
+}

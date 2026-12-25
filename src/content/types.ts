@@ -41,10 +41,11 @@ export interface PracticeSentence {
 export interface Reading {
   id: string;
   placeId: string;
-  level: Level;
+  /** null for texts the user added. */
+  level: Level | null;
   titleTr: string;
   titleEn: string;
-  source: { kind: 'adapted' | 'original'; author: string; year: string; note: string };
+  source: { kind: 'adapted' | 'original' | 'mine'; author: string; year: string; note: string };
   /** Proper names in the text (shown as "özel isim"). */
   names: string[];
   paragraphs: string[];
@@ -63,6 +64,20 @@ export interface Word {
   example: { en: string; tr: string } | null;
 }
 
+export interface ExamWord {
+  id: string;
+  text: string;
+  kind: 'isim' | 'fiil' | 'sıfat' | 'zarf' | 'phrasal verb' | 'kalıp' | 'bağlaç' | null;
+  meaningTr: string;
+  synonyms: string[];
+  example: { en: string; tr: string } | null;
+  /** How often it was the correct answer / an option / in the texts of the exams we counted. */
+  answered: number;
+  offered: number;
+  inTexts: number;
+  source: 'mpeng' | 'mine';
+}
+
 export interface ContentBundle {
   places: Place[];
   phrases: Phrase[];
@@ -70,6 +85,8 @@ export interface ContentBundle {
   practice: PracticeSentence[];
   readings: Reading[];
   words: Word[];
+  /** YDS words, most useful first. */
+  examWords: ExamWord[];
 }
 
 export const KIND_TR: Record<PhraseKind, string> = {

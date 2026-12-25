@@ -12,7 +12,7 @@ vi.mock('../../src/speech/tts', () => ({
 }));
 
 import * as tts from '../../src/speech/tts';
-import { Home } from '../../src/screens/Home';
+import { Practice } from '../../src/screens/Practice';
 import { Place } from '../../src/screens/Place';
 import { PodcastScreen } from '../../src/screens/PodcastScreen';
 import { ReadingScreen } from '../../src/screens/ReadingScreen';
@@ -25,7 +25,7 @@ const content = advancedContent();
 
 describe('Home and topic screens', () => {
   it('shows advanced topics in their own section', async () => {
-    await renderWithApp(<Home />, { content });
+    await renderWithApp(<Practice />, { content });
     expect(screen.getByRole('heading', { name: 'İleri seviye (B1–C1)' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Deneme konusu/ })).toHaveTextContent('0/2');
   });

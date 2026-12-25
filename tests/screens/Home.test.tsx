@@ -1,14 +1,15 @@
 import { screen, waitFor } from '@testing-library/preact';
 import { describe, expect, it } from 'vitest';
-import { Home } from '../../src/screens/Home';
+import { Today } from '../../src/screens/Today';
+import { Practice } from '../../src/screens/Practice';
 import { Place } from '../../src/screens/Place';
 import { renderWithApp, testStore } from '../helpers';
-import { localDay } from '../../src/progress/day';
+import { addDays, localDay } from '../../src/progress/day';
 import { useApp } from '../../src/app/AppContext';
 
-describe('Home', () => {
+describe('Practice and Today', () => {
   it('shows the ten places in order', async () => {
-    await renderWithApp(<Home />);
+    await renderWithApp(<Practice />);
     const titles = (await screen.findAllByRole('link')).map((a) => a.textContent ?? '');
     const placeLinks = titles.filter((t) => /Kafe|Yol tarifi|Otobüs|İşyeri|Havaalanı|Seyahat|Alışveriş|Telefon|Eczane|Sosyal/.test(t));
     expect(placeLinks).toHaveLength(10);
@@ -24,16 +25,27 @@ describe('Home', () => {
     await store.putCard({ phraseId: 'in-a-sec', box: 1, due: today });
     await store.putCard({ phraseId: 'no-problem', box: 1, due: today });
     await store.putCard({ phraseId: 'thats-it', box: 2, due: '2999-01-01' });
-    await renderWithApp(<Home />, { store });
+    const first = await renderWithApp(<Practice />, { store });
+    await waitFor(() => expect(screen.getByRole('link', { name: /Kafe ve restoran/ })).toHaveTextContent(/1\/\d+/));
+    first.unmount();
+    await renderWithApp(<Today />, { store });
     await waitFor(() => expect(screen.getByText(/🔥 3 gün/)).toBeInTheDocument());
-    expect(screen.getByRole('link', { name: /Kafe ve restoran/ })).toHaveTextContent(/1\/\d+/);
-    expect(screen.getByRole('link', { name: /Tekrar: 2 kalıp/ })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Tekrar/ })).toHaveTextContent('2 kart');
   });
 
-  it('has no review link when nothing is due', async () => {
-    await renderWithApp(<Home />);
-    await waitFor(() => expect(screen.getByText('Tekrar: 0 kalıp')).toBeInTheDocument());
-    expect(screen.queryByRole('link', { name: /Tekrar/ })).toBeNull();
+  it('shows the days left and the correct answers needed for the target', async () => {
+    const store = await testStore();
+    await store.putSettings({ ...(await store.getSettings()), examDate: addDays(localDay(new Date()), 94) });
+    await renderWithApp(<Today />, { store });
+    expect(screen.getByText('94')).toBeInTheDocument();
+    expect(screen.getByText(/en az 72 doğru/)).toBeInTheDocument();
+  });
+
+  it('asks for a new date when the exam has passed', async () => {
+    const store = await testStore();
+    await store.putSettings({ ...(await store.getSettings()), examDate: '2020-01-01' });
+    await renderWithApp(<Today />, { store });
+    expect(screen.getByRole('link', { name: 'Yeni sınav tarihi seç' })).toBeInTheDocument();
   });
 });
 

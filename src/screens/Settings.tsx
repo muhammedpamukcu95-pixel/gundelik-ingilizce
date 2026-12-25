@@ -41,7 +41,7 @@ export function Settings() {
     const blob = new Blob([await exportBackup(store)], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `gundelik-ingilizce-yedek-${localDay(new Date())}.json`;
+    a.download = `mpeng-yedek-${localDay(new Date())}.json`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
   };
@@ -71,6 +71,21 @@ export function Settings() {
     <main class="screen settings">
       <a class="back" href="#/">‹ Ana ekran</a>
       <h1>Ayarlar</h1>
+
+      <section class="card">
+        <h2>YDS hedefi</h2>
+        <label class="spread">Sınav tarihi
+          <input type="date" aria-label="Sınav tarihi" value={settings.examDate} onChange={(e) => { const v = (e.target as HTMLInputElement).value; if (v) set({ examDate: v }); }} />
+        </label>
+        <label class="spread">Hedef puan
+          <input type="number" aria-label="Hedef puan" min={50} max={100} value={settings.targetScore} onChange={(e) => { const v = Number((e.target as HTMLInputElement).value); if (v >= 50 && v <= 100) set({ targetScore: v }); }} />
+        </label>
+        <label class="spread">Günlük yeni kelime
+          <select aria-label="Günlük yeni kelime" value={String(settings.newWordsPerDay)} onChange={(e) => set({ newWordsPerDay: Number((e.target as HTMLSelectElement).value) })}>
+            {[10, 20, 30, 40].map((n) => <option value={String(n)} key={n}>{n}</option>)}
+          </select>
+        </label>
+      </section>
 
       <section class="card">
         <h2>Ses</h2>

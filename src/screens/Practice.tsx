@@ -1,20 +1,14 @@
 import { useApp, useStored } from '../app/AppContext';
 import { toHash } from '../app/router';
-import { localDay } from '../progress/day';
-import { dueCards } from '../progress/srs';
 import { placeProgress } from '../app/progress';
 import type { Place } from '../content/types';
-import { InstallGuide } from '../app/InstallGuide';
 
-export function Home() {
+export function Practice() {
   const { content, store } = useApp();
-  const data = useStored(async () => {
-    const [progress, cards, streak] = await Promise.all([store.allProgress(), store.getCards(), store.getStreak()]);
-    return { progress, due: dueCards(cards, localDay(new Date())).length, streak };
-  });
+  const progress = useStored(() => store.allProgress());
 
   const card = (p: Place) => {
-    const { done, total } = placeProgress(content, p.id, data?.progress);
+    const { done, total } = placeProgress(content, p.id, progress);
     return (
       <a class="card place" href={toHash({ name: 'place', placeId: p.id })} key={p.id}>
         <span class="icon" aria-hidden="true">{p.icon}</span>
@@ -26,16 +20,8 @@ export function Home() {
 
   return (
     <main class="screen">
-      <div class="spread">
-        <h1>Gündelik İngilizce</h1>
-        <span class="streak">{`🔥 ${data?.streak.current ?? 0} gün`}</span>
-      </div>
-      <InstallGuide />
-      {data && data.due > 0 ? (
-        <a class="button primary block" href={toHash({ name: 'review' })}>{`Tekrar: ${data.due} kalıp ▶`}</a>
-      ) : (
-        <div class="button block disabled">{`Tekrar: ${data?.due ?? 0} kalıp`}</div>
-      )}
+      <h1>Pratik</h1>
+      <p class="muted">Günlük konuşma: oku, dinle, tamamla, rol yap.</p>
       <nav class="places">{content.places.filter((p) => p.group !== 'advanced').map(card)}</nav>
       {content.places.some((p) => p.group === 'advanced') && (
         <>
@@ -45,8 +31,7 @@ export function Home() {
         </>
       )}
       <nav class="row bottom-nav">
-        <a class="button" href={toHash({ name: 'glossary' })}>Sözlük</a>
-        <a class="button" href={toHash({ name: 'settings' })}>Ayarlar</a>
+        <a class="button" href={toHash({ name: 'glossary' })}>İfade sözlüğü</a>
       </nav>
     </main>
   );

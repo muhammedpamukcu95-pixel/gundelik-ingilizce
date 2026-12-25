@@ -5,7 +5,13 @@ import { AppProvider } from './AppContext';
 import { getRecognizer } from './recognizer';
 import { requestPersistence } from './persist';
 import { useRoute, type Route } from './router';
-import { Home } from '../screens/Home';
+import { Listen } from '../screens/Listen';
+import { Practice } from '../screens/Practice';
+import { Solve } from '../screens/yds/Solve';
+import { Today } from '../screens/Today';
+import { Words } from '../screens/Words';
+import { YdsHome } from '../screens/yds/YdsHome';
+import { TabBar } from './TabBar';
 import { Place } from '../screens/Place';
 import { DeviceCheck } from '../screens/DeviceCheck';
 import { DialogScreen } from '../screens/dialog/DialogScreen';
@@ -14,11 +20,18 @@ import { Glossary } from '../screens/Glossary';
 import { Settings as SettingsScreen } from '../screens/Settings';
 import { About } from '../screens/About';
 import { PodcastScreen } from '../screens/PodcastScreen';
+import { Readings } from '../screens/Readings';
 import { ReadingScreen } from '../screens/ReadingScreen';
 
 function Screen({ route }: { route: Route }) {
   switch (route.name) {
-    case 'home': return <Home />;
+    case 'home': return <Today />;
+    case 'yds': return <YdsHome />;
+    case 'solve': return <Solve set={route.set} type={route.type} key={`${route.set}/${route.type}`} />;
+    case 'listen': return <Listen />;
+    case 'practice': return <Practice />;
+    case 'words': return <Words />;
+    case 'readings': return <Readings />;
     case 'place': return <Place placeId={route.placeId} />;
     case 'dialog': return <DialogScreen dialogId={route.dialogId} step={route.step} />;
     case 'podcast': return <PodcastScreen dialogId={route.dialogId} />;
@@ -46,7 +59,7 @@ export function App() {
   if (!ready) {
     return (
       <main class="screen">
-        <h1>Gündelik İngilizce</h1>
+        <h1>MPenG</h1>
         <p class={error ? 'bad' : 'muted'}>{error || 'Yükleniyor…'}</p>
       </main>
     );
@@ -54,6 +67,7 @@ export function App() {
   return (
     <AppProvider store={ready.store} content={loadContent()} initialSettings={ready.settings} recognizer={getRecognizer()}>
       <Screen route={route} />
+      <TabBar route={route} />
     </AppProvider>
   );
 }

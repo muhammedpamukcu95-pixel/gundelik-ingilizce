@@ -29,6 +29,7 @@ function bundle(over: Partial<ContentBundle> = {}): ContentBundle {
     practice: [],
     readings: [],
     words: [],
+    examWords: [],
     ...over,
   };
 }

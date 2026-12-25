@@ -18,7 +18,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { parseContentText, parseReadingsText, parseWordsText } from '../../scripts/content-format.mjs';
 
 describe('content sources', () => {
-  const files = readdirSync('content/src').filter((f) => f.endsWith('.txt') && f !== 'words.txt');
+  const files = readdirSync('content/src').filter((f) => f.endsWith('.txt') && !['words.txt', 'exam-words.txt'].includes(f));
   it('exist for every place', () => {
     expect(files.map((f) => f.replace('.txt', '')).sort()).toEqual(loadContent().places.map((p) => p.id).sort());
   });

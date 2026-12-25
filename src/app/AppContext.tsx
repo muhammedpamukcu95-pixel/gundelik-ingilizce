@@ -1,6 +1,6 @@
 import { createContext, type ComponentChildren } from 'preact';
 import { useCallback, useContext, useEffect, useMemo, useState } from 'preact/hooks';
-import type { ContentBundle } from '../content/types';
+import type { ContentBundle, ExamWord, Reading } from '../content/types';
 import type { Settings, StepName, Store } from '../storage/db';
 import type { SpeechRecognizer } from '../speech/stt';
 import { localDay } from '../progress/day';
@@ -25,9 +25,22 @@ const Ctx = createContext<AppApi | null>(null);
 export function AppProvider(props: {
   store: Store; content: ContentBundle; initialSettings: Settings; recognizer: SpeechRecognizer; children: ComponentChildren;
 }) {
-  const { store, content, recognizer } = props;
+  const { store, recognizer } = props;
   const [settings, setLocal] = useState(props.initialSettings);
   const [version, setVersion] = useState(0);
+  const [mine, setMine] = useState<{ words: ExamWord[]; readings: Reading[] }>({ words: [], readings: [] });
+  useEffect(() => {
+    let alive = true;
+    Promise.all([store.getMyWords(), store.getMyReadings()]).then(([words, readings]) => alive && setMine({ words, readings }));
+    return () => { alive = false; };
+  }, [store, version]);
+  // The user's own cards come right after the words that were correct answers in real exams.
+  const content = useMemo(() => {
+    if (!mine.words.length && !mine.readings.length) return props.content;
+    const all = props.content.examWords;
+    const cut = all.findIndex((w) => w.answered === 0);
+    return { ...props.content, readings: [...mine.readings, ...props.content.readings], examWords: [...all.slice(0, cut), ...mine.words, ...all.slice(cut)] };
+  }, [props.content, mine]);
   const refresh = useCallback(() => setVersion((v) => v + 1), []);
 
   const setSettings = useCallback(async (s: Settings) => {

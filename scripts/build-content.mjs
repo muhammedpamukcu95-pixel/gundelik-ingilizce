@@ -1,9 +1,9 @@
 // Turns content/src/<placeId>.txt into content/phrases/<placeId>.json and content/dialogs/<placeId>.json.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { parseContentText, parseReadingsText, parseWordsText } from './content-format.mjs';
+import { parseContentText, parseExamWords, parseReadingsText, parseWordsText } from './content-format.mjs';
 
 const root = new URL('../content/', import.meta.url);
-for (const f of readdirSync(new URL('src/', root)).filter((f) => f.endsWith('.txt') && f !== 'words.txt').sort()) {
+for (const f of readdirSync(new URL('src/', root)).filter((f) => f.endsWith('.txt') && !['words.txt', 'exam-words.txt'].includes(f)).sort()) {
   const placeId = f.replace(/\.txt$/, '');
   const { phrases, dialogs } = parseContentText(readFileSync(new URL(`src/${f}`, root), 'utf8'), placeId);
   writeFileSync(new URL(`phrases/${placeId}.json`, root), JSON.stringify(phrases, null, 2) + '\n');
@@ -25,3 +25,8 @@ const wsrc = new URL('src/words.txt', root);
 const words = existsSync(wsrc) ? parseWordsText(readFileSync(wsrc, 'utf8')) : [];
 writeFileSync(new URL('words.json', root), JSON.stringify(words, null, 2) + '\n');
 console.log(`words: ${words.length}`);
+
+const read = (f) => readFileSync(new URL(`src/${f}`, root), 'utf8');
+const examWords = parseExamWords(read('exam-words.txt'), JSON.parse(read('exam-evidence.json')));
+writeFileSync(new URL('exam-words.json', root), JSON.stringify(examWords) + '\n');
+console.log(`exam words: ${examWords.length}`);

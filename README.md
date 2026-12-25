@@ -1,4 +1,4 @@
-# Gündelik İngilizce
+# MPenG
 
 Kafe, yol tarifi, metro, işyeri, havaalanı gibi gündelik yerlerde kullanılan İngilizce kalıplar, deyimler ve argo üzerine kurulu 100 diyalogla okuma, dinleme ve konuşma alıştırması yapan ücretsiz, reklamsız, veri toplamayan bir uygulama.
 

@@ -47,7 +47,7 @@ describe('Review', () => {
 
   it('says when nothing is due', async () => {
     await renderWithApp(<Review />);
-    expect(await screen.findByText('Bugün tekrar edilecek kalıp yok.')).toBeInTheDocument();
+    expect(await screen.findByText('Bugün tekrar edilecek kart yok.')).toBeInTheDocument();
   });
 });
 
@@ -98,7 +98,7 @@ describe('Settings', () => {
     vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(function (this: HTMLAnchorElement) { names.push(this.download); });
     await renderWithApp(<Settings />);
     fireEvent.click(screen.getByRole('button', { name: 'İlerlemeyi dışa aktar' }));
-    await waitFor(() => expect(names).toEqual([`gundelik-ingilizce-yedek-${today()}.json`]));
+    await waitFor(() => expect(names).toEqual([`mpeng-yedek-${today()}.json`]));
   });
 
   it('explains a rejected import', async () => {

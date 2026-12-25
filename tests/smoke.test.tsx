@@ -5,6 +5,6 @@ import { App } from '../src/app/App';
 describe('App', () => {
   it('shows the app name', () => {
     render(<App />);
-    expect(screen.getByText('Gündelik İngilizce')).toBeInTheDocument();
+    expect(screen.getByText('MPenG')).toBeInTheDocument();
   });
 });

@@ -37,5 +37,6 @@ export function advancedContent(): ContentBundle {
     dialogs: [...base.dialogs, podcast],
     readings: [reading],
     words,
+    examWords: [],
   };
 }
